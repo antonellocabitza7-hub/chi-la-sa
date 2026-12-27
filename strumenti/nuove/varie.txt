@@ -166,7 +166,7 @@ Portava la maglia numero 14 e una finta porta il suo nome. Chi è?|Johan Cruijff
 È nato a Madeira, dove l'aeroporto porta il suo nome. Chi è?|Cristiano Ronaldo|Luís Figo|Eusébio|Pepe
 Il suo primo accordo col Barcellona fu scritto su un tovagliolo di carta. Chi è?|Lionel Messi|Ronaldinho|Andrés Iniesta|Neymar|Quel tovagliolo è stato venduto all'asta nel 2024
 Attaccante nato a Malmö, è cintura nera di taekwondo. Chi è?|Zlatan Ibrahimovic|Henrik Larsson|Erling Haaland|Edinson Cavani
-Nato a Oliena, i tifosi del Chelsea lo chiamavano Magic Box. Chi è?|Gianfranco Zola|Gianluca Vialli|Roberto Di Matteo|Gigi Riva
+Nato a Oliena, era chiamato Magic Box dai tifosi del Chelsea. Chi è?|Gianfranco Zola|Gianluca Vialli|Roberto Di Matteo|Gigi Riva
 Portiere, figlio di una lanciatrice del disco, esordì in Serie A a 17 anni. Chi è?|Gianluigi Buffon|Dino Zoff|Angelo Peruzzi|Francesco Toldo|Nel 1995, Parma-Milan 0-0
 Figlio di un capitano del Milan, ha giocato tutta la carriera nel Milan. Chi è?|Paolo Maldini|Franco Baresi|Billy Costacurta|Mauro Tassotti
 Soprannominato Er Pupone, esultava col pollice in bocca. Chi è?|Francesco Totti|Daniele De Rossi|Antonio Cassano|Alessandro Nesta
@@ -199,7 +199,7 @@ Nel 1908 fu aiutato a tagliare il traguardo della maratona e perse l'oro. Chi è
 Veronese, saltò 2,01 in alto, record del mondo, e fu oro a Mosca 1980. Chi è?|Sara Simeoni|Antonella Bevilacqua|Antonietta Di Martino|Alessia Trost
 Nel 1968 vinse l'oro saltando all'indietro e tutti lo imitarono. Chi è?|Dick Fosbury|Bob Beamon|Javier Sotomayor|Al Oerter
 Nato in Louisiana, svedese per parte di madre, batte i record del salto con l'asta. Chi è?|Armand Duplantis|Sergej Bubka|Renaud Lavillenie|Sam Kendricks
-Papà di Tempio Pausania, primo italiano sotto i 10 secondi nei 100. Chi è?|Filippo Tortu|Marcell Jacobs|Lorenzo Patta|Fausto Desalu|9"99 nel 2018
+Figlio di un velocista di Tempio Pausania, fu il primo italiano sotto i 10 secondi nei 100. Chi è?|Filippo Tortu|Marcell Jacobs|Lorenzo Patta|Fausto Desalu|9"99 nel 2018
 Oristanese, corse la prima frazione della 4x100 d'oro a Tokyo. Chi è?|Lorenzo Patta|Filippo Tortu|Fausto Desalu|Marcell Jacobs
 Baffi scuri e sette ori nel nuoto alle Olimpiadi del 1972. Chi è?|Mark Spitz|Michael Phelps|Ian Thorpe|Matt Biondi
 Ha vinto 23 ori olimpici, più di chiunque altro. Chi è?|Michael Phelps|Mark Spitz|Usain Bolt|Carl Lewis
@@ -227,7 +227,7 @@ Ciclista toscano, in guerra nascondeva documenti nella bici per salvare ebrei. C
 Per lui il radiocronista disse "Un uomo solo è al comando". Chi è?|Fausto Coppi|Gino Bartali|Felice Gimondi|Costante Girardengo|La maglia era biancoceleste, della Bianchi
 Ciclista messinese, detto lo Squalo dello Stretto. Chi è?|Vincenzo Nibali|Damiano Caruso|Ivan Basso|Paolo Savoldelli
 Nel 2022 percorse in pista 56,792 km in un'ora. Chi è?|Filippo Ganna|Elia Viviani|Jonathan Milan|Simone Consonni
-Pilota mantovano, D'Annunzio gli regalò una tartaruga d'oro. Chi è?|Tazio Nuvolari|Alberto Ascari|Achille Varzi|Nino Farina|Con dedica: all'uomo più veloce, l'animale più lento
+Pilota mantovano, ricevette in dono da D'Annunzio una tartaruga d'oro. Chi è?|Tazio Nuvolari|Alberto Ascari|Achille Varzi|Nino Farina|Con dedica: all'uomo più veloce, l'animale più lento
 Tre volte campione di Formula 1, col cappellino rosso, fondò compagnie aeree. Chi è?|Niki Lauda|Nelson Piquet|Jackie Stewart|Alain Prost
 Sette titoli mondiali in Formula 1, nel 2025 è passato alla Ferrari. Chi è?|Lewis Hamilton|Max Verstappen|Fernando Alonso|Sebastian Vettel
 Con 15 titoli è il più vincente nella storia del Motomondiale. Chi è?|Giacomo Agostini|Valentino Rossi|Ángel Nieto|Mike Hailwood

@@ -42,7 +42,6 @@ Quale ragazza scrisse un diario nascosta ad Amsterdam?|Anne Frank|Sophie Scholl|
 Quale primo ministro guidò il Regno Unito contro Hitler?|Winston Churchill|Neville Chamberlain|Clement Attlee|Tony Blair
 Quale piano americano aiutò l'Europa dopo la guerra?|Piano Marshall|Piano Truman|Piano Regolatore|Piano Kennedy
 Quale presidente americano abolì la schiavitù?|Abraham Lincoln|Thomas Jefferson|John Kennedy|Theodore Roosevelt
-Chi pronunciò il discorso "I have a dream"?|Martin Luther King|Malcolm X|Barack Obama|Nelson Mandela
 Chi fu il primo presidente nero del Sudafrica?|Nelson Mandela|Desmond Tutu|Kofi Annan|Jacob Zuma
 In che anno Barack Obama fu eletto presidente la prima volta?|2008|2004|2012|2000
 Quale zar fu l'ultimo della Russia?|Nicola II|Alessandro II|Pietro il Grande|Ivan il Terribile
@@ -76,7 +75,6 @@ Quale fiume attraversa Torino?|Po|Ticino|Adige|Tanaro
 Quale fiume bagna Il Cairo?|Nilo|Congo|Niger|Giordano
 Qual è il fiume con più acqua al mondo?|Rio delle Amazzoni|Nilo|Mississippi|Congo
 In quale regione si trovano i trulli di Alberobello?|Puglia|Basilicata|Calabria|Molise
-In quale regione si trovano i Sassi di Matera?|Basilicata|Puglia|Campania|Calabria
 In quale regione si trova il lago Trasimeno?|Umbria|Toscana|Lazio|Marche
 In quale regione si trova la Costiera Amalfitana?|Campania|Calabria|Lazio|Liguria
 In quale regione si trova il Salento?|Puglia|Sicilia|Calabria|Abruzzo
