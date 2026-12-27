@@ -24,7 +24,7 @@ async function mossa(p,lato){const st=await p.evaluate(()=>{const G=__quiz();if(
 let caduta=false;
 for(const m of modi){await clic(A,`[data-n=modo][data-x=${m}]`);await clic(A,'[data-n=lung][data-x=corta]');await nap(300);await clic(A,'[data-f=inizia]');const t0=Date.now();let fine=false;
   while(!fine){if(Date.now()-t0>420000)throw Error('troppo lunga '+m);await Promise.all([mossa(A,'a'),mossa(B,'b'),...altri.map((p,i)=>mossa(p,'cd'[i]))]);await nap(120);
-    if(!caduta&&Date.now()-t0>20000){caduta=true;await B.reload();await nap(800);await foto(B,'b-riprendi');await clic(B,'[data-f=riprendi]');await nap(1500);if(!await B.evaluate(()=>__quiz()?.S))errori.push('B non rientra');console.log('telefono B ricaricato a metà partita')}
+    if(!caduta&&Date.now()-t0>20000){caduta=true;await B.reload();await nap(800);await foto(B,'b-riprendi');await clic(B,'[data-f=riprendi]');const r0=Date.now();try{await B.waitForFunction(()=>__quiz()?.S,{timeout:15000})}catch{errori.push('B non rientra')}console.log('telefono B ricaricato a metà partita, rientrato in',Date.now()-r0,'ms')}
     const f=await Promise.all([A,B,...altri].map(p=>p.evaluate(()=>__quiz()?.S?.fase)));fine=f.every(x=>x==='fine')}
   const v=await Promise.all([A,B,...altri].map(p=>p.evaluate(()=>JSON.stringify([__quiz().S.vince,__quiz().S.g.map(g=>g.pos),__quiz().S.giro]))));await nap(300);visti.delete('a-fine-');await foto(A,'a-fine-'+m);await foto(B,'b-fine-'+m);
   console.log(m,v.every(x=>x===v[0])?`stesso risultato su ${v.length} telefoni`:'DIVERSI',v[0],Math.round((Date.now()-t0)/1000)+'s');await clic(A,'[data-f=ancora]');await A.waitForSelector('[data-f=inizia]');await nap(500)}
