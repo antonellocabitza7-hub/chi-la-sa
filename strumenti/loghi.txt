@@ -1,0 +1,7 @@
+auto|Ferrari, Lamborghini, Maserati, Audi, Volkswagen, Toyota, Honda, Mazda, Mitsubishi, Subaru, Suzuki, Hyundai, Chevrolet, Tesla, Renault, Citroën, Opel, SEAT, ŠKODA, Dacia, Smart, Bentley, Rolls-Royce, Aston Martin, Cadillac, Scania|
+tecnologia|Apple, Huawei, Xiaomi, Google, Android, Motorola, NVIDIA, Bosch, Linux, Bluetooth, Firefox, Google Chrome, Safari, WordPress, Beats|
+app|PlayStation, Atari, Ubisoft, Steam, WhatsApp, Telegram, Instagram, Facebook, TikTok, Snapchat, YouTube, Pinterest, Reddit, Discord, Twitch, Spotify, Netflix, Shazam, Tinder, Airbnb, Tripadvisor, Tidal, Deezer, Vinted, Just Eat, Deliveroo, Glovo, Duolingo, Waze, Google Maps, Wikipedia|
+moda|Nike, Adidas, Puma, Under Armour, Reebok, Jordan|Kappa, Asics, Fila, Lotto, Diadora
+cibo|Red Bull, Starbucks, McDonald's|Burger King, Subway, Monster, Costa Coffee, KFC
+aerei|Lufthansa, Ryanair, British Airways, Air France, Boeing|KLM, Iberia, Volotea, Vueling
+altri|Carrefour, Etsy, Shell, John Deere, Unilever, Vodafone, PayPal, Mastercard|Esso, Orange, Danone, Conad, Visa

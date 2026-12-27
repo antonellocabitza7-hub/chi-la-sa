@@ -1,0 +1,127 @@
+it|Italia|Roma|E
+fr|Francia|Parigi|E|France
+de|Germania|Berlino|E|Germany
+es|Spagna|Madrid|E|Spain
+pt|Portogallo|Lisbona|E|Portugal
+gb|Regno Unito|Londra|E|United Kingdom
+ie|Irlanda|Dublino|E|Ireland
+nl|Paesi Bassi|Amsterdam|E
+be|Belgio|Bruxelles|E
+lu|Lussemburgo|Lussemburgo|E
+ch|Svizzera|Berna|E|Switzerland
+at|Austria|Vienna|E|Austria
+dk|Danimarca|Copenaghen|E|Denmark
+no|Norvegia|Oslo|E|Norway
+se|Svezia|Stoccolma|E|Sweden
+fi|Finlandia|Helsinki|E|Finland
+is|Islanda|Reykjavik|E|Iceland
+pl|Polonia|Varsavia|E|Poland
+cz|Repubblica Ceca|Praga|E|Czechia
+sk|Slovacchia|Bratislava|E
+hu|Ungheria|Budapest|E|Hungary
+ro|Romania|Bucarest|E|Romania
+bg|Bulgaria|Sofia|E|Bulgaria
+gr|Grecia|Atene|E|Greece
+hr|Croazia|Zagabria|E|Croatia
+si|Slovenia|Lubiana|E
+rs|Serbia|Belgrado|E
+ba|Bosnia ed Erzegovina|Sarajevo|E
+me|Montenegro|Podgorica|E
+al|Albania|Tirana|E|Albania
+mk|Macedonia del Nord|Skopje|E
+ee|Estonia|Tallinn|E
+lv|Lettonia|Riga|E
+lt|Lituania|Vilnius|E
+by|Bielorussia|Minsk|E
+ua|Ucraina|Kiev|E|Ukraine
+md|Moldavia|Chișinău|E
+ru|Russia|Mosca|E
+mt|Malta|La Valletta|E
+cy|Cipro|Nicosia|E|Cyprus
+mc|Monaco|Monaco|E
+sm|San Marino|San Marino|E
+ad|Andorra|Andorra la Vella|E
+li|Liechtenstein|Vaduz|E
+tr|Turchia|Ankara|A|Turkey
+il|Israele||A
+lb|Libano|Beirut|A
+jo|Giordania|Amman|A
+sa|Arabia Saudita|Riad|A|Saudi Arabia
+ae|Emirati Arabi Uniti|Abu Dhabi|A
+qa|Qatar|Doha|A
+iq|Iraq|Baghdad|A|Iraq
+ir|Iran|Teheran|A|Iran
+ge|Georgia|Tbilisi|A
+am|Armenia|Erevan|A
+az|Azerbaigian|Baku|A
+kz|Kazakistan|Astana|A|Kazakhstan
+uz|Uzbekistan|Tashkent|A
+mn|Mongolia|Ulan Bator|A|Mongolia
+cn|Cina|Pechino|A|China
+jp|Giappone|Tokyo|A|Japan
+kr|Corea del Sud|Seul|A|South Korea
+kp|Corea del Nord|Pyongyang|A
+in|India|Nuova Delhi|A|India
+pk|Pakistan|Islamabad|A|Pakistan
+bd|Bangladesh|Dacca|A
+np|Nepal|Kathmandu|A
+bt|Bhutan|Thimphu|A
+lk|Sri Lanka||A|Sri Lanka
+th|Thailandia|Bangkok|A|Thailand
+vn|Vietnam|Hanoi|A|Vietnam
+kh|Cambogia|Phnom Penh|A
+la|Laos|Vientiane|A
+my|Malesia|Kuala Lumpur|A|Malaysia
+sg|Singapore|Singapore|A
+id|Indonesia||A|Indonesia
+ph|Filippine|Manila|A|Philippines
+eg|Egitto|Il Cairo|F|Egypt
+ly|Libia|Tripoli|F
+tn|Tunisia|Tunisi|F|Tunisia
+dz|Algeria|Algeri|F
+ma|Marocco|Rabat|F|Morocco
+sn|Senegal|Dakar|F
+ml|Mali|Bamako|F
+ng|Nigeria|Abuja|F|Nigeria
+gh|Ghana|Accra|F
+ci|Costa d'Avorio||F
+cm|Camerun|Yaoundé|F
+et|Etiopia|Addis Abeba|F|Ethiopia
+ke|Kenya|Nairobi|F|Kenya
+tz|Tanzania||F|Tanzania
+ug|Uganda|Kampala|F
+rw|Ruanda|Kigali|F
+so|Somalia|Mogadiscio|F|Somalia
+er|Eritrea|Asmara|F
+ao|Angola|Luanda|F
+mz|Mozambico|Maputo|F|Mozambique
+mg|Madagascar|Antananarivo|F|Madagascar
+za|Sudafrica||F|South Africa
+na|Namibia|Windhoek|F
+zw|Zimbabwe|Harare|F
+sc|Seychelles|Victoria|F
+cv|Capo Verde|Praia|F
+us|Stati Uniti|Washington|N|United States of America
+ca|Canada|Ottawa|N|Canada
+mx|Messico|Città del Messico|N|Mexico
+gt|Guatemala|Città del Guatemala|N
+cu|Cuba|L'Avana|N|Cuba
+jm|Giamaica|Kingston|N
+do|Repubblica Dominicana|Santo Domingo|N
+ht|Haiti|Port-au-Prince|N
+cr|Costa Rica|San José|N
+pa|Panama|Panama|N
+br|Brasile|Brasilia|S|Brazil
+ar|Argentina|Buenos Aires|S|Argentina
+cl|Cile|Santiago|S|Chile
+uy|Uruguay|Montevideo|S
+py|Paraguay|Asunción|S
+bo|Bolivia||S|Bolivia
+pe|Perù|Lima|S|Peru
+ec|Ecuador|Quito|S|Ecuador
+co|Colombia|Bogotà|S|Colombia
+ve|Venezuela|Caracas|S|Venezuela
+au|Australia|Canberra|O|Australia
+nz|Nuova Zelanda|Wellington|O|New Zealand
+fj|Figi|Suva|O
+pg|Papua Nuova Guinea|Port Moresby|O

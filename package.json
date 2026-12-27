@@ -1,0 +1,23 @@
+{
+  "name": "chi-la-sa",
+  "version": "1.0.0",
+  "description": "Chi la sa? Quiz a due con pedine e percorso, ognuno dal suo telefono.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test",
+    "avvia": "node strumenti/server.mjs",
+    "giro": "node strumenti/prova-giro.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/nunito": "^6.0.1",
+    "@fontsource/lilita-one": "^6.0.0",
+    "d3-geo": "^3.1.2",
+    "flag-icons": "^7.10.0",
+    "puppeteer-core": "^26.3.0",
+    "simple-icons": "^16.42.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

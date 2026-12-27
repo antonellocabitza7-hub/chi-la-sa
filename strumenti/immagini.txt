@@ -1,0 +1,146 @@
+m|en|Eiffel Tower|Torre Eiffel|Parigi
+m|en|Statue of Liberty|Statua della Libertà|New York
+m|en|Big Ben|Big Ben|Londra
+m|en|Tower Bridge|Tower Bridge|Londra
+m|en|Brandenburg Gate|Porta di Brandeburgo|Berlino
+m|en|Neuschwanstein Castle|Castello di Neuschwanstein|Baviera
+m|en|Sagrada Família|Sagrada Família|Barcellona
+m|en|Alhambra|Alhambra|Granada
+m|en|Parthenon|Partenone|Atene
+m|en|Hagia Sophia|Santa Sofia|Istanbul
+m|en|Saint Basil's Cathedral|Cattedrale di San Basilio|Mosca
+m|en|Taj Mahal|Taj Mahal|Agra
+m|en|Great Wall of China|Grande muraglia|Cina
+m|en|Great Sphinx of Giza|Sfinge|Giza
+m|en|Petra|Petra|Giordania
+m|en|Machu Picchu|Machu Picchu|Perù
+m|en|Christ the Redeemer (statue)|Cristo Redentore|Rio de Janeiro
+m|en|Sydney Opera House|Teatro dell'Opera|Sydney
+m|en|Golden Gate Bridge|Golden Gate|San Francisco
+m|en|Mount Rushmore|Monte Rushmore|Sud Dakota
+m|en|Burj Khalifa|Burj Khalifa|Dubai
+m|en|Angkor Wat|Angkor Wat|Cambogia
+m|en|Stonehenge|Stonehenge|Salisbury
+m|en|Moai|Moai|Isola di Pasqua
+m|en|Chichen Itza|Chichén Itzá|Messico
+m|en|Mont-Saint-Michel|Mont Saint-Michel|Normandia
+m|en|Atomium|Atomium|Bruxelles
+m|en|Belém Tower|Torre di Belém|Lisbona
+m|en|Charles Bridge|Ponte Carlo|Praga
+m|en|Marina Bay Sands|Marina Bay Sands|Singapore
+m|en|Space Needle|Space Needle|Seattle
+m|en|Mole Antonelliana|Mole Antonelliana|Torino
+m|en|Colosseum|Colosseo|Roma
+m|en|Leaning Tower of Pisa|Torre pendente|Pisa
+m|en|Trevi Fountain|Fontana di Trevi|Roma
+m|en|Castel del Monte, Apulia|Castel del Monte|Andria
+m|en|Rialto Bridge|Ponte di Rialto|Venezia
+m|en|Royal Palace of Caserta|Reggia|Caserta
+m|en|Verona Arena|Arena|Verona
+m|en|Milan Cathedral|Duomo|Milano
+m|en|Florence Cathedral|Santa Maria del Fiore|Firenze
+m|en|Valle dei Templi|Valle dei Templi|Agrigento
+m|en|Trullo|Trulli|Alberobello
+m|en|Sacra di San Michele|Sacra di San Michele|Val di Susa
+m|it|Su Nuraxi|Su Nuraxi|Barumini
+m|it|Basilica di Nostra Signora di Bonaria|Basilica di Bonaria|Cagliari
+m|it|Bastione di Saint Remy|Bastione di Saint Remy|Cagliari
+m|it|Basilica della Santissima Trinità di Saccargia|Basilica di Saccargia|Codrongianos
+m|it|Tharros|Tharros|Cabras
+m|it|Faro di Capo Testa|Capo Testa|Santa Teresa Gallura
+q|en|Mona Lisa|La Gioconda|Leonardo da Vinci
+q|en|The Birth of Venus|Nascita di Venere|Sandro Botticelli
+q|en|The Starry Night|Notte stellata|Vincent van Gogh
+q|en|Girl with a Pearl Earring|Ragazza col turbante|Jan Vermeer
+q|en|The Scream|L'urlo|Edvard Munch
+q|en|The Kiss (Klimt)|Il bacio|Gustav Klimt
+q|en|The Creation of Adam|Creazione di Adamo|Michelangelo
+q|en|The School of Athens|La scuola di Atene|Raffaello
+q|en|The Night Watch|La ronda di notte|Rembrandt
+q|en|Las Meninas|Las Meninas|Diego Velázquez
+q|en|The Third of May 1808|Il 3 maggio 1808|Francisco Goya
+q|en|Liberty Leading the People|La Libertà che guida il popolo|Eugène Delacroix
+q|en|Impression, Sunrise|Impressione, levar del sole|Claude Monet
+q|en|Bal du moulin de la Galette|Ballo al Moulin de la Galette|Pierre-Auguste Renoir
+q|en|A Sunday Afternoon on the Island of La Grande Jatte|Una domenica pomeriggio sull'isola della Grande-Jatte|Georges Seurat
+q|en|The Great Wave off Kanagawa|La grande onda|Hokusai
+q|en|The Calling of St Matthew (Caravaggio)|Vocazione di san Matteo|Caravaggio
+q|en|The Kiss (Hayez)|Il bacio|Francesco Hayez
+q|en|The Fourth Estate (painting)|Il quarto stato|Giuseppe Pellizza da Volpedo
+q|en|Wanderer above the Sea of Fog|Viandante sul mare di nebbia|Caspar David Friedrich
+q|en|The Card Players|I giocatori di carte|Paul Cézanne
+q|en|Arnolfini Portrait|Ritratto dei coniugi Arnolfini|Jan van Eyck
+q|en|Lady with an Ermine|Dama con l'ermellino|Leonardo da Vinci
+q|en|The Tower of Babel (Bruegel)|Torre di Babele|Pieter Bruegel il Vecchio
+a|en|Red panda|Panda rosso|
+a|en|Axolotl|Axolotl|
+a|en|Platypus|Ornitorinco|
+a|en|Okapi|Okapi|
+a|en|Capybara|Capibara|
+a|en|Meerkat|Suricato|
+a|en|Quokka|Quokka|
+a|en|Fennec fox|Fennec|
+a|en|Shoebill|Becco a scarpa|
+a|en|Atlantic puffin|Pulcinella di mare|
+a|en|Echidna|Echidna|
+a|en|Pangolin|Pangolino|
+a|en|Giant anteater|Formichiere gigante|
+a|en|Mandrill|Mandrillo|
+a|en|Eurasian hoopoe|Upupa|
+a|en|Narwhal|Narvalo|
+a|en|Markhor|Markhor|
+a|en|Mouflon|Muflone|
+a|en|Eurasian lynx|Lince|
+a|en|Wolverine|Ghiottone|
+a|en|European badger|Tasso|
+a|en|Beech marten|Faina|
+a|en|Crested porcupine|Istrice|
+a|en|Tasmanian devil|Diavolo della Tasmania|
+a|en|Manatee|Lamantino|
+a|en|Cassowary|Casuario|
+a|en|Secretarybird|Serpentario|
+a|en|Saiga antelope|Saiga|
+a|en|Maned wolf|Crisocione|
+a|en|European bee-eater|Gruccione|
+p|en|Lionel Messi|Lionel Messi|sport
+p|en|Cristiano Ronaldo|Cristiano Ronaldo|sport
+p|en|Roberto Baggio|Roberto Baggio|sport
+p|en|Francesco Totti|Francesco Totti|sport
+p|en|Gigi Riva|Gigi Riva|sport
+p|en|Gianluigi Buffon|Gianluigi Buffon|sport
+p|en|Federica Pellegrini|Federica Pellegrini|sport
+p|en|Valentino Rossi|Valentino Rossi|sport
+p|en|Jannik Sinner|Jannik Sinner|sport
+p|en|Usain Bolt|Usain Bolt|sport
+p|en|Serena Williams|Serena Williams|sport
+p|en|Roger Federer|Roger Federer|sport
+p|en|Marco Pantani|Marco Pantani|sport
+p|en|Alberto Tomba|Alberto Tomba|sport
+p|en|Michael Schumacher|Michael Schumacher|sport
+p|en|Gianfranco Zola|Gianfranco Zola|sport
+p|en|Sophia Loren|Sophia Loren|spettacolo
+p|en|Roberto Benigni|Roberto Benigni|spettacolo
+p|en|Monica Bellucci|Monica Bellucci|spettacolo
+p|en|Leonardo DiCaprio|Leonardo DiCaprio|spettacolo
+p|en|Julia Roberts|Julia Roberts|spettacolo
+p|en|Tom Hanks|Tom Hanks|spettacolo
+p|en|Raffaella Carrà|Raffaella Carrà|spettacolo
+p|en|Mike Bongiorno|Mike Bongiorno|spettacolo
+p|en|Carlo Verdone|Carlo Verdone|spettacolo
+p|en|Totò|Totò|spettacolo
+p|en|Alberto Sordi|Alberto Sordi|spettacolo
+p|en|Angelina Jolie|Angelina Jolie|spettacolo
+p|en|Meryl Streep|Meryl Streep|spettacolo
+p|en|Charlie Chaplin|Charlie Chaplin|spettacolo
+p|en|Audrey Hepburn|Audrey Hepburn|spettacolo
+p|en|Marilyn Monroe|Marilyn Monroe|spettacolo
+p|en|Albert Einstein|Albert Einstein|cultura
+p|en|Rita Levi-Montalcini|Rita Levi-Montalcini|cultura
+p|en|Grazia Deledda|Grazia Deledda|sardegna
+p|en|Giuseppe Garibaldi|Giuseppe Garibaldi|storia
+p|en|Winston Churchill|Winston Churchill|storia
+p|en|John F. Kennedy|John F. Kennedy|storia
+p|en|Mahatma Gandhi|Mahatma Gandhi|storia
+p|en|Nelson Mandela|Nelson Mandela|storia
+p|en|Napoleon|Napoleone|storia
+p|en|Giuseppe Verdi|Giuseppe Verdi|cultura

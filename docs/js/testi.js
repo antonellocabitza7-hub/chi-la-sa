@@ -1,0 +1,37 @@
+// Penitenze e domande "Voi due": testi liberi, facili da cambiare.
+export const penitenze=[
+'Prepara un caffè (o una tisana) all\'altro.','Massaggio alle spalle di due minuti, cronometro alla mano.','Fai un complimento sincero, guardando l\'altro negli occhi.','Canta il ritornello di una canzone scelta dall\'altro.','Parla in sardo fino alla prossima domanda.','Imita una persona che conoscete tutti e due: l\'altro deve indovinare.','Racconta il momento più buffo che avete vissuto insieme.','Fai dieci piegamenti, o almeno provaci.','Porta all\'altro un bicchiere d\'acqua come un cameriere di gran classe.','Balla per trenta secondi senza musica.','Di\' tre cose che ti piacciono dell\'altro.','Il prossimo turno lo giochi con la mano sinistra.','Lava tu i piatti stasera.','Imita il verso di un animale scelto dall\'altro.','Racconta una barzelletta. Se non fa ridere, un\'altra.','Fai una foto buffa insieme, adesso.','L\'altro sceglie il prossimo film da vedere.','Un bacio, senza discutere.','Recita una poesia che ricordi dalla scuola.','Cammina come un modello fino alla porta e torna.','Descrivi l\'altro come se fosse un piatto del menù.','Non puoi dire "no" fino alla prossima casella.','Fai il telecronista di quello che sta facendo l\'altro per trenta secondi.','Scrivi all\'altro un messaggio dolce, da leggere a fine partita.','Prometti una colazione a letto, con data.','Fai un brindisi solenne in onore dell\'altro.','Di\' lo scioglilingua "Trentatré trentini" senza sbagliare.','Tieni un cucchiaino in equilibrio sul naso per cinque secondi.','Dai un nome da nobile all\'altro: lo userai fino alla fine.','Un abbraccio di venti secondi.'];
+// {S} diventa il nome di chi deve dire la verità.
+export const voidue=[
+['Quale pizza sceglie {S}?',['Margherita','Diavola','Quattro formaggi','Capricciosa']],
+['Cosa farebbe {S} con 1.000 euro trovati per terra?',['Un viaggio','Li mette da parte','Shopping','Li restituisce']],
+['Quale vacanza sogna {S}?',['Mare e basta','Una grande città','Montagna','Un viaggio avventura']],
+['A colazione {S} vuole soprattutto:',['Dolce','Salato','Solo caffè','Niente']],
+['Quale gusto di gelato sceglie {S}?',['Cioccolato','Frutta','Pistacchio o nocciola','Crema o stracciatella']],
+['Quale lavoro di casa odia di più {S}?',['Stirare','Lavare i piatti','Pulire il bagno','Fare il letto']],
+['Chi ha ragione di solito, secondo {S}?',['Io','L\'altro','Un po\' e un po\'','Dipende da chi racconta']],
+['Se piove di domenica, {S} vuole:',['Divano e film','Cucinare','Uscire lo stesso','Dormire']],
+['Quale superpotere vorrebbe {S}?',['Volare','Diventare invisibile','Leggere nel pensiero','Fermare il tempo']],
+['Qual è la stagione preferita di {S}?',['Primavera','Estate','Autunno','Inverno']],
+['Cosa fa arrabbiare di più {S}?',['Il ritardo','Il disordine','Le bugie','Non essere ascoltato']],
+['Quale animale vorrebbe in casa {S}?',['Cane','Gatto','Nessuno','Qualcosa di strano']],
+['Quanto dovrebbe durare una serata perfetta per {S}?',['Alle dieci a letto','Fino a mezzanotte','Fino alle due','Fino all\'alba']],
+['Cosa salverebbe {S} per primo dal frigo?',['Un dolce','Il formaggio','Gli avanzi di ieri','Una birra']],
+['Che spettatore è {S} al cinema?',['Commenta tutto','Si addormenta','Si commuove','Mangia e basta']],
+['Quale serata sceglie {S}?',['Cena fuori','Pizza sul divano','Festa con amici','Passeggiata']],
+['In macchina {S} preferisce:',['Guidare','Scegliere la musica','Dormire','Dare indicazioni']],
+['Se vincesse un viaggio, {S} andrebbe in:',['America','Giappone','Nord Europa','Un\'isola tropicale']],
+['Come reagisce {S} a una sorpresa?',['Piange','Ride','Sospetta qualcosa','Resta senza parole']],
+['Quanti minuti servono a {S} per uscire di casa?',['Cinque','Quindici','Trenta','Meglio non chiedere']],
+['Cosa cucina meglio {S}?',['Primi','Secondi','Dolci','Meglio ordinare']],
+['Di cosa ha più paura {S}?',['Insetti','Altezza','Buio','Dentista']],
+['Quale regalo preferisce {S}?',['Utile','Romantico','Fatto a mano','Un\'esperienza insieme']],
+['Quando litigate, {S} di solito:',['Tiene il muso','Fa subito la pace','Parla finché non si risolve','Fa finta di niente']],
+['Quale musica ascolta {S} in macchina?',['Italiana','Straniera','Quella dell\'adolescenza','Radio e notizie']],
+['Quale momento della giornata è il migliore per {S}?',['Mattina','Pomeriggio','Sera','Notte']],
+['Se fosse un dolce, {S} sarebbe:',['Seadas','Tiramisù','Torta della nonna','Cioccolato fondente']],
+['Cosa guarda per primo {S} sul telefono al mattino?',['Messaggi','Notizie','Social','L\'ora, e si riaddormenta']],
+['Quale epoca visiterebbe {S}?',['Antica Roma','Medioevo','Anni Sessanta','Il futuro']],
+['Cosa ordina {S} al bar in estate?',['Caffè','Spritz o birra','Gelato','Acqua fresca']],
+['Quale lavoro farebbe {S} in un\'altra vita?',['Recitare o cantare','Cucinare','Coltivare la terra','Andare nello spazio']],
+['Quale di questi difetti ammette {S}?',['Testardaggine','Permalosità','Disordine','Nessuno: perfezione']]];

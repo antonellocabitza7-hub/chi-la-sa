@@ -1,0 +1,4 @@
+node_modules/
+prove/
+.DS_Store
+*.log

@@ -1,0 +1,211 @@
+Domenico Modugno|Nel blu dipinto di blu|1958|i
+Adriano Celentano|Azzurro|1968|i
+Adriano Celentano|Il ragazzo della via Gluck|1966|i
+Gino Paoli|Sapore di sale|1963|i
+Gino Paoli|Il cielo in una stanza|1960|i
+Mina|Parole parole|1972|i
+Mina|Se telefonando|1966|i
+Mina|Tintarella di luna|1959|i
+Lucio Battisti|La canzone del sole|1971|i
+Lucio Battisti|Il mio canto libero|1972|i
+Lucio Battisti|Acqua azzurra, acqua chiara|1969|i
+Lucio Battisti|Ancora tu|1976|i
+Lucio Dalla|Caruso|1986|i
+Lucio Dalla|L'anno che verrà|1979|i
+Lucio Dalla|4 marzo 1943|1971|i
+Fabrizio De André|Bocca di rosa|1967|i
+Fabrizio De André|La canzone di Marinella|1964|i
+Fabrizio De André|Don Raffaè|1990|i
+Francesco De Gregori|Rimmel|1975|i
+Francesco De Gregori|La leva calcistica della classe '68|1982|i
+Rino Gaetano|Ma il cielo è sempre più blu|1975|i
+Rino Gaetano|Gianna|1978|i
+Vasco Rossi|Albachiara|1979|i
+Vasco Rossi|Vita spericolata|1983|i
+Vasco Rossi|Sally|1996|i
+Vasco Rossi|Rewind|1998|i
+Ligabue|Certe notti|1995|i
+Ligabue|Piccola stella senza cielo|1990|i
+Ligabue|Balliamo sul mondo|1990|i
+Zucchero|Baila (Sexy Thing)|2001|i
+Zucchero|Diamante|1989|i
+Zucchero|Con le mani|1987|i
+Eros Ramazzotti|Più bella cosa|1996|i
+Eros Ramazzotti|Adesso tu|1986|i
+Laura Pausini|La solitudine|1993|i
+Laura Pausini|Strani amori|1994|i
+Tiziano Ferro|Xdono|2001|i
+Tiziano Ferro|Sere nere|2003|i
+Tiziano Ferro|Non me lo so spiegare|2003|i
+Lunapop|50 Special|1999|i
+Lunapop|Qualcosa di grande|2000|i
+Cesare Cremonini|Marmellata #25|2005|i
+883|Hanno ucciso l'uomo ragno|1992|i
+883|Sei un mito|1993|i
+883|Come mai|1993|i
+883|Gli anni|1995|i
+883|Nord sud ovest est|1993|i
+Jovanotti|L'ombelico del mondo|1995|i
+Jovanotti|A te|2008|i
+Jovanotti|Serenata rap|1994|i
+Jovanotti|Bella|1997|i
+Biagio Antonacci|Se è vero che ci sei|2001|i
+Biagio Antonacci|Sognami|2007|i
+Nek|Laura non c'è|1997|i
+Nek|Fatti avanti amore|2015|i
+Negramaro|Mentre tutto scorre|2005|i
+Negramaro|Estate|2005|i
+Modà|La notte|2011|i
+Subsonica|Tutti i miei sbagli|2000|i
+Tiromancino|Per me è importante|2002|i
+Tiromancino|Due destini|2000|i
+Daniele Silvestri|Salirò|2002|i
+Carmen Consoli|Confusa e felice|1997|i
+Elisa|Luce (Tramonti a nord est)|2001|i
+Elisa|Gli ostacoli del cuore|2006|i
+Giorgia|Come saprei|1995|i
+Giorgia|Gocce di memoria|2003|i
+Emma|Non è l'inferno|2012|i
+Marco Mengoni|L'essenziale|2013|i
+Marco Mengoni|Guerriero|2014|i
+Marco Mengoni|Due vite|2023|i
+Mahmood|Soldi|2019|i
+Mahmood & Blanco|Brividi|2022|i
+Måneskin|Zitti e buoni|2021|i
+Måneskin|Torna a casa|2018|i
+Ultimo|Il ballo delle incertezze|2018|i
+Francesco Gabbani|Occidentali's Karma|2017|i
+Angelina Mango|La noia|2024|i
+Annalisa|Bellissima|2022|i
+Annalisa|Mon amour|2023|i
+Fedez & J-AX|Vorrei ma non posto|2016|i
+Takagi & Ketra|Amore e capoeira|2018|i
+Baby K|Roma-Bangkok|2015|i
+Colapesce Dimartino|Musica leggerissima|2021|i
+La Rappresentante di Lista|Ciao ciao|2022|i
+Olly|Balorda nostalgia|2025|i
+Lucio Corsi|Volevo essere un duro|2025|i
+Umberto Tozzi|Gloria|1979|i
+Umberto Tozzi|Ti amo|1977|i
+Ricchi e Poveri|Sarà perché ti amo|1981|i
+Ricchi e Poveri|Mamma Maria|1982|i
+Toto Cutugno|L'italiano|1983|i
+Al Bano & Romina Power|Felicità|1982|i
+Matia Bazar|Vacanze romane|1983|i
+Matia Bazar|Ti sento|1985|i
+Raffaella Carrà|A far l'amore comincia tu|1976|i
+Raffaella Carrà|Tanti auguri|1978|i
+Raf|Self Control|1984|i
+Gazebo|I Like Chopin|1983|i
+Sabrina Salerno|Boys|1987|i
+Franco Battiato|Centro di gravità permanente|1981|i
+Franco Battiato|La cura|1996|i
+Franco Battiato|Cuccurucucù|1981|i
+Gianna Nannini|Bello e impossibile|1986|i
+Gianna Nannini|Sei nell'anima|2006|i
+Loredana Bertè|Non sono una signora|1982|i
+Loredana Bertè|E la luna bussò|1979|i
+Mia Martini|Almeno tu nell'universo|1989|i
+Pino Daniele|Quando|1991|i
+Pino Daniele|Napule è|1977|i
+Antonello Venditti|Notte prima degli esami|1984|i
+Antonello Venditti|Ricordati di me|1988|i
+Claudio Baglioni|Questo piccolo grande amore|1972|i
+Claudio Baglioni|Strada facendo|1981|i
+Renato Zero|Il cielo|1977|i
+Renato Zero|Cercami|1998|i
+Pooh|Uomini soli|1990|i
+Pooh|Piccola Katy|1968|i
+Nomadi|Io vagabondo|1972|i
+Edoardo Bennato|Il gatto e la volpe|1977|i
+Samuele Bersani|Giudizi universali|1997|i
+Lucio Battisti|E penso a te|1972|i
+Riccardo Cocciante|Margherita|1976|i
+Marco Masini|T'innamorerai|1993|i
+Paola & Chiara|Vamos a bailar|2000|i
+Eiffel 65|Blue (Da Ba Dee)|1998|i
+Gigi D'Agostino|L'amour toujours|1999|i
+Gala|Freed from Desire|1996|i
+Corona|The Rhythm of the Night|1993|i
+Tazenda|Pitzinnos in sa gherra|1992|i
+Marisa Sannia|Casa bianca|1968|i
+Cristina D'Avena|Occhi di gatto|1985|t
+Cristina D'Avena|Kiss me Licia|1985|t
+Cristina D'Avena|Una spada per Lady Oscar|1990|t
+Cristina D'Avena|Mila e Shiro due cuori nella pallavolo|1986|t
+Giorgio Vanni|Dragon Ball|1999|t
+Actarus|Ufo Robot|1978|t
+Queen|Bohemian Rhapsody|1975|s
+Queen|We Will Rock You|1977|s
+Queen|I Want to Break Free|1984|s
+Queen|Don't Stop Me Now|1979|s
+The Beatles|Hey Jude|1968|s
+The Beatles|Yesterday|1965|s
+The Beatles|Let It Be|1970|s
+The Rolling Stones|(I Can't Get No) Satisfaction|1965|s
+Michael Jackson|Billie Jean|1982|s
+Michael Jackson|Thriller|1982|s
+Michael Jackson|Beat It|1982|s
+Madonna|Like a Virgin|1984|s
+Madonna|La isla bonita|1986|s
+ABBA|Dancing Queen|1976|s
+ABBA|Mamma Mia|1975|s
+Gloria Gaynor|I Will Survive|1978|s
+Eagles|Hotel California|1976|s
+Pink Floyd|Another Brick in the Wall, Pt. 2|1979|s
+Led Zeppelin|Stairway to Heaven|1971|s
+AC/DC|Back in Black|1980|s
+Guns N' Roses|Sweet Child O' Mine|1987|s
+Nirvana|Smells Like Teen Spirit|1991|s
+U2|With or Without You|1987|s
+U2|One|1991|s
+The Police|Every Breath You Take|1983|s
+Europe|The Final Countdown|1986|s
+a-ha|Take On Me|1985|s
+Cyndi Lauper|Girls Just Want to Have Fun|1983|s
+Survivor|Eye of the Tiger|1982|s
+Bon Jovi|Livin' on a Prayer|1986|s
+George Michael|Careless Whisper|1984|s
+Wham!|Wake Me Up Before You Go-Go|1984|s
+Whitney Houston|I Will Always Love You|1992|s
+Céline Dion|My Heart Will Go On|1997|s
+Spice Girls|Wannabe|1996|s
+Backstreet Boys|I Want It That Way|1999|s
+Britney Spears|...Baby One More Time|1998|s
+Aqua|Barbie Girl|1997|s
+Oasis|Wonderwall|1995|s
+The Cranberries|Zombie|1994|s
+R.E.M.|Losing My Religion|1991|s
+Los Del Rio|Macarena|1993|s
+Ricky Martin|Livin' la Vida Loca|1999|s
+Shakira|Whenever, Wherever|2001|s
+Shakira|Hips Don't Lie|2006|s
+Las Ketchup|Aserejé|2002|s
+Eminem|Lose Yourself|2002|s
+Coldplay|Viva la Vida|2008|s
+Coldplay|The Scientist|2002|s
+Lady Gaga|Bad Romance|2009|s
+Lady Gaga|Poker Face|2008|s
+Beyoncé|Crazy in Love|2003|s
+Rihanna|Umbrella|2007|s
+Adele|Someone Like You|2011|s
+Adele|Rolling in the Deep|2010|s
+Michel Teló|Ai se eu te pego|2011|s
+PSY|Gangnam Style|2012|s
+Pharrell Williams|Happy|2013|s
+Mark Ronson|Uptown Funk|2014|s
+Ed Sheeran|Shape of You|2017|s
+Ed Sheeran|Perfect|2017|s
+Luis Fonsi|Despacito|2017|s
+Alvaro Soler|El mismo sol|2015|s
+Miley Cyrus|Flowers|2023|s
+Harry Styles|As It Was|2022|s
+The Weeknd|Blinding Lights|2019|s
+Dua Lipa|Levitating|2020|s
+Gotye|Somebody That I Used to Know|2011|s
+Bob Marley & The Wailers|No Woman, No Cry|1974|s
+Bee Gees|Stayin' Alive|1977|s
+John Lennon|Imagine|1971|s
+Frank Sinatra|My Way|1969|s
+Elvis Presley|Jailhouse Rock|1957|s
+David Bowie|Heroes|1977|s

@@ -1,0 +1,98 @@
+// Pesca le domande. Ogni domanda: {id,cat,tipo,testo,opz[4],ok,img?,sagoma?,audio?,nota?,fonte?}
+import {domande,paesi,regioni,foto,canzoni,loghi,altriMarchi} from './banca.js';
+import {frasi,rebus,altri as ALTRI} from './film.js';
+import {scene} from './scene.js';
+import {voidue} from './testi.js';
+
+export const CATEGORIE=[
+ ['musica','Musica'],['bandiere','Bandiere'],['geografia','Geografia'],['storia','Storia'],['sport','Sport'],
+ ['spettacolo','Spettacolo'],['gossip','Gossip'],['cultura','Cultura'],['scienza','Scienza'],['immagini','Immagini'],['sardegna','Sardegna'],['marchi','Loghi e marchi'],['frasi','Film: frasi'],['disegni','Film: disegni'],['rebus','Film: rebus'],['proverbi','Proverbi'],['voidue','Voi due']];
+export const NOME=Object.fromEntries(CATEGORIE);
+
+export const mescola=(a,r=Math.random)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const uno=(a,r)=>a[Math.floor(r()*a.length)];
+const unici=a=>[...new Set(a)];
+
+function completa(q,giusta,sbagliate,r){
+  const opz=mescola([giusta,...unici(sbagliate).filter(x=>x!==giusta).slice(0,3)],r);
+  return {...q,opz,ok:opz.indexOf(giusta)};
+}
+// Bandiere che si confondono: fanno da risposte sbagliate tra loro.
+const SIMILI=['it ie ci mx hu bg','fr nl lu ru hr py si sk rs','no is dk se fi','ro md ad','co ec ve','au nz fj gb','id mc pl sg at','ml sn gn cm gh et bo','us my','jo ae kw qa bh','ar uy gt','jp bd','de be','ch dk ge','lv at qa bh','ee lt ua','cz ph sk cu','tr tn dz pk az','cr th nl kp','gb us au nz'].map(s=>s.split(' '));
+const UGUALI=new Set(['id','mc']);
+const perCodice=Object.fromEntries(paesi.map(p=>[p[0],p]));
+
+function paesiVicini(p,r,filtro=()=>true){
+  const sim=mescola(unici(SIMILI.filter(g=>g.includes(p[0])).flat()),r).map(c=>perCodice[c]).filter(Boolean);
+  const cont=mescola(paesi.filter(x=>x[3]===p[3]),r), resto=mescola(paesi,r);
+  // Indonesia e Monaco hanno la stessa bandiera: mai insieme
+  return unici([...sim.slice(0,2),...cont,...resto]).filter(x=>x!==p&&filtro(x)&&!(UGUALI.has(x[0])&&(UGUALI.has(p[0])||r()<.5)));
+}
+
+function costruisci(){
+  const M={}; for(const [c] of CATEGORIE)M[c]=[];
+  for(const [cat,testo,[g,...s],nota] of domande)
+    M[cat].push({id:'d:'+testo,fa:r=>completa({cat,tipo:'testo',testo,nota},g,s,r)});
+  for(const p of paesi){
+    M.bandiere.push({id:'b:'+p[0],fa:r=>completa({cat:'bandiere',tipo:'bandiera',testo:'Di quale Paese è questa bandiera?',img:`bandiere/${p[0]}.svg`,nota:p[2]?`La capitale è ${p[2]}.`:undefined},p[1],paesiVicini(p,r).map(x=>x[1]),r)});
+    if(p[2]&&p[2]!==p[1])M.geografia.push({id:'c:'+p[0],peso:.35,fa:r=>completa({cat:'geografia',tipo:'testo',testo:`Qual è la capitale di questo Paese: ${p[1]}?`,mini:`bandiere/${p[0]}.svg`},p[2],paesiVicini(p,r,x=>x[2]).map(x=>x[2]),r)});
+    if(p[4])M.geografia.push({id:'s:'+p[0],peso:.6,fa:r=>completa({cat:'geografia',tipo:'sagoma',testo:'Quale Paese ha questa forma?',sagoma:p[4]},p[1],paesiVicini(p,r,x=>x[4]).map(x=>x[1]),r)});
+  }
+  for(const g of regioni){
+    M.geografia.push({id:'r:'+g[0],peso:.8,fa:r=>completa({cat:'geografia',tipo:'sagoma',testo:'Quale regione italiana è?',sagoma:g[2]},g[0],mescola(regioni,r).map(x=>x[0]),r)});
+    M.geografia.push({id:'k:'+g[0],peso:.5,fa:r=>completa({cat:'geografia',tipo:'testo',testo:`Qual è il capoluogo di regione? ${g[0]}`},g[1],mescola(regioni,r).map(x=>x[1]),r)});
+  }
+  const F=g=>foto.filter(x=>x[0]===g);
+  for(const f of foto){
+    const [g,n,x,img,fonte]=f, base={cat:'immagini',tipo:'foto',img,fonte}, altri=(i,r,flt=()=>true)=>mescola(F(g).filter(y=>y!==f&&flt(y)),r).map(y=>y[i]);
+    if(g==='m'){
+      M.immagini.push({id:'fm:'+n,fa:r=>completa({...base,testo:'Dove si trova?',nota:n+'.'},x,altri(2,r),r)});
+    }else if(g==='q'){
+      const t=F('q').filter(y=>y[1]===n).length>1;
+      M.immagini.push({id:'fq:'+n+x,fa:r=>!t&&r()<.4?completa({...base,testo:'Come si intitola questo quadro?',nota:'È di '+x+'.'},n,altri(1,r),r):completa({...base,testo:'Chi ha dipinto questo quadro?',nota:n+'.'},x,altri(2,r),r)});
+    }else if(g==='a'){
+      M.immagini.push({id:'fa:'+n,fa:r=>completa({...base,testo:'Che animale è?'},n,altri(1,r),r)});
+    }else{
+      const sesso=DONNE.has(n), simili=y=>DONNE.has(y[1])===sesso;
+      const q={id:'fp:'+n,fa:r=>completa({...base,testo:'Chi è?'},n,[...altri(1,r,y=>simili(y)&&y[2]===x),...altri(1,r,simili)],r)};
+      M.immagini.push(q);
+      if(x==='sport'||x==='spettacolo')M[x].push({...q,peso:.5,fa:r=>({...q.fa(r),cat:x})});
+    }
+  }
+  for(const c of canzoni){
+    const [a,t,y,k,i,p]=c, base={cat:'musica',tipo:'musica',audio:{i,p}};
+    const vicine=(r,flt=()=>true)=>mescola(canzoni.filter(z=>z!==c&&z[3]===k&&flt(z)),r).sort((u,v)=>Math.abs(u[2]-y)-Math.abs(v[2]-y)+(r()-.5)*24);
+    M.musica.push({id:'mt:'+a+t,fa:r=>{
+      const v=r();
+      if(k!=='t'&&v<.38)return completa({...base,testo:'Chi canta?',nota:`${t}, ${y}.`},a,vicine(r,z=>z[0]!==a).map(z=>z[0]),r);
+      if(k!=='t'&&v<.5){const s=[y-12,y-8,y-4,y+4,y+8,y+12].filter(n=>n<=2026);return completa({...base,testo:'In che anno è uscita?',nota:`${t}, ${a}.`},String(y),mescola(s,r).map(String),r)}
+      return completa({...base,testo:k==='t'?'Che sigla è?':'Che canzone è?',nota:`${a}, ${y}.`},t,vicine(r).map(z=>z[1]),r);
+    }});
+  }
+  const extra=Object.fromEntries(altriMarchi);
+  for(const [g,n] of loghi)M.marchi.push({id:'l:'+n,fa:r=>completa({cat:'marchi',tipo:'logo',testo:'Che marchio è?',figura:n},n,mescola([...loghi.filter(x=>x[0]===g).map(x=>x[1]),...(extra[g]||[])],r),r)});
+  const T={i:[],s:[],c:[]}; for(const [,t,g] of [...frasi,...rebus])T[g].push(t); for(const [t,g] of scene)T[g].push(t); for(const g in T)T[g]=unici([...T[g],...ALTRI[g]]);
+  const film=(t,g,r)=>mescola(T[g].filter(x=>!x.startsWith(t)&&!t.startsWith(x)),r); // mai Rocky insieme a Rocky IV
+  for(const [f,t,g] of frasi)M.frasi.push({id:'ff:'+f,fa:r=>completa({cat:'frasi',tipo:'testo',testo:`In quale film si dice: "${f}"`},t,film(t,g,r),r)});
+  for(const [f,t,g] of rebus)M.rebus.push({id:'fe:'+f,fa:r=>completa({cat:'rebus',tipo:'rebus',testo:'Che film è?',figura:f},t,film(t,g,r),r)});
+  for(const [t,g] of scene)M.disegni.push({id:'fd:'+t,fa:r=>completa({cat:'disegni',tipo:'scena',testo:'Che film è?',figura:t},t,film(t,g,r),r)});
+  return M;
+}
+const DONNE=new Set(['Federica Pellegrini','Serena Williams','Sophia Loren','Monica Bellucci','Julia Roberts','Raffaella Carrà','Angelina Jolie','Meryl Streep','Audrey Hepburn','Marilyn Monroe','Rita Levi-Montalcini','Grazia Deledda']);
+export const MAZZO=costruisci();
+export const totale=()=>Object.values(MAZZO).reduce((s,a)=>s+a.length,0)+voidue.length;
+
+// usate: Set di id già usciti (si azzera da sola quando una categoria è finita)
+export function pesca(cat,usate,r=Math.random){
+  let L=MAZZO[cat].filter(q=>!usate.has(q.id));
+  if(!L.length){for(const q of MAZZO[cat])usate.delete(q.id);L=MAZZO[cat]}
+  let q; for(let i=0;i<60;i++){q=uno(L,r);if(r()<(q.peso??1))break}
+  usate.add(q.id); return {id:q.id,...q.fa(r)};
+}
+export function pescaVoiDue(nome,personali,usate,r=Math.random){
+  const T=[...personali.map(p=>[p.t,p.o]),...voidue];
+  let L=T.filter(x=>!usate.has('v:'+x[0])); if(!L.length){T.forEach(x=>usate.delete('v:'+x[0]));L=T}
+  const pers=L.filter(x=>personali.some(p=>p.t===x[0])), x=pers.length&&r()<.5?uno(pers,r):uno(L,r);
+  usate.add('v:'+x[0]);
+  return {id:'v:'+x[0],cat:'voidue',tipo:'voidue',testo:x[0].replaceAll('{S}',nome),opz:[...x[1]],ok:-1};
+}
