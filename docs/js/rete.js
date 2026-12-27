@@ -1,4 +1,4 @@
-// Collegamento tra i due telefoni. I messaggi passano, cifrati con il codice della partita,
+// Collegamento tra i telefoni (uno ospita, da uno a tre si uniscono). I messaggi passano, cifrati con il codice della partita,
 // da due servizi pubblici gratuiti (MQTT su WebSocket) usati insieme: se uno cade resta l'altro.
 export const SERVIZI=['wss://broker.hivemq.com:8884/mqtt','wss://broker.emqx.io:8084/mqtt'];
 const enc=new TextEncoder(),dec=new TextDecoder(),caso=()=>Math.random().toString(36).slice(2,12);
@@ -23,26 +23,27 @@ class Filo{ // una connessione a un servizio
   sveglia(){if(this.chiuso)return;if(!this.w||this.w.readyState>1){this.att=0;this.apri()}}
   chiudi(){this.chiuso=true;clearInterval(this.ping);clearTimeout(this.rit);try{this.w.close()}catch{}}
 }
-async function chiave(codice){const sub=globalThis.crypto?.subtle;if(!sub)return{topic:'chilasa1/x'+codice,k:null};
+async function chiave(codice){const sub=globalThis.crypto?.subtle;if(!sub)return{topic:'chilasa2/x'+codice,k:null};
   const h=new Uint8Array(await sub.digest('SHA-256',enc.encode('chi-la-sa/stanza/'+codice)));
   const b=await sub.importKey('raw',enc.encode(codice),'PBKDF2',false,['deriveKey']);
   const k=await sub.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:enc.encode('chi-la-sa'),iterations:60000},b,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
-  return{topic:'chilasa1/'+[...h.slice(0,10)].map(x=>x.toString(16).padStart(2,'0')).join(''),k}}
+  return{topic:'chilasa2/'+[...h.slice(0,10)].map(x=>x.toString(16).padStart(2,'0')).join(''),k}}
 
 export class Rete{
-  // suMessaggio(m) riceve ogni messaggio dell'altro una volta sola
-  constructor({codice,id,suMessaggio,suStato=()=>{},servizi=SERVIZI}){Object.assign(this,{codice,id,suMessaggio,suStato,visti:new Set(),attesa:new Map(),fili:[],ultimo:0,chiusa:false});this.avvia(servizi)}
+  // suMessaggio(m) riceve ogni messaggio una volta sola. Chi ospita sente solo gli altri, gli altri sentono solo chi ospita.
+  constructor({codice,id,ospite=false,suMessaggio,suStato=()=>{},servizi=SERVIZI}){Object.assign(this,{codice,id,ospite,suMessaggio,suStato,ultimi:new Map(),visti:new Set(),attesa:new Map(),fili:[],ultimo:0,chiusa:false});this.avvia(servizi)}
   async avvia(servizi){const{topic,k}=await chiave(this.codice);if(this.chiusa)return;this.k=k;this.fili=servizi.map(u=>new Filo(u,topic,b=>this.arriva(b),()=>this.suStato(this.attiva)));
     this.giro=setInterval(()=>this.rimanda(),1200);this.sv=()=>{if(!globalThis.document||!document.hidden)this.fili.forEach(f=>f.sveglia())};globalThis.document?.addEventListener('visibilitychange',this.sv);globalThis.window?.addEventListener('online',this.sv)}
   get attiva(){return this.fili.some(f=>f.vivo)}
   async arriva(b){try{let t;if(b[0]===1){if(!this.k)return;t=dec.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(1,13)},this.k,b.slice(13)))}else t=dec.decode(b.slice(1));
-      const m=JSON.parse(t);if(m.da===this.id||(m.per&&m.per!==this.id))return;if(m.conf){this.attesa.delete(m.conf);this.ultimo=Date.now();return}
-      if(m.c)this.manda({conf:m.m,per:m.da});if(this.visti.has(m.m))return;this.visti.add(m.m);if(this.visti.size>600)this.visti=new Set([...this.visti].slice(-300));this.ultimo=Date.now();this.suMessaggio(m)}catch{}}
-  async manda(m){m={m:caso(),...m,da:this.id};const t=enc.encode(JSON.stringify(m));let p;
+      const m=JSON.parse(t);if(m.da===this.id||!!m.o===this.ospite||(m.per&&m.per!==this.id))return;this.ultimo=Date.now();this.ultimi.set(m.da,this.ultimo);
+      if(m.conf){const x=this.attesa.get(m.conf);if(x){x.da?.delete(m.da);if(!x.da?.size)this.attesa.delete(m.conf)}return}
+      if(m.c)this.manda({conf:m.m,per:m.da});if(this.visti.has(m.m))return;this.visti.add(m.m);if(this.visti.size>600)this.visti=new Set([...this.visti].slice(-300));this.suMessaggio(m)}catch{}}
+  async manda(m){m={m:caso(),...m,da:this.id};if(this.ospite)m.o=1;const t=enc.encode(JSON.stringify(m));let p;
     if(this.k){const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},this.k,t));p=new Uint8Array(13+c.length);p[0]=1;p.set(iv,1);p.set(c,13)}else{p=new Uint8Array(1+t.length);p.set(t,1)}
     return this.fili.map(f=>f.manda(p)).some(Boolean)}
-  // messaggio importante: si ripete finché l'altro non conferma
-  sicuro(m){m={m:caso(),c:1,...m};this.attesa.set(m.m,{m,n:0,t:Date.now()});this.manda(m)}
+  // messaggio importante: si ripete finché non l'hanno confermato tutti (da = elenco di chi deve riceverlo)
+  sicuro(m,da){m={m:caso(),c:1,...m};this.attesa.set(m.m,{m,n:0,da:da&&new Set(da)});this.manda(m)}
   rimanda(){for(const[k,x]of this.attesa){if(++x.n>25)this.attesa.delete(k);else this.manda(x.m)}}
   chiudi(){this.chiusa=true;clearInterval(this.giro);this.fili.forEach(f=>f.chiudi());globalThis.document?.removeEventListener('visibilitychange',this.sv);globalThis.window?.removeEventListener('online',this.sv)}
 }

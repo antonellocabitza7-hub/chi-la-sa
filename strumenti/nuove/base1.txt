@@ -1,0 +1,135 @@
+# tecnologia
+Che cosa vuol dire la sigla PDF, il formato dei documenti?|Portable Document Format|Personal Data File|Printed Document Form|Public Digital Folder
+Che cosa vuol dire la W tripla di www?|World Wide Web|World Web Window|Wide World Wire|Web Wireless World
+Chi ha inventato il World Wide Web?|Tim Berners-Lee|Bill Gates|Steve Jobs|Mark Zuckerberg|Lavorava al CERN di Ginevra.
+Chi fondò la Apple con Steve Jobs e Ronald Wayne?|Steve Wozniak|Bill Gates|Paul Allen|Larry Page
+Chi fondò la Microsoft con Bill Gates?|Paul Allen|Steve Wozniak|Steve Ballmer|Jeff Bezos
+Chi ha fondato Amazon?|Jeff Bezos|Elon Musk|Jack Ma|Larry Page
+Che cosa vendeva Amazon agli inizi?|Libri|Scarpe|Giocattoli|Dischi
+In che anno uscì il primo iPhone?|2007|2003|2010|2005
+In che anno è nato Facebook?|2004|1999|2008|2001
+Quale azienda ha creato ChatGPT?|OpenAI|Google|Apple|Amazon
+Quale azienda ha creato l'assistente Claude?|Anthropic|Microsoft|Samsung|Netflix
+Come si chiama l'assistente vocale di Amazon?|Alexa|Siri|Cortana|Bixby
+Come si chiama l'assistente vocale di Apple?|Siri|Alexa|Cortana|Jarvis
+Quale azienda produce i telefoni Galaxy?|Samsung|Huawei|Nokia|Motorola
+Quale azienda ha creato il sistema Windows?|Microsoft|Apple|IBM|Intel
+Che cosa significa la sigla GPS?|Global Positioning System|General Phone Service|Global Phone Signal|Geographic Plan System
+Che cosa significa la sigla USB?|Universal Serial Bus|Unique System Button|United Signal Base|Universal Sound Box
+Che cosa significa la sigla SMS?|Short Message Service|Simple Mail System|Send Message Soon|Small Memory Storage
+Quale tasto si usa insieme a Ctrl per copiare?|C|V|X|Z
+Quale tasto si usa insieme a Ctrl per annullare l'ultima azione?|Z|A|C|U
+Quale tasto si usa insieme a Ctrl per incollare?|V|C|P|I
+Quanti megabyte ci sono circa in un gigabyte?|Mille|Cento|Dieci|Un milione
+Quale di questi è un sistema operativo?|Linux|Excel|Instagram|Bluetooth
+Quale di questi programmi serve per i fogli di calcolo?|Excel|Word|PowerPoint|Outlook
+Come si chiama la truffa delle finte email che rubano le password?|Phishing|Streaming|Roaming|Podcasting
+Quale simbolo non manca mai in un indirizzo email?|@|#|&|%
+Come viene chiamata in Italia la @?|Chiocciola|Cancelletto|Lumachina|Asterisco
+Da quale re vichingo prende il nome il Bluetooth?|Aroldo Dente Azzurro|Erik il Rosso|Ragnar Lodbrok|Olaf il Santo
+Quale azienda italiana di Ivrea fece macchine da scrivere e computer?|Olivetti|Indesit|Zanussi|Brionvega
+Come si chiamava la macchina da scrivere portatile Olivetti del 1950?|Lettera 22|Valentine 10|Divisumma|Programma 101
+Quale videogioco del 1980 mangia puntini in un labirinto?|Pac-Man|Tetris|Space Invaders|Pong
+In quale Paese è nato il videogioco Tetris?|Unione Sovietica|Giappone|Stati Uniti|Germania
+Che mestiere fa Super Mario?|Idraulico|Muratore|Cuoco|Meccanico
+Come si chiama il fratello di Super Mario?|Luigi|Wario|Yoshi|Toad
+Quale telefono Nokia era famoso per essere indistruttibile?|3310|Communicator|N95|Lumia 800
+Quale gioco si trovava sui vecchi telefoni Nokia?|Snake|Tetris|Candy Crush|Angry Birds
+Come si chiamavano i primi dischi per salvare i file, flessibili?|Floppy disk|Blu-ray|Compact disc|Chiavette
+Che cosa contiene un hard disk?|Dati|Corrente|Inchiostro|Antenne
+Quale parte del computer è il suo "cervello"?|Processore|Monitor|Tastiera|Ventola
+Che cosa si collega di solito con un cavo HDMI?|Uno schermo|Una stampante|Un router|Un mouse
+Quale colore non fa parte delle cartucce di base di una stampante?|Verde|Ciano|Magenta|Giallo
+Quale tecnologia usano i telefoni per pagare avvicinandoli alla cassa?|NFC|VHS|DVD|FM
+Quale rete mobile è venuta dopo il 4G?|5G|LTE|3G|EDGE
+Come si chiama la moneta digitale più famosa, nata nel 2009?|Bitcoin|Ethereum|Dogecoin|Paypal
+Quale azienda aerospaziale ha fondato Elon Musk?|SpaceX|Blue Origin|Boeing|Virgin Galactic
+Quale social mostra solo video brevi ed è di origine cinese?|TikTok|Pinterest|Snapchat|LinkedIn
+Come si chiamava X prima che lo comprasse Elon Musk?|Twitter|Tumblr|Vine|Periscope
+Quale social serve soprattutto per il lavoro?|LinkedIn|Snapchat|Twitch|Pinterest
+A quale azienda appartiene WhatsApp?|Meta|Google|Microsoft|Telegram
+A quale azienda appartiene YouTube?|Google|Meta|Amazon|Disney
+Di che colore sono le spunte di WhatsApp quando il messaggio è letto?|Blu|Verdi|Grigie|Rosse
+Come si chiama un programma che danneggia il computer di nascosto?|Virus|Cookie|Browser|Driver
+Quale di questi è un programma per navigare in internet?|Firefox|Photoshop|Excel|Skype
+Che cosa misura il pollice nella grandezza di un televisore?|La diagonale|L'altezza|La larghezza|Lo spessore
+Quanti centimetri è circa un pollice?|2,5|5|1|10
+Quale batteria hanno quasi tutti i telefoni di oggi?|Agli ioni di litio|Al piombo|Zinco-carbone|Al mercurio
+Quale strumento usano i geometri per trovare coordinate con i satelliti?|Ricevitore GNSS|Livella a bolla|Goniometro|Sonar
+Quale colore ha di solito il cavo di terra negli impianti elettrici?|Giallo-verde|Blu|Marrone|Nero
+Quanti volt ha la presa di casa in Italia?|230|110|380|12
+Quale elettrodomestico scalda il cibo agitando le molecole d'acqua?|Microonde|Tostapane|Friggitrice ad aria|Bollitore
+# scienza
+Come si chiama la galassia in cui viviamo?|Via Lattea|Andromeda|Nube di Magellano|Orione
+Quale pianeta è famoso per i suoi anelli più visibili?|Saturno|Marte|Venere|Mercurio
+Qual è il pianeta più caldo del Sistema solare?|Venere|Mercurio|Marte|Giove|La sua atmosfera trattiene il calore più di Mercurio.
+Quale corpo celeste non è più considerato un pianeta dal 2006?|Plutone|Nettuno|Urano|Cerere
+Che cos'è il Sole?|Una stella|Un pianeta|Una cometa|Una galassia
+Quanto impiega la Terra a girare su se stessa?|Circa 24 ore|Circa 12 ore|Un mese|Un anno
+Quanto impiega la Luna a girare intorno alla Terra?|Circa 27 giorni|Circa 7 giorni|Circa 60 giorni|Un anno
+Quale forza ci tiene attaccati al suolo?|Gravità|Attrito|Magnetismo|Inerzia
+Chi, secondo il racconto famoso, pensò alla gravità vedendo una mela?|Isaac Newton|Galileo Galilei|Albert Einstein|Niccolò Copernico
+Chi disse che è la Terra a girare intorno al Sole e fu processato?|Galileo Galilei|Leonardo da Vinci|Isaac Newton|Alessandro Volta
+Chi propose la teoria dell'evoluzione delle specie?|Charles Darwin|Louis Pasteur|Gregor Mendel|Isaac Newton
+Con quali piante Mendel studiò l'ereditarietà?|Piselli|Fagioli|Tulipani|Grano
+Quale scienziata vinse due premi Nobel, in fisica e in chimica?|Marie Curie|Rita Levi-Montalcini|Rosalind Franklin|Margherita Hack
+Quale scienziata italiana era famosa per l'astronomia e i gatti?|Margherita Hack|Rita Levi-Montalcini|Samantha Cristoforetti|Fabiola Gianotti
+Quale astronauta italiana ha comandato la Stazione spaziale?|Samantha Cristoforetti|Fabiola Gianotti|Margherita Hack|Elena Cattaneo
+Qual è la formula dell'anidride carbonica?|CO2|O2|CO|H2O
+Qual è il simbolo chimico dell'argento?|Ag|Ar|Au|Al
+Qual è il simbolo chimico del sodio?|Na|S|So|N
+Qual è l'elemento più leggero?|Idrogeno|Elio|Ossigeno|Carbonio
+Quale gas fa volare i palloncini delle feste?|Elio|Ossigeno|Azoto|Metano
+Quale gas serve per respirare?|Ossigeno|Azoto|Elio|Argon
+Con quale metallo si fa di solito l'acciaio, unito al carbonio?|Ferro|Rame|Alluminio|Stagno
+Quali metalli formano il bronzo?|Rame e stagno|Ferro e zinco|Oro e argento|Piombo e rame
+A quanti gradi centigradi congela l'acqua?|0|10|-10|4
+Quale unità misura la potenza di una lampadina?|Watt|Volt|Litro|Newton
+Quale unità misura la frequenza?|Hertz|Joule|Pascal|Watt
+Quale strumento misura la pressione dell'aria?|Barometro|Termometro|Sismografo|Igrometro
+Quale strumento registra i terremoti?|Sismografo|Barometro|Anemometro|Oscilloscopio
+Quale strumento misura la velocità del vento?|Anemometro|Tachimetro|Barometro|Pluviometro
+Quale viaggia più veloce?|La luce|Il suono|Un razzo|Un proiettile
+Di quanti colori si dice di solito che è fatto l'arcobaleno?|Sette|Cinque|Nove|Dodici
+Dove si trova il femore?|Nella coscia|Nel braccio|Nel piede|Nella schiena
+Dove si trova la rotula?|Nel ginocchio|Nel gomito|Nella spalla|Nel polso
+Dove si trova l'osso più piccolo del corpo?|Nell'orecchio|Nel naso|Nel dito mignolo|Nel piede|È la staffa.
+Quale organo pompa il sangue?|Cuore|Fegato|Polmone|Milza
+Quale organo filtra il sangue e produce l'urina?|Rene|Fegato|Stomaco|Pancreas
+Quale organo produce la bile?|Fegato|Rene|Cuore|Polmone
+Quale organo produce l'insulina?|Pancreas|Milza|Tiroide|Stomaco
+Quanti litri di sangue ha circa un adulto?|Cinque|Uno|Dieci|Venti
+Quali cellule del sangue trasportano l'ossigeno?|Globuli rossi|Globuli bianchi|Piastrine|Neuroni
+Quanti cromosomi ha di solito una cellula umana?|46|23|64|12
+Quale vitamina abbonda nelle arance e nei kiwi?|Vitamina C|Vitamina D|Vitamina K|Vitamina B12
+Quale minerale del latte fa bene alle ossa?|Calcio|Ferro|Iodio|Rame
+Quanti denti da latte ha un bambino?|20|32|28|16
+Quale senso si perde con l'anosmia?|Olfatto|Gusto|Udito|Vista
+Quante camere ha il cuore umano?|Quattro|Due|Tre|Sei
+Quale uccello non vola ma corre velocissimo?|Struzzo|Fenicottero|Cicogna|Pellicano
+Quale mammifero sa davvero volare?|Pipistrello|Scoiattolo volante|Ornitorinco|Koala
+Quale mammifero depone le uova?|Ornitorinco|Canguro|Riccio|Lontra
+Quante zampe ha un insetto?|Sei|Otto|Quattro|Dieci
+Quale animale cambia colore per mimetizzarsi e comunicare?|Camaleonte|Iguana|Geco|Coccodrillo
+Quale animale produce la seta?|Baco da seta|Ape|Formica|Lombrico
+Che cosa mangia quasi soltanto il panda gigante?|Bambù|Eucalipto|Pesce|Banane
+Che cosa mangia quasi soltanto il koala?|Eucalipto|Bambù|Miele|Insetti
+Come si chiama la femmina del cavallo?|Giumenta|Mula|Puledra|Scrofa
+Da quali genitori nasce un mulo?|Asino e cavalla|Cavallo e zebra|Due asini|Due muli
+Come si chiama il cucciolo della pecora?|Agnello|Capretto|Vitello|Puledro
+Quale animale dorme appeso a testa in giù?|Pipistrello|Pinguino|Gufo|Fenicottero
+Quanto a lungo può vivere una tartaruga gigante?|Oltre 100 anni|Circa 10 anni|Circa 30 anni|Circa 50 anni
+Quale pesce si gonfia quando ha paura?|Pesce palla|Pesce pagliaccio|Pesce spada|Pesce luna
+Come si chiama lo scienziato che studia i terremoti?|Sismologo|Speleologo|Geometra|Metrologo
+Come si chiama il medico della pelle?|Dermatologo|Cardiologo|Neurologo|Urologo
+Come si chiama il medico degli occhi?|Oculista|Otorino|Ortopedico|Dentista
+Che cosa studia la paleontologia?|I fossili|Le stelle|Le lingue|I vulcani
+Quale era fu dominata dai dinosauri?|Mesozoico|Paleozoico|Cenozoico|Neolitico
+Che cosa provoca le maree?|L'attrazione della Luna|Il vento|I terremoti|La rotazione dei pesci
+Quale strato dell'atmosfera ci protegge dai raggi ultravioletti?|Ozono|Azoto|Vapore|Nebbia
+Che cos'è la fotosintesi?|Il modo in cui le piante si nutrono|Una foto al microscopio|La caduta delle foglie|Il sonno degli animali
+Quale sostanza rende verdi le foglie?|Clorofilla|Melanina|Emoglobina|Cheratina
+Quale sostanza dà il colore alla pelle e ai capelli?|Melanina|Clorofilla|Insulina|Adrenalina
+Qual è il materiale naturale più duro?|Diamante|Granito|Acciaio|Quarzo
+Che cosa indica il pH?|Quanto è acida una sostanza|Quanto è calda|Quanto pesa|Quanto è salata
+Come si chiama la nostra specie?|Homo sapiens|Homo erectus|Homo habilis|Homo faber

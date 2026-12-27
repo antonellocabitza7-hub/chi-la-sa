@@ -5,7 +5,10 @@ import {feature} from 'topojson-client';
 import {geoAzimuthalEqualArea,geoPath,geoCentroid,geoArea,geoDistance} from 'd3-geo';
 const rd=f=>fs.readFileSync('strumenti/'+f,'utf8').split(/\r?\n/).filter(x=>x.trim());
 let cat='';const D=[];
-for(const l of rd('domande.txt')){if(l.startsWith('# '))cat=l.slice(2).trim();else{const[t,...r]=l.split('|');D.push([cat,t,r.slice(0,4),...(r[4]?[r[4]]:[])])}}
+const FILE=['domande.txt',...(fs.existsSync('strumenti/nuove')?fs.readdirSync('strumenti/nuove').filter(f=>f.endsWith('.txt')).sort().map(f=>'nuove/'+f):[])],GIA=new Set();
+for(const l of FILE.flatMap(rd)){if(!l.startsWith('# ')){const t=l.split('|')[0].toLowerCase();if(GIA.has(t)){console.log('doppia',l.slice(0,70));continue}GIA.add(t)}
+  if(cat==='verofalso'&&!l.startsWith('# ')){const[t,g,,n]=l.split('|');D.push([cat,t,[g],...(n?[n]:[])]);continue}
+  if(l.startsWith('# '))cat=l.slice(2).trim();else{const[t,...r]=l.split('|');D.push([cat,t,r.slice(0,4),...(r[4]?[r[4]]:[])])}}
 const P=rd('paesi.txt').map(l=>l.split('|'));
 for(const p of P)fs.copyFileSync(`node_modules/flag-icons/flags/4x3/${p[0]}.svg`,`docs/bandiere/${p[0]}.svg`);
 function shape(g,far){

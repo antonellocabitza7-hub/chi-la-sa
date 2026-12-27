@@ -43,6 +43,16 @@ input.cod{font:400 34px Lilita,Impact,sans-serif;text-align:center;letter-spacin
 .modo[aria-pressed=true]{background:var(--giallo);border-color:var(--giallo)}.modo[aria-pressed=true] span{color:var(--ink)}
 .nota{font-size:15px;color:#43506b;line-height:1.4}
 .gara{display:flex;flex-direction:column;gap:12px;flex:1;padding:max(10px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));min-height:100dvh}
+.gruppo{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}.gruppo h3{margin:0;font-size:16px;font-weight:900}.gruppo button{background:none;min-height:36px;padding:4px 6px;font-size:14px;font-weight:900;color:#0c3f94;text-decoration:underline}
+.sala.tanti{grid-template-columns:repeat(4,minmax(0,1fr));font-size:15px}.sala.tanti>div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sala.tanti svg{display:block;height:84px}
+.sopra i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}.sopra .via{opacity:.5;text-decoration:line-through}
+.sopra.tanti>div{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:1px 10px;font-size:15px}.sopra.tanti span:last-child{text-align:left}
+.pt{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-style:normal;font-size:13px;color:var(--ink);margin-left:3px;box-shadow:0 0 0 2px #fff}
+.opz.coppia{display:grid;grid-template-columns:1fr 1fr;gap:12px}.opz.coppia .o{min-height:104px;flex-direction:column;justify-content:center;text-align:center;font:400 30px/1.1 Lilita,Impact,sans-serif}.opz.coppia .o:nth-child(1){background:var(--cielo)}.opz.coppia.ferme .o{background:#0f4db2}.opz.coppia .o.mia,.opz.coppia .o.si{background:#fff}.opz.coppia .o.no{background:#7c1a0d}
+.tela{display:block;aspect-ratio:1;background:#fff;border-radius:16px;touch-action:none;user-select:none;-webkit-user-select:none}.tela path{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.riq.schizzo{height:min(36dvh,320px)}.riq .tela{height:100%;width:auto}
+.carta.dis{align-items:center;gap:6px}.foglietto{width:100%;display:flex;justify-content:center;background:var(--velo);border-radius:20px;padding:6px}#tela{width:min(100%,46dvh);cursor:crosshair}
+.attrezzi{display:flex;gap:6px;align-items:center;background:#fff;border-radius:18px;padding:7px}.attrezzi button{flex:1 1 0;height:44px;padding:0;border-radius:12px;background:var(--k);border:3px solid #0000}.attrezzi button[aria-pressed=true]{border-color:#fff;box-shadow:0 0 0 3px var(--ink)}.attrezzi .annulla{flex:2.4 1 0;background:var(--scuro);color:#fff;font-weight:900;font-size:15px}
 .sopra{display:flex;align-items:center;gap:8px;color:#fff;font-weight:900}
 .sopra span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sopra span:last-child{text-align:right}
 .pista{display:block;width:100%;height:auto;max-height:104px;margin-top:-6px}
@@ -84,5 +94,5 @@ input.cod{font:400 34px Lilita,Impact,sans-serif;text-align:center;letter-spacin
 .crediti{font-size:14px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
 .chi{display:flex;justify-content:center;flex:1;min-height:0;max-height:36dvh}.chi svg{height:100%;max-width:48%}
 .salta{animation:salta .45s ease-out}@keyframes salta{from{transform:scale(.9);opacity:.2}}
-@media(max-height:700px){.riq{height:17.5dvh;min-height:96px}.o{min-height:44px;padding:4px 14px;font-size:17px}.opz{gap:7px;margin-top:0}.gara{gap:8px;padding-bottom:10px}.carta{padding:10px;gap:8px}.carta.sola h1{font-size:23px;padding:4px 0 6px}.b{min-height:50px}.esito{padding:9px 12px}.esito h2{font-size:20px}.fondo{gap:8px}.fumo{font-size:16px}.preno{min-height:120px}.carta h1{font-size:21px}.pista{max-height:76px}.testa h1{font-size:46px}.testa{flex-basis:230px}.testa:not(.fine) svg{width:66%;left:34%}}
+@media(max-height:700px){.onde{gap:4px}.onde svg{height:54px}.onde span{font-size:15px}.riq{height:17.5dvh;min-height:96px}.riq.schizzo{height:30dvh}#tela{width:min(100%,42dvh)}.o{min-height:44px;padding:4px 14px;font-size:17px}.opz{gap:7px;margin-top:0}.gara{gap:8px;padding-bottom:10px}.carta{padding:10px;gap:8px}.carta.sola h1{font-size:23px;padding:4px 0 6px}.b{min-height:50px}.esito{padding:9px 12px}.esito h2{font-size:20px}.fondo{gap:8px}.fumo{font-size:16px}.preno{min-height:120px}.carta h1{font-size:21px}.pista{max-height:76px}.testa h1{font-size:46px}.testa{flex-basis:230px}.testa:not(.fine) svg{width:66%;left:34%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
