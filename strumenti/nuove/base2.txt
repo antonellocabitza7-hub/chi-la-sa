@@ -3,7 +3,7 @@ Chi fu ucciso alle Idi di marzo del 44 a.C.?|Giulio Cesare|Nerone|Augusto|Caligo
 Chi era tra i congiurati che uccisero Giulio Cesare?|Bruto|Marco Antonio|Ottaviano|Cicerone
 Quale imperatore fece costruire il grande vallo in Britannia?|Adriano|Nerone|Tiberio|Costantino
 Quale imperatore è legato all'incendio di Roma del 64?|Nerone|Traiano|Tito|Marco Aurelio
-Quale imperatore spostò la capitale a Costantinopoli?|Costantino|Augusto|Vespasiano|Nerone
+Quale imperatore spostò la capitale da Roma a Bisanzio?|Costantino|Augusto|Vespasiano|Nerone
 Come si chiamavano i due fratelli della leggenda di Roma?|Romolo e Remo|Castore e Polluce|Caio e Tiberio|Orazio e Curiazio
 Quale animale allattò Romolo e Remo nella leggenda?|Una lupa|Un'orsa|Una capra|Una volpe
 Come si chiamava la guerra tra Roma e Cartagine?|Guerra punica|Guerra gallica|Guerra persiana|Guerra servile
@@ -37,7 +37,7 @@ Quale disfatta italiana del 1917 è diventata un modo di dire?|Caporetto|Adua|Li
 Quale brigata della Grande Guerra era formata soprattutto da sardi?|Brigata Sassari|Brigata Folgore|Brigata Garibaldi|Brigata Julia
 In che anno ci fu la Marcia su Roma?|1922|1919|1925|1930
 In che giorno si festeggia la Liberazione?|25 aprile|2 giugno|1 maggio|4 novembre
-In quale base americana attaccarono i giapponesi nel dicembre 1941?|Pearl Harbor|Guantanamo|Midway|Guam
+Quale base americana delle Hawaii fu attaccata dai giapponesi nel dicembre 1941?|Pearl Harbor|Guantanamo|Okinawa|Norfolk
 Quale ragazza scrisse un diario nascosta ad Amsterdam?|Anne Frank|Sophie Scholl|Liliana Segre|Edith Stein
 Quale primo ministro guidò il Regno Unito contro Hitler?|Winston Churchill|Neville Chamberlain|Clement Attlee|Tony Blair
 Quale piano americano aiutò l'Europa dopo la guerra?|Piano Marshall|Piano Truman|Piano Regolatore|Piano Kennedy
@@ -74,7 +74,7 @@ Quale lago italiano è il più profondo?|Lago di Como|Lago di Garda|Lago Trasime
 Quale fiume attraversa Roma?|Tevere|Arno|Po|Adda
 Quale fiume attraversa Torino?|Po|Ticino|Adige|Tanaro
 Quale fiume bagna Il Cairo?|Nilo|Congo|Niger|Giordano
-Quale grande fiume attraversa la foresta amazzonica?|Rio delle Amazzoni|Orinoco|Paraná|Mississippi
+Qual è il fiume con più acqua al mondo?|Rio delle Amazzoni|Nilo|Mississippi|Congo
 In quale regione si trovano i trulli di Alberobello?|Puglia|Basilicata|Calabria|Molise
 In quale regione si trovano i Sassi di Matera?|Basilicata|Puglia|Campania|Calabria
 In quale regione si trova il lago Trasimeno?|Umbria|Toscana|Lazio|Marche
@@ -106,7 +106,7 @@ A quale Paese appartengono le isole Galápagos?|Ecuador|Perù|Cile|Colombia
 A quale Paese appartiene l'isola di Madeira?|Portogallo|Spagna|Francia|Marocco
 A quale Paese appartiene Creta?|Grecia|Turchia|Cipro|Italia
 Quale isola è divisa tra Haiti e Repubblica Dominicana?|Hispaniola|Cuba|Giamaica|Porto Rico
-Quale isola è divisa tra Irlanda e Regno Unito?|Irlanda|Gran Bretagna|Man|Skye
+Su quale isola si trovano sia Dublino sia Belfast?|Irlanda|Gran Bretagna|Man|Skye
 In quale città si trova la Porta di Brandeburgo?|Berlino|Monaco di Baviera|Vienna|Amburgo
 In quale città si trova la Sagrada Família?|Barcellona|Madrid|Siviglia|Valencia
 In quale città si trova l'Alhambra?|Granada|Siviglia|Cordova|Toledo
@@ -189,7 +189,7 @@ Che cosa vuol dire "in medias res"?|Nel mezzo delle cose|Alla fine|Con le mani|I
 Come si scrive quella che "rimorde"?|Coscienza|Coscenza|Cosceinza|Cosienza
 Come si scrive "andare più veloce"?|Accelerare|Accellerare|Acelerare|Accelerrare
 Come si scrive correttamente?|Un'amica|Un amica|Una' amica|Un'amico
-Qual è il plurale di "ciliegia"?|Ciliegie|Ciliege|Ciliegi|Ciliegge
+Qual è il plurale di "spiaggia"?|Spiagge|Spiaggie|Spiaggi|Spiage
 Quale verbo è un congiuntivo?|Che io vada|Io andrò|Io andai|Andando
 Quale città è tipica dei tortellini in brodo e del ragù?|Bologna|Genova|Bari|Trento
 Di quale regione sono tipiche le orecchiette?|Puglia|Sicilia|Liguria|Veneto

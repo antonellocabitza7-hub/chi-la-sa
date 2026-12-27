@@ -44,7 +44,7 @@ Quale tecnologia usano i telefoni per pagare avvicinandoli alla cassa?|NFC|VHS|D
 Quale rete mobile è venuta dopo il 4G?|5G|LTE|3G|EDGE
 Come si chiama la moneta digitale più famosa, nata nel 2009?|Bitcoin|Ethereum|Dogecoin|Paypal
 Quale azienda aerospaziale ha fondato Elon Musk?|SpaceX|Blue Origin|Boeing|Virgin Galactic
-Quale social mostra solo video brevi ed è di origine cinese?|TikTok|Pinterest|Snapchat|LinkedIn
+Quale social di origine cinese è famoso per i video brevi?|TikTok|Pinterest|Snapchat|LinkedIn
 Come si chiamava X prima che lo comprasse Elon Musk?|Twitter|Tumblr|Vine|Periscope
 Quale social serve soprattutto per il lavoro?|LinkedIn|Snapchat|Twitch|Pinterest
 A quale azienda appartiene WhatsApp?|Meta|Google|Microsoft|Telegram
@@ -110,11 +110,11 @@ Quale uccello non vola ma corre velocissimo?|Struzzo|Fenicottero|Cicogna|Pellica
 Quale mammifero sa davvero volare?|Pipistrello|Scoiattolo volante|Ornitorinco|Koala
 Quale mammifero depone le uova?|Ornitorinco|Canguro|Riccio|Lontra
 Quante zampe ha un insetto?|Sei|Otto|Quattro|Dieci
-Quale animale cambia colore per mimetizzarsi e comunicare?|Camaleonte|Iguana|Geco|Coccodrillo
+Quale animale cambia colore per mimetizzarsi e comunicare?|Camaleonte|Tartaruga|Coccodrillo|Vipera
 Quale animale produce la seta?|Baco da seta|Ape|Formica|Lombrico
 Che cosa mangia quasi soltanto il panda gigante?|Bambù|Eucalipto|Pesce|Banane
 Che cosa mangia quasi soltanto il koala?|Eucalipto|Bambù|Miele|Insetti
-Come si chiama la femmina del cavallo?|Giumenta|Mula|Puledra|Scrofa
+Come si chiama la femmina del cavallo?|Giumenta|Mula|Asina|Scrofa
 Da quali genitori nasce un mulo?|Asino e cavalla|Cavallo e zebra|Due asini|Due muli
 Come si chiama il cucciolo della pecora?|Agnello|Capretto|Vitello|Puledro
 Quale animale dorme appeso a testa in giù?|Pipistrello|Pinguino|Gufo|Fenicottero
