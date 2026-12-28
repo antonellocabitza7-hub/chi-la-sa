@@ -1,4 +1,4 @@
-// Collegamento tra i telefoni (uno ospita, da uno a tre si uniscono). I messaggi passano, cifrati con il codice della partita,
+// Collegamento tra i telefoni (uno ospita, da uno a sette si uniscono). I messaggi passano, cifrati con il codice della partita,
 // da due servizi pubblici gratuiti (MQTT su WebSocket) usati insieme: se uno cade resta l'altro.
 export const SERVIZI=['wss://broker.hivemq.com:8884/mqtt','wss://broker.emqx.io:8084/mqtt'];
 const enc=new TextEncoder(),dec=new TextDecoder(),caso=()=>Math.random().toString(36).slice(2,12);
@@ -47,4 +47,4 @@ export class Rete{
   rimanda(){for(const[k,x]of this.attesa){if(++x.n>25)this.attesa.delete(k);else this.manda(x.m)}}
   chiudi(){this.chiusa=true;clearInterval(this.giro);this.fili.forEach(f=>f.chiudi());globalThis.document?.removeEventListener('visibilitychange',this.sv);globalThis.window?.removeEventListener('online',this.sv)}
 }
-export function nuovoCodice(){const c='BCDFGLMNPRSTVZ',v='AEIOU',a=globalThis.crypto.getRandomValues(new Uint8Array(5));return[...a].map((x,i)=>i%2?v[x%5]:c[x%14]).join('')}
+export function nuovoCodice(lungo=5){const c='BCDFGLMNPRSTVZ',v='AEIOU',a=globalThis.crypto.getRandomValues(new Uint8Array(lungo));return[...a].map((x,i)=>i%2?v[x%5]:c[x%14]).join('')}

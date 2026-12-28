@@ -1,11 +1,11 @@
 // Le regole. Gira solo sul telefono di chi crea la partita; gli altri ricevono una copia dello stato.
-// Da 2 a 4 giocatori. Regola di fondo: a ogni domanda rispondono sempre tutti, nessuno resta a guardare.
+// Da 2 a 8 giocatori. Regola di fondo: a ogni domanda rispondono sempre tutti, nessuno resta a guardare.
 // "capo" è chi si gioca la domanda (ha prenotato, ha vinto l'asta, è stato sfidato): se sbaglia contano le risposte degli altri.
 import {pesca,pescaVoiDue,pescaParola,mescola,CATEGORIE,SPECIALI} from './mazzo.js';
 import {penitenze} from './testi.js';
 import {GIOCHI,INTRO} from './giochi.js';
 
-export const MAX=4;
+export const MAX=8;
 export const MODI=[
  ['misto','Gran percorso','Un po\' di tutto: domande, prenotazioni, aste, disegni e mini giochi.'],
  ['classica','Sfida classica','Rispondete insieme. Ogni risposta giusta vale una casella, la più veloce 2.'],
@@ -36,6 +36,8 @@ export class Motore{
   _entra({id,nome,pers=[]}){const {g}=this.S,x=g.find(x=>x.id===id);nome=String(nome||'').trim().slice(0,14)||'Giocatore';pers=pulisci(pers);
     if(g.some(y=>y!==x&&y.nome===nome)){let n=2;const b=nome.slice(0,12);while(g.some(y=>y!==x&&y.nome===`${b} ${n}`))n++;nome=`${b} ${n}`}
     if(x){if(x.nome===nome&&!x.fuori&&JSON.stringify(x.pers)===JSON.stringify(pers))return false;x.nome=nome;x.pers=pers;if(x.fuori)this.rientra(g.indexOf(x));return}
+    // in un girone chi arriva tardi parte da dove si trova l'ultimo
+    if(this.S.torneo&&g.length<MAX&&!['sala','fine'].includes(this.S.fase)){const x=nuovoG(id,nome,pers);x.pos=x.oltre=Math.min(...g.map(y=>y.pos));g.push(x);this.rientra(g.length-1);return}
     if(g.length>=MAX||this.S.fase!=='sala')return false;g.push(nuovoG(id,nome,pers))}
   _caccia({p}){if(this.S.fase!=='sala'||!(p>0)||!this.S.g[p])return false;this.S.g.splice(p,1)}
   _imposta({imp}){if(this.S.fase!=='sala')return false;Object.assign(this.S.imp,imp)}
@@ -72,7 +74,7 @@ export class Motore{
     let tipo={classica:'doppia',buzz:'buzz',asta:'asta',duello:'duello',coppia:'coop',solo:'solo',mano:'mano',giochi:'giochi'}[S.modo];
     if(S.modo==='misto'){const x=this.r(),ha=c=>S.imp.cat.includes(c);tipo=x<.32?'doppia':x<.46?'buzz':x<.55?(ha('musica')?'asta':'buzz'):x<.63?'duello':x<.7?(ha('voidue')?'voidue':'doppia'):x<.76?(ha('mano')?'mano':'doppia'):ha('giochi')?'giochi':'doppia'}
     if(['solo','coppia'].includes(S.modo)&&S.imp.cat.includes('giochi')&&this.r()<.22)tipo='giochi';
-    if(tipo==='asta'){S.fase='asta';S.dom=null;S.asta={turno:p,sec:null,chi:null,dentro:this.presenti};this.timer(27000);return}
+    if(tipo==='asta'){S.fase='asta';S.dom=null;const dentro=[p];while(dentro.length<Math.min(4,this.presenti.length))dentro.push(this.dopo(dentro.at(-1)));S.asta={turno:p,sec:null,chi:null,dentro};this.timer(27000);return}
     if(tipo==='duello'){S.fase='scelta';S.dom=null;let L=S.imp.cat.filter(c=>!SPECIALI.includes(c));if(L.length<2)L=altriCat();S.scelta={chi:p,per:this.dopo(p),cat:mescola(L,this.r).slice(0,4)};this.timer(27000);return}
     let c=['voidue','mano','giochi'].includes(tipo)?tipo:this.cat(!['doppia','coop'].includes(tipo));
     if(c==='giochi')return this.giocate();if(c==='mano')return this.disegnate();
@@ -120,7 +122,7 @@ export class Motore{
   tuttiHannoDisegnato(forza){const S=this.S,d=S.dis;if(!forza&&!this.presenti.every(p=>d.fatti[p]||!d.par[p]))return;
     S.coda=mescola(this.tutti.filter(p=>d.fatti[p]?.length),this.r);if(!S.coda.length)return this.nuovoGiro();S.giro++;this.mostraDisegno()}
   mostraDisegno(){const S=this.S,p=S.coda.shift(),x=S.dis.par[p],opz=mescola([x.t,...x.no],this.r);
-    this.apri('disegno',{id:'z:'+x.t,cat:'mano',tipo:'disegno',testo:`Cosa ha disegnato ${this.nomi(p)}?`,tratti:S.dis.fatti[p],opz,ok:opz.indexOf(x.t)},25,{autore:p},this.presenti.filter(x=>x!==p))}
+    this.apri('disegno',{id:'z:'+x.t,cat:'mano',tipo:'disegno',testo:`Cosa ha disegnato ${this.nomi(p)}?`,tratti:S.dis.fatti[p],opz,ok:opz.indexOf(x.t)},this.presenti.length>4?15:25,{autore:p},this.presenti.filter(x=>x!==p))}
 
   svela(){const S=this.S,D=S.dom,{q,risp:R,chi}=D,g=S.g,passi=g.map(()=>0),ok=p=>R[p]?.i>=0&&R[p].i===q.ok,n=x=>this.nomi(x);let testo='';
     const conta=p=>{if(ok(p))g[p].ok++;else if(R[p]?.i>=0||D.capo===null||D.capo===p)g[p].no++},v=chi.filter(ok).sort((a,b)=>R[a].ms-R[b].ms),c=D.capo;
@@ -156,8 +158,8 @@ export class Motore{
     // la casella che fa avanzare gli altri: una casella a testa, senza altri effetti
     else for(const p of spinte)S.g.forEach((g,q)=>{if(q===p||g.fuori||g.pos>=S.N)return;const da=g.pos;g.pos=g.oltre=da+1;S.mosse.push({p:q,da,a:g.pos,spinta:true})});
     if(S.contro){if(S.g[0].pos>=S.N)S.vince='noi';else if(S.contro.pos>=S.N)S.vince='tempo'}
-    else{const L=this.tutti.filter(p=>S.g[p].pos>=S.N).sort((a,b)=>S.g[b].oltre-S.g[a].oltre||S.g[b].ok-S.g[a].ok);
-      if(L.length)S.vince=L.length>1&&S.g[L[0]].oltre===S.g[L[1]].oltre&&S.g[L[0]].ok===S.g[L[1]].ok?'pari':L[0]}
+    else{const L=this.tutti.filter(p=>S.g[p].pos>=S.N).sort((a,b)=>S.g[b].oltre-S.g[a].oltre||S.g[b].ok-S.g[a].ok||S.g[a].no-S.g[b].no);
+      if(L.length)S.vince=!S.torneo&&L.length>1&&S.g[L[0]].oltre===S.g[L[1]].oltre&&S.g[L[0]].ok===S.g[L[1]].ok?'pari':L[0]}
     if(S.vince!==null){S.penit=[];S.coda=[]}
     S.fase='percorso';this.timer(9000)}
   penitenza(){let L=penitenze.filter(x=>!this.usate.has('p:'+x));if(!L.length){penitenze.forEach(x=>this.usate.delete('p:'+x));L=penitenze}const x=L[Math.floor(this.r()*L.length)];this.usate.add('p:'+x);return x}

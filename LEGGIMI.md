@@ -1,6 +1,6 @@
 # Chi la sa?
 
-Quiz da due a quattro giocatori (o da soli) con pedine e percorso, ognuno dal suo telefono.
+Quiz da due a otto giocatori (o da soli) con pedine e percorso, ognuno dal suo telefono.
 
 ## In breve
 - L'app è la cartella `docs`. Nessun account, nessuna installazione, nessun costo.
@@ -16,7 +16,7 @@ Quiz da due a quattro giocatori (o da soli) con pedine e percorso, ognuno dal su
 
 ## Prove
 - `npm test`: regole, equilibrio, domande, collegamento.
-- `npm run giro`: due telefoni finti giocano una partita per ogni modo (con `N=4` sono quattro).
+- `npm run giro`: due telefoni finti giocano una partita per ogni modo (con `N=4` sono quattro, con `N=8` otto).
 - `node strumenti/prova-guai.mjs`: rete che cade, terzo giocatore, codice sbagliato, musica.
 - `npm run avvia`: apre il gioco su http://localhost:5188
 
@@ -25,3 +25,9 @@ Quiz da due a quattro giocatori (o da soli) con pedine e percorso, ognuno dal su
 
 ## Pubblicare
 - `node strumenti/versione.mjs`, poi commit e push: GitHub Pages aggiorna in un paio di minuti. Il numero di versione si legge in "Come funziona" e deve essere uguale su tutti i telefoni.
+
+## Torneo
+Da 4 a 16 persone, codice di sei lettere. Regole in `docs/js/torneo.js`; ogni girone è una partita normale con il suo codice, il tabellone sta sul telefono di chi organizza.
+- Gironi: da due a quattro, proposti in base a quanti siete (in 12: tre da 4). In finale vanno i primi; i posti che avanzano ai migliori dopo di loro (più vicini alla bandierina, poi più risposte giuste, poi meno sbagli).
+- Chi arriva tardi nel girone parte dalla casella dell'ultimo. Un girone bloccato si chiude con i punti fatti o si rifà. Un finalista assente può lasciare il posto.
+- Prove: `node strumenti/prova-torneo.mjs` (con `N=12` telefoni), `node strumenti/prova-torneo-guai.mjs`.

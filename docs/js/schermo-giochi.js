@@ -101,12 +101,12 @@ for(const n of['pointerup','pointercancel'])document.addEventListener(n,ev=>{con
 
 // ---- com'è andata
 export function esito(){const S=C.S(),g=S.gio,p=C.io(),e=C.e,q=GIOCHI[g.tipo],nome=x=>e(S.g[x].nome),pt=x=>`<i class="pt" style="background:${D.PCOL[x]}" title="${nome(x)}">${nome(x)[0].toUpperCase()}</i>`,F=g.fatti,sec=x=>Math.max(1,Math.round(F[x].ms/1000))+' s';let t='',m='';
-  const riga=(x,a,b='')=>`<li>${pt(x)}<div><b>${nome(x)}</b>${a}</div>${b?`<small>${b}</small>`:''}</li>`,lista=L=>`<ul class="lista ris">${L.join('')}</ul>`;
+  const riga=(x,a,b='')=>`<li>${pt(x)}<div><b>${nome(x)}</b>${a}</div>${b?`<small>${b}</small>`:''}</li>`,lista=(L,gente)=>`<ul class="lista ris ${gente?'gente':''}">${L.join('')}</ul>`;
   if(g.tipo==='bluff'){t=g.testo.replace('___','______');m=lista([...g.opz].sort((a,b)=>(b.vera||0)-(a.vera||0)).map(o=>{const i=g.opz.indexOf(o),v=g.chi.filter(x=>F[x].i===i);return`<li class="${o.vera?'vera':''}"><div><b>${e(o.t)}</b><br><span>${o.vera?'Quella vera':o.chi.length?'Bluff di '+C.elenco(o.chi.map(nome)):'Inventata dal gioco'}</span></div><small>${v.map(pt).join('')}</small></li>`}))+(g.nota?`<p class="nota centro">${e(g.nota)}</p>`:'')}
   else if(g.tipo==='chidinoi'){t=`Chi di voi ${g.testo}?`;m=`<div class="voti v${g.chi.length} fermi">${g.chi.map(x=>`<div>${D.ritratto(x)}<b>${nome(x)}</b><span>${g.chi.filter(y=>F[y].i===x).map(pt).join('')||'·'}</span></div>`).join('')}</div>`}
   else if(g.tipo==='unica'){t=g.testo;m=lista(g.chi.map(x=>{const r=g.ris[x];return riga(x,r?.t?': '+e(r.t):': niente',!r?.ok?(r?.t?'Non vale':''):r.solo?'Solo tua':'Uguale')}))}
-  else if(g.tipo==='fiammiferi'){t='Ecco come si faceva';const via=g.bits.findIndex((b,i)=>b&&!g.sol[i]),n=g.bits.findIndex((b,i)=>!b&&g.sol[i]);m=contoSvg(conto(g.sol,{via,nuovo:n}))+lista(g.chi.map(x=>riga(x,F[x].ok?`: ${sec(x)}`:': non risolto')))}
-  else if(g.tipo==='bagagliaio'){t='Ecco un modo per chiuderlo';m=baule(g,g.sol,ALTO*U+34)+lista(g.chi.map(x=>riga(x,F[x].ok?`: ${sec(x)}`:`: ${F[x].n} posti su ${LARGO*ALTO}`)))}
+  else if(g.tipo==='fiammiferi'){t='Ecco come si faceva';const via=g.bits.findIndex((b,i)=>b&&!g.sol[i]),n=g.bits.findIndex((b,i)=>!b&&g.sol[i]);m=contoSvg(conto(g.sol,{via,nuovo:n}))+lista(g.chi.map(x=>riga(x,F[x].ok?`: ${sec(x)}`:': no')),1)}
+  else if(g.tipo==='bagagliaio'){t='Ecco un modo per chiuderlo';m=baule(g,g.sol,ALTO*U+34)+lista(g.chi.map(x=>riga(x,F[x].ok?`: ${sec(x)}`:`: ${F[x].n} su ${LARGO*ALTO}`)),1)}
   else if(g.tipo==='ordine'){t=g.testo;m=`<ul class="lista ris">${g.giusto.map((v,k)=>`<li class="${F[p]?.ord?.[k]===v?'vera':''}"><div><b>${e(g.voci[v][0])}</b></div><small>${e(g.voci[v][1])}</small></li>`).join('')}</ul><p class="nota centro">${g.chi.map(x=>`${nome(x)}: ${F[x].n} su 5`).join('. ')}.</p>`}
-  else{t=g.testo;m=lista([...g.chi].sort((a,b)=>F[b].n-F[a].n).map(x=>riga(x,`: ${F[x].n} su ${g.max}`,F[x].e?F[x].e+(F[x].e===1?' sbaglio':' sbagli'):'')))}
+  else{t=g.testo;m=lista([...g.chi].sort((a,b)=>F[b].n-F[a].n).map(x=>riga(x,`: ${F[x].n} su ${g.max}`,F[x].e?F[x].e+(F[x].e===1?' errore':' errori'):'')),1)}
   return`<section class="carta gio risultato ${g.tipo}"><span class="cat" style="--k:var(--giallo)">${q.nome}</span><h1>${e(t)}</h1>${m}</section>`}

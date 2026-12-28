@@ -4,7 +4,7 @@ import {BLUFF,CHIDINOI,ORDINE,UNICA} from './giochi-testi.js';
 const mescola=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 export const INTRO=5;
 const pescaDa=(L,chiave,pre,usate,r)=>{let M=L.filter(x=>!usate.has(pre+chiave(x)));if(!M.length){L.forEach(x=>usate.delete(pre+chiave(x)));M=L}const x=M[Math.floor(r()*M.length)];usate.add(pre+chiave(x));return x};
-const conta=(n,uno,tanti)=>n+' '+(n===1?uno:tanti),elenco=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+' e '+L.at(-1);
+const conta=(n,uno,tanti)=>n+' '+(n===1?uno:tanti),elenco=L=>L.length>4?`${L.slice(0,3).join(', ')} e altri ${L.length-3}`:L.length<2?L.join(''):L.slice(0,-1).join(', ')+' e '+L.at(-1);
 
 // ---- parole scritte a mano: "La mela!" e "mele" sono la stessa risposta
 export const norma=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/^(?:il|lo|la|i|gli|le|l|un|uno|una|dei|degli|delle|del|della|di) (?=\S)/,'').trim();
