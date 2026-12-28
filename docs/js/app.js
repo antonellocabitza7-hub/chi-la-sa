@@ -5,6 +5,8 @@ import {scene} from './scene.js';
 import {Rete,nuovoCodice} from './rete.js';
 import {foto} from './banca.js';
 import * as D from './disegni.js';
+import {INTRO} from './giochi.js';
+import * as SG from './schermo-giochi.js';
 import {sblocca,setMuto,fx,suona,zitto} from './suoni.js';
 
 const $=s=>document.querySelector(s),app=$('#app'),strato=$('#strato');
@@ -44,11 +46,11 @@ function crea(solo){sblocca();chiudi(false);G={ruolo:solo?'solo':'ospite',codice
 function entra(codice){sblocca();chiudi(false);G={ruolo:'sfidante',codice,S:null,uscito:false};apriRete();presentati();disegna()}
 const presentati=()=>G.rete.sicuro({t:'entra',nome:memo.nome,pers:memo.pers});
 function riprendi(){sblocca();const s=memo.sess;if(!s)return;G={ruolo:s.ruolo,codice:s.codice,uscito:false,S:s.S||null};
-  if(s.ruolo!=='sfidante'){G.mot=new Motore({usate:new Set(memo.usate),S:s.S});G.S=G.mot.S;if(G.S.timer)G.S.timer={k:++G.S.k,ms:G.S.timer.ms};G.S.v+=5}
+  if(s.ruolo!=='sfidante'){s.S.caselle=(s.S.caselle||[]).map(c=>c==='indietro'?'altri':c);G.mot=new Motore({usate:new Set(memo.usate),S:s.S});G.S=G.mot.S;if(G.S.timer)G.S.timer={k:++G.S.k,ms:G.S.timer.ms};G.S.v+=5}
   if(s.ruolo!=='solo')apriRete();if(s.ruolo==='sfidante'){G.S=null;presentati()}else dopo()}
 function chiudi(dimentica=true){if(G){if(G.rete){G.rete.manda({t:'via'});const r=G.rete;setTimeout(()=>r.chiudi(),600)}clearTimeout(G.sveglia);zitto()}G=null;if(dimentica){memo.sess=null;salva()}}
 
-const MOSSE=['prenota','rispondi','rilancia','sentiamo','scegli','aiuto','avanti','ancora','disegna'];
+const MOSSE=['gioca','prenota','rispondi','rilancia','sentiamo','scegli','aiuto','avanti','ancora','disegna'];
 function arriva(m){if(!G)return;if(m.t!=='via')G.uscito=false;
   if(G.ruolo==='ospite'){const p=G.S.g.findIndex((g,i)=>i&&g.id===m.da);if(m.t!=='via'&&G.usciti.delete(m.da))presenze();
     if(m.t==='entra'){fai({t:'entra',id:m.da,nome:m.nome,pers:m.pers});if(G.S.g.some(g=>g.id===m.da))spedisci();else G.rete.manda({t:'pieno',per:m.da,iniziata:G.S.fase!=='sala'})}
@@ -74,9 +76,11 @@ setInterval(()=>{if(!G?.rete)return;presenze();G.rete.manda({t:'h',v:G.S?.v??-1,
   if(G.ruolo==='sfidante'&&!G.S&&Date.now()-G.nato>7000&&!G.lento){G.lento=true;disegna()}},2500);
 
 // ---- cose da fare quando cambia lo stato: suoni, orologi, animazioni
-let orologio={k:'',t0:0},audio='',mia={k:'',i:null,n:0},tratti=[],inchiostro=0,mano=null,consegnato='',anim={k:'',pos:{},fatta:true},geloDa=0,ultimoTic=0;
+let orologio={k:'',t0:0},audio='',mia={k:'',i:null,n:0},tratti=[],inchiostro=0,mano=null,consegnato='',cambio={k:'',t:0},anim={k:'',pos:{},fatta:true},geloDa=0,ultimoTic=0;
 const chiaveDom=()=>{const d=G.S.dom;return d?`${G.codice}/${G.nato||0}/${d.n}/${d.fase2||0}`:''};
+const chiaveGioco=()=>`${G.codice}/${G.nato||0}/gio/${G.S.gio.n}/${G.S.gio.parte}`;
 function novita(prima){const S=G.S;
+  {const k=[S.fase,S.giro,S.dom?.fase2,S.gio?.parte,S.penit?.length].join();if(cambio.k!==k){cambio={k,t:Date.now()};if(S.fase==='domanda'&&S.dom.fase2===1)setTimeout(disegna,BLOCCO+30)}}
   if(S.fase==='domanda'){const d=S.dom,k=chiaveDom();
     if(orologio.k!==k){orologio={k,t0:0};mia=mia.n===d.n&&mia.g===G.nato?{...mia,k}:{k,i:null,n:d.n,g:G.nato};geloDa=0;audio='';if(prima)scrollTo(0,0);
       if(d.q.tipo==='musica'&&!d.fase2){if(suonaQui())attacca(k);else setTimeout(()=>parti(k),900)}
@@ -84,6 +88,8 @@ function novita(prima){const S=G.S;
       else{if(d.fase2){zitto();fx.preno()}parti(k)}}
     if(d.gelo[io()]&&!geloDa){geloDa=Date.now();navigator.vibrate?.(200);setTimeout(disegna,5050)}}
   else if(S.fase==='disegno'){const k=`${G.codice}/${G.nato||0}/dis/${S.dis.n}`;if(orologio.k!==k){zitto();orologio={k,t0:Date.now()};tratti=[];mano=null;fx.preno();if(prima)scrollTo(0,0)}}
+  else if(S.fase==='gioco'){const k=chiaveGioco();if(orologio.k!==k){zitto();orologio={k,t0:Date.now()+(S.gio.parte?0:INTRO*1000)};SG.nuovo(k);fx.preno();if(prima)scrollTo(0,0)}}
+  else if(S.fase==='esito'&&prima?.fase!=='esito'&&S.gio){(S.esito.passi[io()]>0?fx.giusta:fx.casella)();scrollTo(0,0)}
   else if(S.fase==='esito'&&prima?.fase!=='esito'){const q=S.dom.q,r=S.dom.risp[io()];if(r&&q.ok>=0&&S.dom.sogg===undefined)(r.i===q.ok?fx.giusta:fx.sbagliata)();else fx.casella();if(S.dom.tipo==='asta')zitto()}
   else if(S.fase==='percorso'){const k=G.codice+'/'+(G.nato||0)+'/'+S.giro+'/'+(S.avvio?1:0);if(anim.k!==k){zitto();anima(k)}}
   else if(S.fase==='fine'&&prima&&prima.fase!=='fine')chiusura();
@@ -104,15 +110,17 @@ function chiusura(){const S=G.S,v=S.vince;(v===io()||v==='noi'||v==='pari'?fx.vi
   if(S.solo)memo.record=Math.max(memo.record,S.record);else if(typeof v==='number')for(const[i,g]of S.g.entries()){if(i===io()||(v!==io()&&v!==i))continue;const x=memo.storico[g.nome]??=[0,0];x[v===io()?0:1]++}salva()}
 
 let battito=Date.now();
-setInterval(()=>{const ora=Date.now(),passati=ora-battito;battito=ora;if(!['domanda','disegno'].includes(G?.S?.fase))return;if(orologio.t0&&!altroVivo())orologio.t0+=passati; // senza l'altro anche il tempo si ferma
-  if(G.S.fase==='disegno')return tempoDisegno();
+setInterval(()=>{const ora=Date.now(),passati=ora-battito;battito=ora;if(!['domanda','disegno','gioco'].includes(G?.S?.fase))return;if(orologio.t0&&!altroVivo())orologio.t0+=passati; // senza l'altro anche il tempo si ferma
+  if(G.S.fase==='gioco')return SG.tic();if(G.S.fase==='disegno')return tempoDisegno();
   const d=G.S.dom,el=$('.tempo');insisti();if(!el)return;const extra=d.fase2?0:(d.extra[io()]||0),tot=d.tempo+extra,pass=orologio.t0?(Date.now()-orologio.t0)/1000:0,r=Math.max(0,tot-pass);
   el.firstElementChild.firstElementChild.style.transform=`scaleX(${r/tot})`;el.lastElementChild.textContent=Math.ceil(r)+(Math.ceil(r)===1?' secondo':' secondi');el.classList.toggle('poco',r<=5);
   if(possoRispondere()){if(r<=5&&r>0&&Math.ceil(r)!==ultimoTic){ultimoTic=Math.ceil(r);fx.tic()}if(r<=0&&orologio.t0)rispondi(-1)}},100);
 function possoRispondere(){const d=G?.S?.dom;return G?.S?.fase==='domanda'&&d.chi.includes(io())&&!d.risp[io()]&&mia.i===null&&(d.tipo!=='buzz'||d.pren!==null)}
 // La risposta è partita ma chi ospita non l'ha ancora segnata: si rimanda, oppure si riapre la scelta se quella casella intanto è stata tolta
 function insisti(){const d=G.S.dom,p=io();if(G.ruolo!=='sfidante'||mia.i===null||mia.n!==d.n||d.risp[p]||Date.now()-mia.t<3000)return;if((d.via[p]||[]).includes(mia.i)){mia.i=null;disegna()}else{mia.t=Date.now();fai({t:'rispondi',n:d.n,i:mia.i,ms:mia.ms})}}
-function rispondi(i){if(!possoRispondere()||(i>=0&&geloDa&&Date.now()-geloDa<5000))return;const d=G.S.dom,ms=Date.now()-(orologio.t0||Date.now());mia={...mia,k:orologio.k,i,n:d.n,g:G.nato,t:Date.now(),ms};fai({t:'rispondi',n:d.n,i,ms});disegna()}
+// Appena prenotato (da te o da un altro) le risposte restano ferme un attimo: il dito che voleva premere "Prenoto!" non ne sceglie una
+const BLOCCO=1300,bloccate=()=>G.S.dom?.fase2===1&&Date.now()-cambio.t<BLOCCO;
+function rispondi(i){if(!possoRispondere()||(i>=0&&bloccate())||(i>=0&&geloDa&&Date.now()-geloDa<5000))return;const d=G.S.dom,ms=Date.now()-(orologio.t0||Date.now());mia={...mia,k:orologio.k,i,n:d.n,g:G.nato,t:Date.now(),ms};fai({t:'rispondi',n:d.n,i,ms});disegna()}
 
 // ---- schermate
 const tasto=(f,t,c='',x='')=>`<button type="button" class="b ${c}" data-f="${f}" ${x}>${t}</button>`;
@@ -128,8 +136,8 @@ const VISTE={
  codice(){return barra('Entra nella partita')+`<form class="foglio pieno" data-f="entra"><label class="campo">Il tuo nome<input type="text" id="nome" maxlength="14" autocomplete="given-name" value="${e(memo.nome)}" required></label><label class="campo">Codice di cinque lettere<input type="text" class="cod" id="cod" maxlength="5" autocapitalize="characters" autocomplete="off" spellcheck="false" value="${e(codiceLink)}" required></label>${errHtml()}<button class="b">Entra</button><p class="nota">Il codice lo vede chi ha creato la partita.</p></form>`},
  voidue(){return barra('Domande su di voi')+`<div class="foglio pieno"><p class="nota">Ce ne sono già pronte. Qui aggiungi le tue: durante la partita uno risponde la verità e gli altri provano a indovinare. Restano su questo telefono.</p>${memo.pers.length?`<ul class="lista">${memo.pers.map((x,i)=>`<li><div><b>${e(x.t.replaceAll('{S}',memo.nome||'tu'))}</b><br>${x.o.map(e).join(', ')}</div><button type="button" class="tondo" data-f="togli" data-x="${i}" aria-label="Togli questa domanda">${D.ICO.x}</button></li>`).join('')}</ul>`:''}
   <form data-f="aggiungi" style="display:flex;flex-direction:column;gap:12px"><h2>Nuova domanda su di te</h2><label class="campo">Domanda<input type="text" id="vt" maxlength="120" placeholder="Qual è il mio film preferito?" required></label>${[1,2,3,4].map(i=>`<label class="campo">Risposta ${i}<input type="text" id="v${i}" maxlength="40" required></label>`).join('')}${errHtml()}<button class="b">Aggiungi</button></form></div>`},
- crediti(){return barra('Come funziona')+`<div class="foglio pieno"><p class="nota">Si gioca da soli o fino in quattro, ognuno dal suo telefono. Uno crea la partita e manda il link, gli altri lo aprono e scrivono il nome. Vince chi arriva per primo alla bandierina. Rispondono sempre tutti: quando la domanda è di uno solo, le altre risposte contano se lui sbaglia.</p>${MODI.map(m=>`<div class="modo"><b>${m[1]}</b><span>${m[2]}</span></div>`).join('')}
-  <h2>Le caselle speciali</h2><ul class="lista">${[['avanti','Due caselle in avanti.'],['indietro','Due caselle indietro.'],['regalo','Un aiuto in più.'],['stella','La prossima mossa vale doppio.'],['penitenza','Penitenza, da fare davvero.']].map(([c,t])=>`<li>${D.segno(c)}<div>${t}</div></li>`).join('')}</ul>
+ crediti(){return barra('Come funziona')+`<div class="foglio pieno"><p class="nota">Si gioca da soli o fino in quattro, ognuno dal suo telefono. Uno crea la partita e manda il link, gli altri lo aprono e scrivono il nome. Vince chi arriva per primo alla bandierina. Rispondono sempre tutti e chi risponde giusto avanza sempre: di una casella, di 2 se è il più veloce o se la domanda era la sua.</p>${MODI.map(m=>`<div class="modo"><b>${m[1]}</b><span>${m[2]}</span></div>`).join('')}
+  <h2>Le caselle speciali</h2><ul class="lista">${[['avanti','Una casella in avanti.'],['altri','Fa avanzare tutti gli altri di una casella.'],['regalo','Un aiuto in più.'],['stella','La prossima mossa vale una casella in più.'],['penitenza','Penitenza, da fare davvero.']].map(([c,t])=>`<li>${D.segno(c)}<div>${t}</div></li>`).join('')}</ul>
   <h2>Gli aiuti</h2><p class="nota">50 e 50 toglie due risposte sbagliate. +10 secondi allunga il tuo tempo. Congela blocca gli altri per cinque secondi.</p>
   <h2>Fonti</h2><p class="nota">Versione ${VERSIONE}. ${totale()} domande, più i conti di matematica, sempre nuovi. Le canzoni sono le anteprime di iTunes. Le bandiere vengono da flag-icons, i confini da Natural Earth e openpolis, i loghi da Simple Icons. Marchi e loghi sono dei rispettivi proprietari. I disegni dei film sono originali. Le foto sono di Wikimedia Commons:</p><p class="crediti">${foto.map(f=>`${e(f[1])}: ${e(f[4])}`).join('. ')}.</p></div>`}
 };
@@ -144,8 +152,8 @@ const testata=()=>{const S=G.S,bott=`<button type="button" class="tondo" data-f=
   return S.g.length>2?`<div class="sopra tanti"><div>${S.g.map(nome).join('')}</div>${bott}</div>`:`<div class="sopra">${nome(S.g[0],0)}${bott}${S.g[1]?nome(S.g[1],1):'<span>Il Tempo</span>'}</div>`};
 const avanti=(t='Avanti')=>tasto('avanti',t,'g');
 function percorso(){const S=G.S,ok=anim.fatta;let t='';if(S.avvio)t=S.solo?`Arriva alla bandierina prima del Tempo, ${e(S.g[0].nome)}!`:S.modo==='coppia'?'Arrivate alla bandierina prima del Tempo!':'Vince chi arriva per primo alla bandierina.';
-  else if(ok){const L=S.mosse.filter(m=>m.p!=='t').map(m=>{const n=m.insieme?'La squadra':S.g[m.p].nome,x={avanti:'scivola avanti di due',indietro:'torna indietro di due',regalo:`trova un aiuto: ${AIUTI[m.dono]}`,stella:'prende la stella: prossima mossa doppia',penitenza:'è su una penitenza'}[m.casella];return x?`${e(n)}: ${x}.`:m.x2?`${e(n)}: mossa doppia!`:''}).filter(Boolean);t=L.join(' ')||(S.mosse.some(m=>m.p!=='t')?'Avanti così.':'Nessuna mossa.')}
-  return`<main class="gara">${testata()}<div class="tab">${D.tabellone(S)}</div><div class="fondo"><p class="fumo" style="min-height:26px">${t}</p>${ok?avanti(S.vince!==null?'Vediamo chi ha vinto':S.avvio?'Prima domanda':'Avanti'):`<button class="b g" disabled>Si muove…</button>`}</div></main>`}
+  else if(ok){const L=S.mosse.filter(m=>m.p!=='t').map(m=>{const n=m.insieme?'La squadra':S.g[m.p].nome,x={avanti:'scivola avanti di una',altri:S.contro?'fa avanzare anche il Tempo':'fa avanzare gli altri di una',regalo:`trova un aiuto: ${AIUTI[m.dono]}`,stella:'prende la stella, una casella in più alla prossima mossa',penitenza:'è su una penitenza'}[m.casella];return x?`${e(n)}: ${x}.`:m.x2?`${e(n)}: una casella in più con la stella!`:''}).filter(Boolean);t=L.join(' ')||(S.mosse.some(m=>m.p!=='t')?'Avanti così.':'Nessuna mossa.')}
+  return`<main class="gara">${testata()}<div class="tab">${D.tabellone(S)}</div><div class="fondo"><p class="fumo" style="min-height:26px">${t}</p>${ok?avanti(S.vince!==null?'Vediamo chi ha vinto':S.avvio?'Si comincia':'Avanti'):`<button class="b g" disabled>Si muove…</button>`}</div></main>`}
 function carta(){const S=G.S,d=S.dom,q=d.q,fine=S.fase==='esito';let m='';
   if(q.tipo==='bandiera')m=`<div class="riq"><img class="band" src="${e(q.img)}" alt="Bandiera da indovinare"></div>`;
   else if(q.tipo==='foto')m=`<div class="riq"><img src="${e(q.img)}" alt="Foto da indovinare" referrerpolicy="no-referrer"></div>`;
@@ -158,21 +166,28 @@ function carta(){const S=G.S,d=S.dom,q=d.q,fine=S.fase==='esito';let m='';
   let testo=q.testo;const s=d.sogg;
   return`<section class="carta ${m?'':'sola'}">${m||`<span class="cat" style="--k:${KCOL[q.cat]}">${NOME[q.cat]}</span>`}${q.mini?`<img class="mini" src="${e(q.mini)}" alt="">`:''}<h1>${e(testo)}</h1>${s!==undefined&&!fine?`<p style="text-align:center">${s===io()?'Rispondi la verità.':`Indovina cosa risponde ${e(S.g[s].nome)}.`}</p>`:''}</section>`}
 function domanda(){const S=G.S,d=S.dom,q=d.q,p=io(),fine=S.fase==='esito',g=S.g[p],posso=possoRispondere(),via=d.via[p]||[],gelo=!fine&&geloDa&&Date.now()-geloDa<5000,mioI=d.risp[p]?.i??(mia.n===d.n?mia.i:null),nome=x=>e(S.g[x].nome),capo=d.capo===null||d.capo===undefined?null:d.capo;
-  const attesaBuzz=d.tipo==='buzz'&&d.pren===null&&!fine,autore=d.autore===p;let sotto='';
+  const ferma=!fine&&bloccate(),attesaBuzz=d.tipo==='buzz'&&d.pren===null&&!fine,autore=d.autore===p;let sotto='';
   if(attesaBuzz)sotto=d.buzz[p]!==undefined||mia.pren===orologio.k?`<button class="b preno" disabled>Prenotato!</button>`:tasto('prenota','Prenoto!','preno');
   else if(autore&&!fine)sotto='';
-  else sotto=`<div class="opz ${q.opz.length<4?'coppia':''} ${gelo?'gelo':''} ${!fine&&!posso?'ferme':''} ${fine?'ferme':''}">${q.opz.map((o,i)=>{const chi=fine&&!S.solo?S.g.map((x,j)=>d.risp[j]?.i===i?(S.g.length>2?`<i class="pt" style="background:${D.PCOL[j]}">${e(x.nome[0].toUpperCase())}</i>`:e(x.nome)):'').filter(Boolean):[],si=fine&&i===q.ok,no=fine&&!si&&d.risp[p]?.i===i;return`<button type="button" class="o ${via.includes(i)&&!si?'via':''} ${!fine&&mioI===i?'mia':''} ${si?'si':no?'no':''}" data-f="opz" data-x="${i}" ${posso&&!gelo&&!via.includes(i)?'':'disabled'}><span>${e(o)}</span><small>${[si&&d.sogg===undefined?'Giusta':'',S.g.length>2?chi.join(''):chi.join(', ')].filter(Boolean).join(S.g.length>2?' ':', ')}</small></button>`}).join('')}</div>`;
+  else sotto=`<div class="opz ${q.opz.length<4?'coppia':''} ${gelo?'gelo':''} ${!fine&&!posso?'ferme':''} ${fine?'ferme':''} ${ferma?'blocco':''}">${q.opz.map((o,i)=>{const chi=fine&&!S.solo?S.g.map((x,j)=>d.risp[j]?.i===i?(S.g.length>2?`<i class="pt" style="background:${D.PCOL[j]}">${e(x.nome[0].toUpperCase())}</i>`:e(x.nome)):'').filter(Boolean):[],si=fine&&i===q.ok,no=fine&&!si&&d.risp[p]?.i===i;return`<button type="button" class="o ${via.includes(i)&&!si?'via':''} ${!fine&&mioI===i?'mia':''} ${si?'si':no?'no':''}" data-f="opz" data-x="${i}" ${posso&&!gelo&&!via.includes(i)?'':'disabled'}><span>${e(o)}</span><small>${[si&&d.sogg===undefined?'Giusta':'',S.g.length>2?chi.join(''):chi.join(', ')].filter(Boolean).join(S.g.length>2?' ':', ')}</small></button>`}).join('')}</div>`;
   let fondo;
-  if(fine)fondo=`<div class="esito salta"><h2>${e(S.esito.testo)}</h2>${q.nota?`<p>${e(q.nota)}</p>`:''}${q.fonte?`<p class="nota" style="font-size:13px">Foto: ${e(q.fonte)}</p>`:q.audio?'<p class="nota" style="font-size:13px">Anteprima di iTunes</p>':''}</div>${avanti()}`;
+  if(fine)fondo=`<div class="esito salta"><h2>${e(S.esito.testo)}</h2>${mosseFatte()}${q.nota?`<p>${e(q.nota)}</p>`:''}${q.fonte?`<p class="nota" style="font-size:13px">Foto: ${e(q.fonte)}</p>`:q.audio?'<p class="nota" style="font-size:13px">Anteprima di iTunes</p>':''}</div>${avanti()}`;
   else{let msg='';const aspetto=d.chi.filter(x=>x!==p&&!d.risp[x]).map(nome);
-    if(gelo)msg=`${nome(d.gelo[p]-1)} ti ha congelato! Aspetta…`;
+    if(ferma)msg=d.pren===p?'Hai prenotato! Preparati…':`Ha prenotato ${nome(d.pren)}. Preparati…`;
+    else if(gelo)msg=`${nome(d.gelo[p]-1)} ti ha congelato! Aspetta…`;
     else if(attesaBuzz)msg='Le risposte compaiono dopo la prenotazione.';
     else if(autore)msg='È il tuo: speriamo che si capisca!';
-    else if(posso&&capo!==null)msg=capo===p?(d.tipo==='duello'?`${nome(d.sfidante)} ha scelto per te: ${NOME[q.cat]}.`:d.tipo==='asta'?'Hai vinto l\'asta: tocca a te!':'Hai prenotato: rispondi!'):d.sbagliato?`${nome(capo)} ha sbagliato: ora conta la tua!`:`Gioca ${nome(capo)}. Rispondi anche tu: vale se sbaglia.`;
+    else if(posso&&capo!==null)msg=capo===p?(d.tipo==='duello'?`${nome(d.sfidante)} ha scelto per te: ${NOME[q.cat]}.`:d.tipo==='asta'?'Hai vinto l\'asta: tocca a te!':'Hai prenotato: rispondi!'):d.sbagliato?`${nome(capo)} ha sbagliato: la sai tu?`:d.risp[capo]?`${nome(capo)} ha risposto. La sai anche tu?`:`Gioca ${nome(capo)}, ma rispondi anche tu: se è giusta avanzi.`;
     else if(!posso&&!S.solo&&aspetto.length)msg=`Aspetto ${elenco(aspetto)}…`;
     const ai=posso&&['doppia','duello','solo','coop','asta'].includes(d.tipo)?`<div class="aiuti">${Object.entries(AIUTI).filter(([k])=>k!=='gelo'||d.tipo==='doppia').map(([k,n])=>`<button type="button" data-f="aiuto" data-x="${k}" ${g.aiuti[k]>0&&!(k==='meta'&&(via.length>1||q.opz.length<4))&&!(k==='tempo'&&d.extra[p])&&!(k==='gelo'&&!d.chi.some(x=>x!==p&&!d.risp[x]&&!d.gelo[x]))?'':'disabled'}>${n} (${g.aiuti[k]})</button>`).join('')}</div>`:'';
     fondo=`${msg?`<p class="fumo">${msg}</p>`:''}${ai}<div class="tempo"><div><i></i></div><span>${d.tempo} secondi</span></div>`}
   return`<main class="gara">${testata()}${fine?'':D.pista(S)}${carta()}${sotto}<div class="fondo">${fondo}</div></main>`}
+// quante caselle fa ciascuno
+function mosseFatte(){const S=G.S,P=S.esito.passi,v=n=>(n>0?'+':'')+n;if(S.solo||S.modo==='coppia')return P[0]?`<p class="passi"><span>${v(P[0])}</span></p>`:'';return P.some(Boolean)?`<p class="passi">${S.g.map((g,i)=>P[i]?`<span style="background:${D.PCOL[i]}">${e(g.nome)} ${v(P[i])}</span>`:'').join('')}</p>`:''}
+// ---- mini giochi: le schermate stanno in schermo-giochi.js
+SG.collega({S:()=>G?.S,io:()=>io(),e,fx,tasto:(...a)=>tasto(...a),elenco,t0:()=>orologio.t0,chiave:()=>chiaveGioco(),ridisegna:()=>disegna(),sblocca,manda:(x,ms)=>fai({t:'gioca',n:G.S.gio.n,parte:G.S.gio.parte,ms,x})});
+const gioco=()=>SG.html(testata());
+const esitoVista=()=>G.S.gio?`<main class="gara">${testata()}${SG.esito()}<div class="fondo"><div class="esito salta"><h2>${e(G.S.esito.testo)}</h2>${mosseFatte()}</div>${avanti()}</div></main>`:domanda();
 // ---- disegno col dito
 function disegno(){const S=G.S,d=S.dis,p=io(),x=d.par[p],fatto=!x||d.fatti[p]||consegnato===orologio.k,aspetto=S.g.map((g,i)=>i!==p&&!g.fuori&&d.par[i]&&!d.fatti[i]?e(g.nome):'').filter(Boolean);
   return`<main class="gara">${testata()}<section class="carta dis"><p style="text-align:center">${fatto?'Consegnato!':'Disegna, senza scrivere lettere o numeri:'}</p><h1>${x?e(x.t):'Guarda gli altri'}</h1><div class="foglietto"><svg id="tela" class="tela ${fatto?'ferma':''}" viewBox="0 0 300 300" role="img" aria-label="Foglio da disegno"></svg></div></section>
@@ -184,9 +199,9 @@ const punto=ev=>{const b=$('#tela').getBoundingClientRect();return[Math.max(0,Ma
 document.addEventListener('pointerdown',ev=>{const t=ev.target.closest?.('#tela');if(!t||t.classList.contains('ferma')||mano!==null)return;ev.preventDefault();sblocca();mano=ev.pointerId;tratti.push([inchiostro,...punto(ev)]);tela()});
 document.addEventListener('pointermove',ev=>{if(ev.pointerId!==mano||!$('#tela'))return;const s=tratti.at(-1);if(!s)return;for(const x of ev.getCoalescedEvents?.().length?ev.getCoalescedEvents():[ev]){const[a,b]=punto(x);if(Math.hypot(a-s.at(-2),b-s.at(-1))>=4)s.push(a,b)}$('#tela').lastElementChild?.setAttribute('d',D.dTratto(s))});
 for(const n of['pointerup','pointercancel'])document.addEventListener(n,ev=>{if(ev.pointerId===mano)mano=null});
-function scelta(){const S=G.S,c=S.scelta,mio=c.chi===io(),a=e(S.g[c.per].nome);return`<main class="gara">${testata()}${D.pista(S)}<section class="carta sola"><h1>${mio?`Qual è il punto debole di ${a}?`:c.per===io()?`${e(S.g[c.chi].nome)} sceglie la categoria per te…`:`${e(S.g[c.chi].nome)} sfida ${a} e sceglie la categoria…`}</h1><p style="text-align:center">${mio?'Se sbaglia, avanzi tu.':'Risponderete tutti: preparati.'}</p></section>${mio?`<div class="scelte">${c.cat.map(k=>`<button type="button" data-f="scegli" data-x="${k}" style="--k:${KCOL[k]}">${NOME[k]}</button>`).join('')}</div>`:''}</main>`}
+function scelta(){const S=G.S,c=S.scelta,mio=c.chi===io(),a=e(S.g[c.per].nome);return`<main class="gara">${testata()}${D.pista(S)}<section class="carta sola"><h1>${mio?`Qual è il punto debole di ${a}?`:c.per===io()?`${e(S.g[c.chi].nome)} sceglie la categoria per te…`:`${e(S.g[c.chi].nome)} sfida ${a} e sceglie la categoria…`}</h1><p style="text-align:center">${mio?'Se sbaglia, avanzi anche tu di una.':'Risponderete tutti: preparati.'}</p></section>${mio?`<div class="scelte">${c.cat.map(k=>`<button type="button" data-f="scegli" data-x="${k}" style="--k:${KCOL[k]}">${NOME[k]}</button>`).join('')}</div>`:''}</main>`}
 function asta(){const S=G.S,A=S.asta,mio=A.turno===io(),dentro=A.dentro.includes(io());return`<main class="gara">${testata()}${D.pista(S)}<section class="carta sola"><h1>${A.sec?`${e(S.g[A.chi].nome)} la indovina in`:'Quanti secondi ti bastano?'}</h1>${A.sec?`<p class="gran">${A.sec}</p><p style="text-align:center">second${A.sec===1?'o':'i'}</p>`:''}</section>
-  ${mio?`<p class="fumo">${A.sec?`Offri meno secondi, oppure sfida ${e(S.g[A.chi].nome)} a indovinarla. Rispondi anche tu: se sbaglia, conta la tua.`:'Fai la prima offerta. Con 3 secondi o meno vale 4 caselle.'}</p><div class="rilanci">${RILANCI.map(s=>`<button type="button" data-f="rilancia" data-x="${s}" ${A.sec&&s>=A.sec?'disabled':''} aria-label="${s} secondi">${s}</button>`).join('')}</div>${A.sec?tasto('sentiamo',A.dentro.length>2?'Passo':'Vediamo se ci riesce!'):''}`:`<p class="fumo">Tocca a ${e(S.g[A.turno].nome)}…${dentro?'':' Tu hai passato, ma potrai rispondere.'}</p>`}</main>`}
+  ${mio?`<p class="fumo">${A.sec?`Offri meno secondi, oppure sfida ${e(S.g[A.chi].nome)} a indovinarla. Risponderai anche tu.`:'Fai la prima offerta. Chi vince e indovina avanza di 2, di 3 con 3 secondi o meno.'}</p><div class="rilanci">${RILANCI.map(s=>`<button type="button" data-f="rilancia" data-x="${s}" ${A.sec&&s>=A.sec?'disabled':''} aria-label="${s} secondi">${s}</button>`).join('')}</div>${A.sec?tasto('sentiamo',A.dentro.length>2?'Passo':'Vediamo se ci riesce!'):''}`:`<p class="fumo">Tocca a ${e(S.g[A.turno].nome)}…${dentro?'':' Tu hai passato, ma potrai rispondere.'}</p>`}</main>`}
 function penitenza(){const S=G.S,x=S.penit[0];return`<main class="gara">${testata()}<div class="chi">${x.insieme?S.g.map((_,i)=>D.ritratto(i)).join(''):D.ritratto(x.p)}</div><section class="carta sola salta"><span class="cat" style="--k:var(--rosso)">Penitenza</span><p style="text-align:center">Tocca a ${x.insieme?'tutta la squadra':e(S.g[x.p].nome)}</p><h1>${e(x.testo)}</h1></section><div class="fondo">${tasto('avanti','Fatta!','g')}</div></main>`}
 function finale(){const S=G.S,v=S.vince,t=v==='noi'?(S.solo?'Hai battuto il Tempo!':'Avete battuto il Tempo!'):v==='tempo'?'Ha vinto il Tempo':v==='pari'?'Pari e patta!':`Vince ${S.g[v].nome}!`,st=S.solo?[]:S.g.filter((g,i)=>i!==io()&&memo.storico[g.nome]).map(g=>[g.nome,memo.storico[g.nome]]),ordine=S.g.map((g,i)=>[g,i]).sort((a,b)=>S.contro?0:b[0].oltre-a[0].oltre||b[0].ok-a[0].ok);
   return`<div class="testa fine">${D.scenaFine(S,v)}</div><div class="foglio pieno"><h2 style="font-size:36px;text-align:center">${e(t)}</h2>${ordine.map(([g])=>`<p style="text-align:center">${e(g.nome)}: ${g.ok} ${g.ok===1?'giusta':'giuste'}, ${g.no} ${g.no===1?'sbagliata':'sbagliate'}</p>`).join('')}${S.solo?`<p class="nota" style="text-align:center">Risposte giuste di fila: ${S.record}. Il tuo record: ${memo.record}.</p>`:st.length?`<p class="nota" style="text-align:center">Partite vinte: ${st.map(([n,[a,b]])=>`tu ${a}, ${e(n)} ${b}`).join('. ')}.</p>`:''}${tasto(S.solo?'solo':'ancora',S.solo?'Un\'altra partita':'Rivincita')}${tasto('fuori','Torna all\'inizio','c')}</div>`}
@@ -194,13 +209,13 @@ function finale(){const S=G.S,v=S.vince,t=v==='noi'?(S.solo?'Hai battuto il Temp
 let ultimo='',codiceLink='',dopoNome='crea';
 function disegna(){let h;if(!G)h=VISTE[vista]();
   else if(!G.S)h=barra('Entro nella partita','esci')+`<div class="foglio pieno"><p>${!online()?'Mi collego…':G.lento?`Non trovo la partita ${e(G.codice)}. Controlla il codice e che l'altro telefono sia acceso sul gioco. Continuo a provare.`:'Cerco la partita…'}</p></div>`;
-  else h=({sala,percorso,scelta,asta,domanda,esito:domanda,disegno,penitenza,fine:finale})[G.S.fase]();
-  if(h!==ultimo){ultimo=h;app.innerHTML=h;if(G?.S?.fase==='percorso')piazza();else if(G?.S?.fase==='disegno')tela()}
+  else h=({sala,percorso,scelta,asta,domanda,esito:esitoVista,disegno,gioco,penitenza,fine:finale})[G.S.fase]();
+  if(h!==ultimo){ultimo=h;app.innerHTML=h;if(G?.S?.fase==='percorso')piazza();else if(G?.S?.fase==='disegno')tela();else if(G?.S?.fase==='gioco')SG.monta()}
   let s='';if(dialogo)s=dialogo;else if(inGioco()&&G.rete&&G.S.g.length>1&&!altroVivo())s=`<div class="dia" role="alertdialog"><h2>${online()?`Aspetto ${e(elenco(manca()))}…`:'Sei senza rete'}</h2><p>${G.uscito||G.usciti.size?'Ha lasciato la partita. Può rientrare dal link o da "Riprendi la partita".':online()?'Telefono spento o senza rete. La partita riprende da sola.':'Appena torna la rete si riprende da qui.'}</p>${tasto('fuori','Lascia la partita','c')}</div>`;
   if(strato.innerHTML!==s&&strato.dataset.h!==s){strato.innerHTML=s;strato.dataset.h=s;strato.querySelector('button')?.focus({preventScroll:true})}}
 
 // ---- tocchi
-const T={
+const T={...SG.tocchi,
  casa(){vista='inizio';errore='';if(location.hash)history.replaceState(null,'',location.pathname)},
  crea(){if(!memo.nome){vista='nome';dopoNome='crea'}else return crea(false)},
  solo(){if(!memo.nome){vista='nome';dopoNome='solo'}else return crea(true)},
@@ -219,8 +234,11 @@ const T={
  resta(){dialogo=null},fuori(){dialogo=null;const inCorso=inGioco();chiudi(!inCorso);vista='inizio';if(location.hash)history.replaceState(null,'',location.pathname)},
  ancora(){fai({t:'ancora'})},
  togli(b){memo.pers.splice(+b.dataset.x,1);salva()}};
-document.addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b||b.tagName==='FORM'||b.disabled)return;sblocca();T[b.dataset.f]?.(b);disegna()});
+// Se la schermata è appena cambiata il tocco era per quella di prima: non conta
+const DA_PROTEGGERE=['opz','prenota','avanti','rilancia','sentiamo','scegli','gvota','gfine','gresa','aiuto'];
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-f]');if(!b||b.tagName==='FORM'||b.disabled)return;sblocca();if(G&&Date.now()-cambio.t<450&&DA_PROTEGGERE.includes(b.dataset.f))return;T[b.dataset.f]?.(b);disegna()});
 document.addEventListener('submit',ev=>{ev.preventDefault();sblocca();const f=ev.target.dataset.f,v=i=>$('#'+i)?.value.trim()||'';errore='';
+  if(f==='gtesto'){SG.testo();return disegna()}
   if(f==='nome'||f==='entra'){const n=v('nome');if(!n)errore='Scrivi il tuo nome.';else{memo.nome=n;salva();if(f==='nome')return crea(dopoNome==='solo');const c=v('cod').toUpperCase();if(!/^[A-Z]{5}$/.test(c)){errore='Il codice ha cinque lettere.';codiceLink=c}else{codiceLink='';return entra(c)}}}
   if(f==='aggiungi'){const x={t:v('vt'),o:[1,2,3,4].map(i=>v('v'+i))};const p=pulisci([x]);if(p.length){x.t=`Risponde {S}: ${p[0].t}`;memo.pers=[...memo.pers,...pulisci([x])].slice(-30);salva()}else errore='Servono quattro risposte tutte diverse.'}
   ultimo='';disegna()});

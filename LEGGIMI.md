@@ -11,6 +11,7 @@ Quiz da due a quattro giocatori (o da soli) con pedine e percorso, ognuno dal su
 - Domande: `strumenti/domande.txt` e tutti i file in `strumenti/nuove` (domanda, giusta, tre sbagliate, nota). Canzoni: `strumenti/canzoni.txt`. Foto: `strumenti/immagini.txt`. Loghi: `strumenti/loghi.txt`. Film, frasi e rebus: `docs/js/film.js`; disegni dei film: `docs/js/scene.js`.
 - Dopo una modifica: `node strumenti/scarica-canzoni.mjs` o `node strumenti/scarica-immagini.mjs` se servono, poi `node strumenti/crea-banca.mjs`.
 - Penitenze e domande "Voi due": `docs/js/testi.js`.
+- Mini giochi: testi (bluff, "chi di noi", cose da ordinare, "solo tu") in `docs/js/giochi-testi.js`, regole e punti in `docs/js/giochi.js`, schermate in `docs/js/schermo-giochi.js`.
 - Parole da disegnare: `docs/js/parole.js`. Categorie e gruppi: `docs/js/mazzo.js`.
 
 ## Prove

@@ -7,7 +7,7 @@ const A=await tel(),B=await tel(),C=await tel();await A.tap('[data-f=crea]');awa
 const entra=async(p,c,n)=>{await p.goto(url+'#'+c);await p.reload();await p.waitForSelector('#cod');await p.type('#nome',n);await p.tap('form button.b')};
 await entra(C,'ZZZZZ','Carlo');await entra(B,cod,'<b>Ugo</b>');await A.waitForSelector('[data-f=inizia]:not(:disabled)',{timeout:20000});ok('nome con simboli mostrato come testo',(await txt(A)).includes('<b>Ugo</b>'));
 await nap(14500);ok('codice sbagliato avvisato',(await txt(C)).includes('Non trovo la partita'));await entra(C,cod,'Carlo').catch(e=>console.log(e.message));await nap(3000);ok('terzo giocatore accolto',await A.evaluate(()=>__quiz().S.g.length)===3);await C.tap('[data-f=esci]');await nap(2500);ok('il terzo esce dalla sala',await A.evaluate(()=>__quiz().S.g.length)===2);
-await A.evaluate(()=>{document.querySelector('[data-n=modo][data-x=asta]').click()});await A.tap('[data-f=inizia]');await A.waitForSelector('[data-f=avanti]');await A.tap('[data-f=avanti]');await nap(900);
+await A.evaluate(()=>{document.querySelector('[data-n=modo][data-x=asta]').click()});await A.tap('[data-f=inizia]');await A.waitForSelector('[data-f=avanti]');await nap(600);await A.tap('[data-f=avanti]');await nap(900);
 let p=(await A.$('[data-f=rilancia]'))?A:B;await p.evaluate(()=>document.querySelector('[data-f=rilancia][data-x="5"]').click());await nap(900);p=p===A?B:A;await p.tap('[data-f=sentiamo]');await nap(3000);
 const au=async p=>p.evaluate(async()=>{const m=await import('./js/suoni.js');return[m.lettore.paused,+m.lettore.currentTime.toFixed(1),m.lettore.duration|0]});
 console.log('musica dopo 3 s',await au(A),await au(B));await nap(4500);console.log('musica dopo 7,5 s (offerta 5)',await au(A),await au(B));

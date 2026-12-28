@@ -6,15 +6,15 @@ import {PAROLE} from './parole.js';
 import {voidue} from './testi.js';
 
 // Le categorie, a gruppi come si vedono nella schermata iniziale
-const piene=new Set([...domande.map(d=>d[0]),'matematica','bandiere','musica','frasi','disegni','rebus','immagini','marchi','mano','voidue']);
+const piene=new Set([...domande.map(d=>d[0]),'matematica','bandiere','musica','frasi','disegni','rebus','immagini','marchi','mano','voidue','giochi']);
 export const GRUPPI=[
  ['Sapere',[['storia','Storia'],['geografia','Geografia'],['scienza','Scienza'],['cultura','Cultura'],['matematica','Matematica'],['tecnologia','Tecnologia'],['bandiere','Bandiere'],['verofalso','Vero o falso']]],
  ['Spettacolo',[['musica','Musica'],['spettacolo','Cinema e spettacolo'],['serie','Serie tv'],['programmitv','Programmi tv'],['frasi','Film: frasi'],['disegni','Film: disegni'],['rebus','Film: rebus']]],
  ['Personaggi e notizie',[['notizie','Notizie nuove'],['incredibili','Notizie incredibili'],['gossip','Gossip'],['gossipsardo','Gossip sardo'],['frasistoriche','Frasi storiche'],['sport','Sport'],['sportivi','Quale sportivo?']]],
  ['Roba da ragazzi',[['creator','Youtuber e TikTok'],['videogiochi','Videogiochi'],['anime','Anime e mode'],['slang','Parole da ragazzi']]],
- ['Per giocare',[['immagini','Immagini'],['marchi','Loghi e marchi'],['proverbi','Proverbi'],['sardegna','Sardegna'],['mano','Disegno col dito'],['voidue','Voi']]]].map(([g,L])=>[g,L.filter(c=>piene.has(c[0]))]);
+ ['Per giocare',[['immagini','Immagini'],['marchi','Loghi e marchi'],['proverbi','Proverbi'],['sardegna','Sardegna'],['giochi','Mini giochi'],['mano','Disegno col dito'],['voidue','Voi']]]].map(([g,L])=>[g,L.filter(c=>piene.has(c[0]))]);
 export const CATEGORIE=GRUPPI.flatMap(g=>g[1]);
-export const SPECIALI=['voidue','mano']; // non sono domande normali: hanno regole loro
+export const SPECIALI=['voidue','mano','giochi']; // non sono domande normali: hanno regole loro
 export const NOME=Object.fromEntries(CATEGORIE);
 
 export const mescola=(a,r=Math.random)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
