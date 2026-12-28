@@ -22,7 +22,7 @@ async function mossa(p,lato){const st=await p.evaluate(()=>{const G=__quiz();if(
   else if(st.f==='scelta')await clic(p,'[data-f=scegli]');
   else if(st.f!=='sala'&&st.f!=='fine'&&(lato==='a'||Math.random()<.3))await clic(p,'[data-f=avanti]')}
 let caduta=false;
-for(const m of modi){await clic(A,`[data-n=modo][data-x=${m}]`);await clic(A,'[data-n=lung][data-x=corta]');await nap(300);await clic(A,'[data-f=inizia]');const t0=Date.now();let fine=false;
+for(const m of modi){await clic(A,`[data-n=modo][data-x=${m}]`);await clic(A,'[data-n=lung][data-x=corta]');await nap(300);await clic(A,'[data-f=inizia]');if(process.env.SACCO){await nap(200);await A.evaluate(L=>{__quiz().S.sacco=L},process.env.SACCO.split(',').reverse())}const t0=Date.now();let fine=false;
   while(!fine){if(Date.now()-t0>420000)throw Error('troppo lunga '+m);await Promise.all([mossa(A,'a'),mossa(B,'b'),...altri.map((p,i)=>mossa(p,'cdefgh'[i]))]);await nap(120);
     if(!caduta&&Date.now()-t0>20000){caduta=true;await B.reload();await nap(800);await foto(B,'b-riprendi');await clic(B,'[data-f=riprendi]');const r0=Date.now();try{await B.waitForFunction(()=>__quiz()?.S,{timeout:15000})}catch{errori.push('B non rientra')}console.log('telefono B ricaricato a metà partita, rientrato in',Date.now()-r0,'ms')}
     const f=await Promise.all([A,B,...altri].map(p=>p.evaluate(()=>__quiz()?.S?.fase)));fine=f.every(x=>x==='fine')}

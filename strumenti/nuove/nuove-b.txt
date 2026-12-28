@@ -1,0 +1,232 @@
+# italiano
+Quale di queste parole è scritta giusta?|Soqquadro|Socquadro|Soquadro|Socuadro|È l'unica parola italiana comune con due q vicine
+Quale parola è scritta giusta tra queste?|Conoscenza|Conoscienza|Conosenza|Connoscenza
+Quale parola è scritta giusta, tra queste sulla scuola?|Insegnante|Insegniante|Insegnnante|Insengante
+Un pezzetto di pane: come si scrive?|Un po' di pane|Un pò di pane|Un po di pane|Un pó di pane
+Ne resta uno: come si dice?|Ce n'è uno|C'è n'è uno|Cenè uno|Ce ne' uno
+Mi manca: come si scrive?|Non ce l'ho|Non c'è l'ho|Non celò|Non cè l'ho
+Luca e il pranzo di ieri: come si scrive?|Ha mangiato|A mangiato|Ah mangiato|Hà mangiato
+Quale frase usa bene il condizionale?|Se avessi tempo, verrei|Se avrei tempo, verrei|Se avessi tempo, venissi|Se avevo tempo, verrei
+Quale frase usa bene il congiuntivo?|Pensavo che fosse tardi|Pensavo che era tardi|Pensavo che sarebbe tardi|Pensavo che sia tardi
+Quale articolo si mette davanti a "gnocchi"?|Gli|I|Li|Le
+Quale articolo si mette davanti a "psicologo"?|Lo|Il|L'|La
+Non ricordi un nome: come lo chiedi per iscritto?|Qual era il suo nome?|Qual'era il suo nome?|Quall'era il suo nome?|Qual'èra il suo nome?
+Quale frase usa bene il pronome, parlando di una donna?|Le ho detto di venire|Gli ho detto a lei di venire|Li ho detto di venire|La ho detto di venire
+Qual è il plurale di "valigia"?|Valigie|Valigi|Valigge|Valigioni
+Qual è il plurale di "camicia"?|Camicie|Camice|Camici|Camiccie|Il "camice" è quello del medico
+Qual è il plurale di "arancia"?|Arance|Arancie|Aranci|Aranche
+Qual è il plurale di "asparago"?|Asparagi|Asparaghi|Asparaghe|Asparagoni
+Qual è il plurale di "medico"?|Medici|Medichi|Mediche|Medicii
+Qual è il plurale di "lago"?|Laghi|Lagi|Laghe|Lagoi
+Qual è il plurale di "dio"?|Dei|Dio|Dioi|Dee|"Dee" è il plurale di "dea"
+Qual è il plurale di "caffè"?|Caffè|Caffèi|Caffi|Caffetti
+Qual è il plurale di "tempio"?|Templi|Tempie|Templari|Tempiali
+Qual è il femminile di "poeta"?|Poetessa|Poeta donna|Poetina|Poetrice
+Qual è il femminile di "attore"?|Attrice|Attoressa|Attora|Attorina
+Qual è il femminile di "re"?|Regina|Reina|Reessa|Regia
+Qual è il femminile di "lettore"?|Lettrice|Lettoressa|Lettora|Lettina
+Qual è il superlativo assoluto irregolare di "buono"?|Ottimo|Migliore|Massimo|Più buono
+Qual è il superlativo assoluto irregolare di "cattivo"?|Pessimo|Peggiore|Minimo|Più cattivo
+Qual è il participio passato di "rompere"?|Rotto|Romputo|Rompato|Rompito
+Qual è il participio passato di "spegnere"?|Spento|Spegnuto|Spegnato|Spenso
+Qual è il participio passato di "scegliere"?|Scelto|Scegliuto|Sceso|Sceglito
+Qual è il passato remoto di "io nasco"?|Nacqui|Nascetti|Nascei|Nascii
+Qual è il passato remoto di "egli muove"?|Mosse|Muovette|Movè|Muosse
+Qual è il futuro di "io vado"?|Andrò|Vadrò|Andarò|Vaderò
+Che cosa vuol dire "astemio"?|Che non beve alcolici|Che non mangia carne|Che non dorme|Che non parla
+Che cosa vuol dire "filantropo"?|Chi aiuta il prossimo|Chi colleziona francobolli|Chi odia tutti|Chi studia le foglie
+Che cosa vuol dire "misantropo"?|Chi evita la gente|Chi ama gli animali|Chi mangia di tutto|Chi viaggia molto
+Che cosa vuol dire "loquace"?|Che parla molto|Che corre molto|Che mangia molto|Che dorme molto
+Che cosa vuol dire "taciturno"?|Che parla poco|Che è ricco|Che mente|Che è goloso
+Che cosa vuol dire "tirchio"?|Avaro|Timido|Furbo|Pigro
+Che cosa vuol dire "gaio"?|Allegro|Stanco|Arrabbiato|Malato
+Che cosa vuol dire "desueto"?|Che non si usa più|Che è assetato|Che è rotto|Che è vietato
+Che cosa vuol dire "ingente"?|Molto grande|Gentile|Urgente|Innocuo
+Che cosa vuol dire "esiguo"?|Molto piccolo|Molto caro|Molto antico|Molto lontano
+Che cosa vuol dire "perspicace"?|Che capisce al volo|Che suda molto|Che insiste sempre|Che vede da lontano
+Che cosa vuol dire "succinto"?|Breve e ridotto|Pieno di succo|Circondato|Molto dolce
+Che cosa vuol dire "obsoleto"?|Superato, fuori uso|Obbligatorio|Molto pesante|Osceno
+Che cosa vuol dire "alacre"?|Pronto e svelto|Amaro|Con le ali|Triste
+Che cosa vuol dire "vetusto"?|Molto antico|Fatto di vetro|Vestito bene|Vuoto
+Che cosa vuol dire "a iosa"?|In gran quantità|Di nascosto|In fretta|Per scherzo
+Che cosa vuol dire "alla carlona"?|In modo trascurato|In modo elegante|Alla francese|A pagamento
+Che cosa vuol dire "avere la coda di paglia"?|Sentirsi in colpa|Essere biondi|Avere paura del fuoco|Essere molto poveri
+Che cosa vuol dire "menare il can per l'aia"?|Tirarla per le lunghe|Portare fuori il cane|Picchiare qualcuno|Lavorare molto
+Che cosa vuol dire "essere al verde"?|Essere senza soldi|Essere in campagna|Essere invidiosi|Essere fortunati
+Che cosa vuol dire "prendere un granchio"?|Fare un errore|Fare un affare|Raffreddarsi|Andare al mare
+Che cosa vuol dire "piantare in asso"?|Abbandonare all'improvviso|Vincere a carte|Coltivare fiori|Parcheggiare male
+Che cosa vuol dire "avere le mani bucate"?|Spendere troppo|Essere maldestri|Lavorare tanto|Rubare
+Che cosa vuol dire "vuotare il sacco"?|Confessare tutto|Fare la spesa|Finire i soldi|Mangiare troppo
+Che cosa vuol dire "tagliare la corda"?|Scappare|Litigare|Tagliare i costi|Smettere di parlare
+Che cosa vuol dire "essere un Giano bifronte"?|Avere due facce|Avere due case|Essere molto alti|Avere mal di testa
+Qual è il contrario di "ottimista"?|Pessimista|Realista|Egoista|Altruista
+Qual è il contrario di "altruista"?|Egoista|Ottimista|Generoso|Pacifista
+Qual è il contrario di "concavo"?|Convesso|Cavo|Curvo|Profondo
+Qual è il contrario di "diurno"?|Notturno|Serale|Quotidiano|Mattutino
+Qual è il contrario di "tesi"?|Antitesi|Ipotesi|Sintesi|Protesi
+Qual è un sinonimo di "acerrimo"?|Accanito|Acerbo|Amichevole|Antico
+Qual è un sinonimo di "intrepido"?|Coraggioso|Tiepido|Pauroso|Veloce
+Quale parola è un palindromo, cioè si legge uguale al contrario?|Ingegni|Radice|Ruota|Tavolo
+Quale parola è un palindromo?|Osso|Sasso|Rosso|Mosso
+Quale parola è un'onomatopea?|Tic tac|Orologio|Tempo|Lancetta
+Che cosa sono "pesca" (il frutto) e "pesca" (del pesce)?|Omografi|Sinonimi|Contrari|Palindromi|Si scrivono uguali ma si pronunciano con la e diversa
+"Forte come un leone" è…|una similitudine|una metafora|un'iperbole|un ossimoro
+"Ti ho chiamato un milione di volte" è…|un'iperbole|una similitudine|un ossimoro|una rima
+"Silenzio assordante" è…|un ossimoro|una similitudine|un'iperbole|un'onomatopea
+Quante vocali ci sono nella parola "aiuola"?|Cinque|Quattro|Tre|Sei
+Quale parola contiene tutte e cinque le vocali?|Aiuole|Farfalla|Cioccolato|Albero
+Da quale lingua viene la parola "zucchero"?|Dall'arabo|Dall'inglese|Dal tedesco|Dallo spagnolo
+Da quale lingua viene la parola "robot"?|Dal ceco|Dall'inglese|Dal giapponese|Dal greco|La usò lo scrittore Karel Čapek nel 1920
+Da quale lingua viene la parola "tsunami"?|Dal giapponese|Dal cinese|Dall'arabo|Dal russo
+Da quale lingua viene la parola "ciao"?|Dal veneziano|Dal latino di chiesa|Dal francese|Dall'arabo|Viene da "s-ciavo", cioè schiavo, servo tuo
+Da quale lingua viene la parola "democrazia"?|Dal greco|Dal latino|Dall'inglese|Dal francese
+# inglese
+Che cosa vuol dire "butterfly"?|Farfalla|Burro|Mosca|Libellula
+Che cosa vuol dire "library"?|Biblioteca|Libreria (negozio)|Libro|Libertà
+Che cosa vuol dire "parents"?|Genitori|Parenti|Nonni|Cugini
+Che cosa vuol dire "factory"?|Fabbrica|Fattoria|Fatto|Fattura
+Che cosa vuol dire "to pretend"?|Fare finta|Pretendere|Prendere|Prestare
+Che cosa vuol dire "actually"?|In realtà|Attualmente|Attivamente|Allora
+Che cosa vuol dire "eventually"?|Alla fine|Eventualmente|Mai|Subito
+Che cosa vuol dire "morbid"?|Morboso|Morbido|Morbillo|Morto
+Che cosa vuol dire "sensible"?|Ragionevole|Sensibile|Sensazionale|Sentimentale
+Che cosa vuol dire "cold"?|Freddo|Caldo|Colto|Coda
+Che cosa vuol dire "rude"?|Maleducato|Ruvido|Crudele|Robusto
+Che cosa vuol dire "to annoy"?|Dare fastidio|Annoiare|Annodare|Annunciare
+Che cosa vuol dire "camera"?|Macchina fotografica|Stanza|Camerata|Letto
+Che cosa vuol dire "magazine"?|Rivista|Magazzino|Magia|Cantina
+Che cosa vuol dire "educated"?|Istruito|Educato|Elegante|Edificato
+Che cosa vuol dire "confetti"?|Coriandoli|Confetti da matrimonio|Caramelle|Conferme
+Che cosa vuol dire "argument"?|Litigio|Materia di studio|Argento|Accordo
+Che cosa vuol dire "terrific"?|Fantastico|Terrificante|Terribile|Terrestre
+Che cosa vuol dire "lunatic"?|Pazzo|Lunatico, di umore variabile|Lunare|Lento
+Che cosa vuol dire "novel"?|Romanzo|Novella breve|Nave|Notizia
+Che cosa vuol dire "spider"?|Ragno|Spia|Spada|Topo
+Che cosa vuol dire "squirrel"?|Scoiattolo|Squalo|Squadra|Riccio
+Che cosa vuol dire "donkey"?|Asino|Scimmia|Anatra|Chiave
+Che cosa vuol dire "owl"?|Gufo|Lupo|Mucca|Olio
+Che cosa vuol dire "snail"?|Lumaca|Chiodo|Serpente|Neve
+Che cosa vuol dire "ladybug"?|Coccinella|Signora|Scarafaggio|Ape regina
+Che cosa vuol dire "strawberry"?|Fragola|Lampone|Paglia|Mirtillo
+Che cosa vuol dire "garlic"?|Aglio|Cipolla|Giardino|Prezzemolo
+Che cosa vuol dire "eggplant"?|Melanzana|Uovo sodo|Zucchina|Pianta grassa
+Che cosa vuol dire "pumpkin"?|Zucca|Pompelmo|Pompa|Cuscino
+Che cosa vuol dire "spoon"?|Cucchiaio|Forchetta|Coltello|Tovagliolo
+Che cosa vuol dire "knife"?|Coltello|Cucchiaio|Cavaliere|Ginocchio
+Che cosa vuol dire "knee"?|Ginocchio|Naso|Gomito|Coltello
+Che cosa vuol dire "elbow"?|Gomito|Arco|Spalla|Pancia
+Che cosa vuol dire "shoulder"?|Spalla|Soldato|Scudo|Schiena
+Che cosa vuol dire "eyebrow"?|Sopracciglio|Occhiale|Pupilla|Fronte
+Che cosa vuol dire "Wednesday"?|Mercoledì|Martedì|Venerdì|Giovedì
+Che cosa vuol dire "Thursday"?|Giovedì|Martedì|Sabato|Mercoledì
+Che cosa vuol dire "nephew"?|Nipote maschio (di zio)|Nonno|Neonato|Cugino
+Che cosa vuol dire "daughter"?|Figlia|Dottore|Nuora|Sorella
+Che cosa vuol dire "stepmother"?|Matrigna|Suocera|Nonna|Madrina
+Che cosa vuol dire "mother-in-law"?|Suocera|Matrigna|Avvocata|Cognata
+Che cosa vuol dire "plumber"?|Idraulico|Piombo|Prugna|Falegname
+Che cosa vuol dire "carpenter"?|Falegname|Tappeto|Muratore|Carpa
+Che cosa vuol dire "surveyor"?|Geometra, topografo|Sopravvissuto|Sorvegliante|Servitore
+Che cosa vuol dire "bricklayer"?|Muratore|Pittore|Fabbro|Vetraio
+Che cosa vuol dire "to borrow"?|Prendere in prestito|Dare in prestito|Rubare|Annoiarsi
+Che cosa vuol dire "it's raining cats and dogs"?|Piove a dirotto|C'è una lite|Ci sono molti animali|Nevica
+Che cosa vuol dire "a piece of cake"?|Una cosa facilissima|Una cosa cara|Una bugia|Un compleanno
+Che cosa vuol dire "break a leg!"?|In bocca al lupo!|Attento!|Corri!|Vattene!
+Che cosa vuol dire "once in a blue moon"?|Molto raramente|Ogni notte|Una volta al mese|Per sempre
+Che cosa vuol dire "to spill the beans"?|Rivelare un segreto|Rovesciare la cena|Spendere tutto|Litigare
+Che cosa vuol dire "under the weather"?|Un po' malato|Sotto la pioggia|Molto felice|In ritardo
+Qual è il plurale di "child"?|Children|Childs|Childes|Childrens
+Qual è il plurale di "mouse", l'animale?|Mice|Mouses|Mouse|Mices
+Qual è il plurale di "tooth"?|Teeth|Tooths|Toothes|Teeths
+Qual è il plurale di "sheep"?|Sheep|Sheeps|Shoop|Sheepes
+Qual è il plurale di "foot"?|Feet|Foots|Feets|Footes
+Qual è il passato di "to go"?|Went|Goed|Gowed|Wented
+Qual è il passato di "to buy"?|Bought|Buyed|Brought|Boughted
+Qual è il passato di "to eat"?|Ate|Eated|Eat|Eaten did
+Come si dice "ho vent'anni"?|I am twenty|I have twenty years|I've twenty|I do twenty
+Come si dice "ho fame"?|I'm hungry|I have hungry|I'm angry|I have hunger me
+Come si dice "sono d'accordo"?|I agree|I'm agree|I'm accord|I do agreed
+Come si dice "quanto costa?"|How much is it?|How many is it?|How long is it?|What cost it?
+Come si dice "a destra"?|On the right|On the left|Straight on|On the wrong
+Come si dice "semaforo"?|Traffic light|Street lamp|Crossroad|Stop sign
+Come si dice "marciapiede" in inglese britannico?|Pavement|Floor|Footstep|Sideboard
+Come si dice "appartamento" in inglese britannico?|Flat|Fly|Floor|Hut
+Come si dice "ascensore" in inglese americano?|Elevator|Escalator|Lifter|Ladder|In Gran Bretagna si dice lift
+Quale lettera non si pronuncia in "knight"?|La k|La n|La t|La i
+Quale parola non si pronuncia come "their"?|Three|There|They're|Nessuna, sono tutte uguali
+# motori
+In quale città c'è la fabbrica della Ferrari?|Maranello|Bologna|Torino|Imola
+In quale città ha sede la Lamborghini?|Sant'Agata Bolognese|Maranello|Monza|Brescia
+In quale città ha sede la Ducati?|Bologna|Milano|Pesaro|Varese
+In quale città è nata la Fiat?|Torino|Milano|Genova|Napoli
+In quale città ha sede la Piaggio, quella della Vespa?|Pontedera|Livorno|Mandello del Lario|Noale
+Quale moto si fa a Mandello del Lario?|Moto Guzzi|Ducati|Aprilia|Benelli
+In quale città è nata la Benelli?|Pesaro|Bologna|Ancona|Rimini
+Quale animale c'è nel simbolo della Ferrari?|Un cavallo|Un toro|Un leone|Un giaguaro
+Quale animale c'è nel simbolo della Lamborghini?|Un toro|Un cavallo|Un leone|Un serpente
+Quale animale c'è nel simbolo della Peugeot?|Un leone|Una tigre|Un orso|Un lupo
+Quale animale c'è nel simbolo dell'Alfa Romeo?|Un serpente|Un'aquila|Un toro|Un drago|È il biscione dei Visconti
+Che cosa c'è nel simbolo della Maserati?|Un tridente|Una stella|Una corona|Due ali
+Quanti cerchi ci sono nel simbolo dell'Audi?|Quattro|Tre|Cinque|Due
+Quante punte ha la stella della Mercedes?|Tre|Cinque|Quattro|Sei
+Di quale Paese è la Volvo?|Svezia|Germania|Norvegia|Olanda
+Di quale Paese è la Skoda?|Repubblica Ceca|Polonia|Romania|Ungheria
+Di quale Paese è la Dacia?|Romania|Polonia|Turchia|Serbia
+Di quale Paese è la Seat?|Spagna|Portogallo|Francia|Italia
+Di quale Paese è la Hyundai?|Corea del Sud|Giappone|Cina|India
+Di quale Paese è la Suzuki?|Giappone|Corea del Sud|Cina|Thailandia
+Di quale Paese è la BYD?|Cina|Giappone|Corea del Sud|Stati Uniti
+Di quale Paese è la KTM, quella delle moto arancioni?|Austria|Germania|Olanda|Italia
+Quale casa costruisce la Panda?|Fiat|Lancia|Opel|Renault
+Quale casa costruisce la Ypsilon?|Lancia|Fiat|Citroën|Opel
+Quale casa costruisce la Golf?|Volkswagen|Opel|Ford|Audi
+Quale casa costruisce la Yaris?|Toyota|Honda|Nissan|Mazda
+Quale casa costruisce la Clio?|Renault|Peugeot|Citroën|Fiat
+Quale casa costruisce la Qashqai?|Nissan|Toyota|Kia|Hyundai
+Quale casa costruisce il pick-up L200?|Mitsubishi|Toyota|Isuzu|Ford
+Quale casa costruisce la 911?|Porsche|Ferrari|BMW|Jaguar
+Quale casa costruisce la Mustang?|Ford|Chevrolet|Dodge|Jeep
+Quale casa costruisce la Corvette?|Chevrolet|Ford|Cadillac|Pontiac
+Quale casa costruiva la 2 CV?|Citroën|Renault|Peugeot|Simca
+Quale casa costruiva la Stratos dei rally?|Lancia|Alfa Romeo|Ferrari|Renault
+Che cosa vuol dire Volkswagen in tedesco?|Auto del popolo|Auto veloce|Lupo di ferro|Ruota del vento
+In che anno nacque la famosa Fiat Nuova 500, il "Cinquino"?|1957|1936|1970|1980
+Quale auto aveva Magnum P.I. nel telefilm degli anni Ottanta?|Ferrari 308|Porsche 911|Lamborghini Miura|Fiat 124
+Quale auto diventa macchina del tempo in Ritorno al futuro?|DeLorean|Mustang|Maggiolino|Cadillac
+Come si chiama il Maggiolino protagonista dei film Disney?|Herbie|Kitt|Saetta|Bobby
+Come si chiamava la macchina parlante di Supercar?|KITT|Herbie|General Lee|Batmobile
+Quale marca di auto usa più spesso James Bond?|Aston Martin|Ferrari|Mercedes|Volvo
+Quale liquido raffredda il motore di quasi tutte le auto?|Acqua con antigelo|Olio dei freni|Benzina|Gasolio
+Che cosa accende la miscela in un motore a benzina?|La candela|Il radiatore|La marmitta|La frizione
+Quale motore non ha candele di accensione?|Diesel|Benzina|A gas|Wankel
+Quale pedale c'è solo nelle auto col cambio manuale?|Frizione|Freno|Acceleratore|Nessuno
+In un'auto col cambio manuale, quale pedale è a sinistra?|Frizione|Freno|Acceleratore|Sterzo
+Che cosa vuol dire ABS?|Un sistema che non fa bloccare le ruote|Un airbag laterale|Un tipo di benzina|Una marcia automatica
+Che cosa indica la spia rossa a forma di oliera?|Pressione dell'olio bassa|Olio troppo nuovo|Serbatoio pieno|Porta aperta
+Quale spia si accende quando la batteria non ricarica?|Una batteria rossa|Un'oliera|Un termometro|Un fiocco di neve
+Qual è il limite in autostrada in Italia, di solito, col bel tempo?|130 km/h|110 km/h|150 km/h|120 km/h
+Qual è il limite in autostrada in Italia quando piove?|110 km/h|130 km/h|90 km/h|100 km/h
+Qual è il limite in città in Italia, di solito?|50 km/h|70 km/h|60 km/h|90 km/h
+In quale di questi Paesi si guida a sinistra?|Irlanda|Francia|Austria|Grecia
+Qual è il limite di alcol nel sangue, in Italia, per un guidatore esperto?|0,5 grammi per litro|2 grammi per litro|1,5 grammi per litro|Nessun limite
+Qual è il limite di alcol nel sangue, in Italia, per chi ha la patente da meno di tre anni?|Zero|0,5 grammi per litro|0,8 grammi per litro|1 grammo per litro
+Di che forma è il segnale di stop?|Ottagono|Triangolo|Cerchio|Rombo
+Di che forma è il segnale "dare precedenza"?|Triangolo con la punta in basso|Triangolo con la punta in alto|Ottagono|Quadrato
+A quanti anni si può prendere la patente B in Italia?|18|16|17|21
+A quanti anni si può guidare il cinquantino, con la patente AM?|14|16|12|18
+Ogni quanto si fa la revisione dell'auto, dopo la prima?|Ogni 2 anni|Ogni anno|Ogni 4 anni|Ogni 5 anni
+Dopo quanti anni si fa la prima revisione di un'auto nuova?|4|2|1|6
+Quale pilota ha vinto cinque Mondiali di Formula 1 negli anni Cinquanta?|Juan Manuel Fangio|Niki Lauda|Alberto Ascari|Jim Clark
+Quale pilota austriaco tornò a correre 42 giorni dopo un incidente col fuoco?|Niki Lauda|Jochen Rindt|Gerhard Berger|James Hunt
+Quale gara di 24 ore si corre in Francia?|Le Mans|Spa|Monza|Daytona
+Come si chiamava la gara su strada da Brescia a Roma e ritorno?|Mille Miglia|Targa Florio|Giro d'Italia|Carrera
+In quale città c'è l'autodromo del Gran Premio d'Italia di Formula 1?|Monza|Imola|Misano|Vallelunga
+In quale circuito toscano corre la MotoGP?|Mugello|Misano|Monza|Magione
+Chi correva con il numero 46?|Valentino Rossi|Marco Simoncelli|Max Biaggi|Loris Capirossi
+Chi correva con il numero 58?|Marco Simoncelli|Valentino Rossi|Andrea Dovizioso|Marco Melandri
+Quale bandiera indica la fine della gara?|A scacchi|Rossa|Gialla|Blu
+Quale bandiera indica pericolo e divieto di sorpasso?|Gialla|Verde|A scacchi|Bianca
+Quante ruote motrici ha un'auto "4x4"?|Quattro|Due|Una|Otto
+In quale regione si è corso il Rally d'Italia del Mondiale fino al 2026?|Sardegna|Sicilia|Liguria|Piemonte
+Chi inventò la gomma vulcanizzata, usata poi per gli pneumatici?|Charles Goodyear|Giovanni Battista Pirelli|Henry Ford|Karl Benz
+Chi costruì nel 1886 l'auto considerata la prima della storia?|Karl Benz|Henry Ford|Enzo Ferrari|Ferdinand Porsche
+Quale auto rese famosa la catena di montaggio di Henry Ford?|Modello T|Modello A|Mustang|Thunderbird

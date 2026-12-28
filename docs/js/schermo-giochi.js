@@ -1,5 +1,6 @@
 // Schermate e tocchi dei mini giochi. app.js chiama collega() una volta, poi html/monta/tic/esito.
 import {GIOCHI,INTRO,OGGETTI,LARGO,ALTO,forma,pieni,torna} from './giochi.js';
+import {SCHERMI} from './schermo-nuovi.js';
 import * as D from './disegni.js';
 const $=s=>document.querySelector(s),INK='#12203f';
 let C=null,gi={k:''},presa=null; // presa = quello che si sta trascinando
@@ -10,6 +11,8 @@ const passati=()=>C.t0()?Date.now()-C.t0():-1;
 export const inIntro=()=>passati()<0;
 const consegnato=()=>{const g=G(),p=C.io();return!!g.fatti[p]||(gi.k===C.chiave()&&gi.mandato&&(g.rif[p]||0)===gi.rif)};
 function manda(x){if(gi.mandato&&(G().rif[C.io()]||0)===gi.rif)return;gi.rif=G().rif[C.io()]||0;gi.mandato=1;presa=null;C.manda(x,Math.max(0,passati()));C.ridisegna()}
+// quello che serve ai giochi di schermo-nuovi.js
+const cose=()=>({g:G(),gi,C,p:C.io(),manda,consegnato,ms:()=>Math.max(0,passati()),chiave:()=>C.chiave(),faccia,D});
 const giudica=()=>G().dubbi.filter(p=>p!==C.io());
 
 // ---- fiammiferi
@@ -54,9 +57,11 @@ export function html(testata){const S=C.S(),g=G(),p=C.io(),q=GIOCHI[g.tipo],e=C.
   else if(g.tipo==='bagagliaio'){m='<div id="campo" class="mano"></div>';f=resa}
   else if(g.tipo==='ordine'){t=g.testo;m=`<p class="capo">${e(g.su)}</p><div id="campo" class="mano righe"></div><p class="capo">${e(g.giu)}</p>`;f=C.tasto('gfine','Ho finito','g')}
   else if(g.tipo==='riflessi'){t=g.testo;m=`<div id="campo" class="mano buche">${'<button type="button" class="buca" aria-label="Buca"></button>'.repeat(12)}</div>`}
-  return su(`<section class="carta gio ${g.tipo}">${t?`<h1>${e(t)}</h1>`:''}${m}</section><div class="fondo">${g.tipo==='riflessi'?'<p class="fumo" id="punti">0 punti</p>':''}${f}${tempo}</div>`)}
+  const N=SCHERMI[g.tipo],y=N?.html(cose());if(y){t=y.t;m=y.m;f=y.f||''}
+  if(N?.cieco)return su(`<section class="carta gio ${g.tipo}"><h1>${e(t)}</h1>${m}</section><div class="fondo">${y.basso}</div>`);
+  return su(`<section class="carta gio ${g.tipo}">${t?`<h1>${e(t)}</h1>`:''}${m}</section><div class="fondo">${g.tipo==='riflessi'?'<p class="fumo" id="punti">0 punti</p>':y?.basso||''}${f}${tempo}</div>`)}
 // riempie la parte che si muove; si può richiamare quando si vuole
-export function monta(){const g=G(),c=$('#campo'),i=$('#gt');if(i){i.value=gi.testo;if(gi.fuoco)i.focus({preventScroll:true})}if(!c)return;
+export function monta(){const g=G(),c=$('#campo'),i=$('#gt');if(i){i.value=gi.testo;if(gi.fuoco)i.focus({preventScroll:true})}if(!c)return;if(SCHERMI[g.tipo])return SCHERMI[g.tipo].monta(cose(),c);
   if(g.tipo==='fiammiferi'){gi.bits??=[...g.bits];c.innerHTML=contoSvg(conto(gi.bits,{posti:true}))}
   else if(g.tipo==='bagagliaio')c.innerHTML=baule(g,gi.pos);
   else if(g.tipo==='ordine'){gi.ord??=[0,1,2,3,4];c.innerHTML=g.voci.map((v,i)=>`<div class="riga" data-ri="${i}" style="--c:${D.COL[[0,4,3,1,0][i]]}"><span>${C.e(v[0])}</span><i aria-hidden="true"></i></div>`).join('');metti()}
@@ -66,11 +71,11 @@ function metti(){const c=$('#campo'),h=ALTR();if(!c)return;c.style.height=h*5+'p
 
 // ---- tempo: lo chiama l'orologio dell'app dieci volte al secondo
 export function tic(){const g=G();if(gi.k!==C.chiave())return;const ms=passati();if(!g.parte&&ms<0){const x=$('#conto'),n=String(Math.ceil(-ms/1000));if(x&&x.textContent!==n){x.textContent=n;C.fx.tic()}return}
-  if(!gi.via){gi.via=1;C.ridisegna()}if(consegnato()){barra(g,ms);return}barra(g,ms,1);
+  if(!gi.via){gi.via=1;C.ridisegna()}if(consegnato()){barra(g,ms);return}barra(g,ms,1);SCHERMI[g.tipo]?.tic?.(cose(),ms);
   if(g.tipo==='riflessi'&&ms>18600)return manda({n:gi.n,e:gi.err});
   if(ms>=g.tempo*1000)fine()}
 function barra(g,ms,mio){const el=$('.tempo');if(!el)return;const r=Math.max(0,g.tempo-ms/1000),n=Math.ceil(r);el.firstElementChild.firstElementChild.style.transform=`scaleX(${r/g.tempo})`;el.lastElementChild.textContent=n+(n===1?' secondo':' secondi');el.classList.toggle('poco',r<=8);if(mio&&g.tipo!=='riflessi'&&r<=5&&r>0&&n!==gi.tic){gi.tic=n;C.fx.tic()}}
-export function fine(){const g=G();if(!g.chi.includes(C.io()))return;manda(g.tipo==='bluff'?g.parte?{i:-1}:{t:$('#gt')?.value||gi.testo}:g.tipo==='unica'?g.parte?{si:[...(gi.si||[])]}:{t:$('#gt')?.value||gi.testo}:g.tipo==='bagagliaio'?{pos:g.pezzi.map((_,i)=>gi.pos[i]||null)}:g.tipo==='ordine'?{ord:gi.ord}:g.tipo==='riflessi'?{n:gi.n,e:gi.err}:{})}
+export function fine(){const g=G();if(!g.chi.includes(C.io()))return;manda(SCHERMI[g.tipo]?SCHERMI[g.tipo].fine(cose()):g.tipo==='bluff'?g.parte?{i:-1}:{t:$('#gt')?.value||gi.testo}:g.tipo==='unica'?g.parte?{si:[...(gi.si||[])]}:{t:$('#gt')?.value||gi.testo}:g.tipo==='bagagliaio'?{pos:g.pezzi.map((_,i)=>gi.pos[i]||null)}:g.tipo==='ordine'?{ord:gi.ord}:g.tipo==='riflessi'?{n:gi.n,e:gi.err}:{})}
 // riflessi: 30 volte al secondo basta per far comparire e sparire le facce
 let ultimaBuca=0;
 function buche(){const g=G();if(!g||g.tipo!=='riflessi')return;const L=document.querySelectorAll('.buca'),ms=passati();L.forEach((b,c)=>{const k=g.seq.findIndex(([x,,t,d],i)=>x===c&&ms>=t&&ms<t+d&&!gi.presi.has(i));if(String(k)!==b.dataset.k){b.dataset.k=k;b.innerHTML=k<0?'':faccia(g.seq[k][1]?g.si:g.no)}})}
@@ -86,6 +91,7 @@ document.addEventListener('input',ev=>{if(ev.target.id==='gt'){gi.testo=ev.targe
 const inSvg=(svg,ev)=>{const m=svg.getScreenCTM().inverse();return[ev.clientX*m.a+m.e,ev.clientY*m.d+m.f]};
 document.addEventListener('pointerdown',ev=>{const t=ev.target;if(!t.closest?.('#campo')||presa||consegnato())return;C.sblocca();
   const buca=t.closest('.buca');if(buca){ev.preventDefault();return colpo(buca)}
+  if(SCHERMI[G().tipo]){ev.preventDefault();return SCHERMI[G().tipo].giu?.(cose(),t,ev)}
   const g=G(),tocco=ev.pointerType!=='mouse',riga=t.closest('[data-ri]'),fi=t.closest('[data-fi]'),pz=t.closest('[data-pz]');
   if(riga){ev.preventDefault();riga.classList.add('su');presa={id:ev.pointerId,el:riga,v:+riga.dataset.ri,y:ev.clientY,da:gi.ord.indexOf(+riga.dataset.ri)*ALTR()}}
   else if(fi&&!gi.sbaglio){ev.preventDefault();const svg=fi.ownerSVGElement,[x,y]=inSvg(svg,ev),i=+fi.dataset.fi;svg.append(fi);fi.classList.add('su');svg.classList.add('cerca');presa={id:ev.pointerId,svg,el:fi,fi:i,dx:POSTI[i][0]-x,dy:POSTI[i][1]-y-(tocco?22:0),meta:-1,x0:ev.clientX,y0:ev.clientY,mosso:false}}
@@ -93,8 +99,8 @@ document.addEventListener('pointerdown',ev=>{const t=ev.target;if(!t.closest?.('
 function muovi(ev){const g=G();if(presa.v!==undefined){const h=ALTR(),y=Math.max(-8,Math.min(h*4+8,presa.da+ev.clientY-presa.y)),k=Math.max(0,Math.min(4,Math.round(y/h))),da=gi.ord.indexOf(presa.v);presa.el.style.transform=`translateY(${y}px)`;if(k!==da){gi.ord.splice(da,1);gi.ord.splice(k,0,presa.v);C.fx.passo();metti()}}
   else if(presa.fi!==undefined){if(!presa.mosso&&Math.hypot(ev.clientX-presa.x0,ev.clientY-presa.y0)<5)return;presa.mosso=true;const[x,y]=inSvg(presa.svg,ev),a=x+presa.dx,b=y+presa.dy,L=POSTI.map((p,i)=>[Math.hypot(p[0]-a,p[1]-b),i]).filter(([d,i])=>d<34&&(!gi.bits[i]||i===presa.fi)).sort((u,v)=>u[0]-v[0]),j=L.length?L[0][1]:-1;presa.meta=j;presa.el.setAttribute('transform',`translate(${a} ${b}) rotate(${POSTI[j<0?presa.fi:j][2]})`);presa.svg.querySelectorAll('.posto').forEach(r=>r.classList.toggle('qui',+r.dataset.po===j))}
   else{const[x,y]=inSvg(presa.svg,ev),a=x+presa.dx,b=y+presa.dy,c=[Math.round((a-X0)/U),Math.round((b-Y0)/U)],prova=[...gi.pos];prova[presa.pz]=c;const ok=pieni(g.pezzi,prova)>0;presa.meta=ok?c:null;presa.el.setAttribute('transform',`translate(${a} ${b})`);presa.svg.querySelector('#ombra').innerHTML=ok?forma(g.pezzi[presa.pz]).map(([u,v])=>`<rect x="${X0+(u+c[0])*U+2}" y="${Y0+(v+c[1])*U+2}" width="40" height="40" rx="8" fill="#ffd23f" opacity=".75"/>`).join(''):''}}
-document.addEventListener('pointermove',ev=>{if(presa&&ev.pointerId===presa.id&&presa.el.isConnected)muovi(ev)});
-for(const n of['pointerup','pointercancel'])document.addEventListener(n,ev=>{const P=presa;if(!P||ev.pointerId!==P.id)return;presa=null;if(!P.el.isConnected||C.S()?.fase!=='gioco')return;const g=G();
+document.addEventListener('pointermove',ev=>{if(C?.S()?.fase==='gioco')SCHERMI[G().tipo]?.mosso?.(cose(),ev);if(presa&&ev.pointerId===presa.id&&presa.el.isConnected)muovi(ev)});
+for(const n of['pointerup','pointercancel'])document.addEventListener(n,ev=>{if(C?.S()?.fase==='gioco')SCHERMI[G().tipo]?.su?.(cose(),ev);const P=presa;if(!P||ev.pointerId!==P.id)return;presa=null;if(!P.el.isConnected||C.S()?.fase!=='gioco')return;const g=G();
   if(P.v!==undefined)metti();
   else if(P.fi!==undefined){if(P.meta<0||P.meta===P.fi)return monta();const N=[...g.bits];N[P.fi]=0;N[P.meta]=1;gi.bits=N;monta();if(torna(N)){C.fx.giusta();manda({bits:N})}else{gi.sbaglio=1;C.fx.sbagliata();navigator.vibrate?.(80);$('.conto')?.classList.add('scuoti');const k=gi.k;setTimeout(()=>{if(gi.k!==k)return;gi.sbaglio=0;gi.bits=[...g.bits];monta()},900)}}
   else{gi.pos[P.pz]=P.meta;if(P.meta)C.fx.passo();monta();if(pieni(g.pezzi,gi.pos)===LARGO*ALTO){C.fx.giusta();manda({pos:g.pezzi.map((_,i)=>gi.pos[i])})}}});
@@ -102,7 +108,8 @@ for(const n of['pointerup','pointercancel'])document.addEventListener(n,ev=>{con
 // ---- com'è andata
 export function esito(){const S=C.S(),g=S.gio,p=C.io(),e=C.e,q=GIOCHI[g.tipo],nome=x=>e(S.g[x].nome),pt=x=>`<i class="pt" style="background:${D.PCOL[x]}" title="${nome(x)}">${nome(x)[0].toUpperCase()}</i>`,F=g.fatti,sec=x=>Math.max(1,Math.round(F[x].ms/1000))+' s';let t='',m='';
   const riga=(x,a,b='')=>`<li>${pt(x)}<div><b>${nome(x)}</b>${a}</div>${b?`<small>${b}</small>`:''}</li>`,lista=(L,gente)=>`<ul class="lista ris ${gente?'gente':''}">${L.join('')}</ul>`;
-  if(g.tipo==='bluff'){t=g.testo.replace('___','______');m=lista([...g.opz].sort((a,b)=>(b.vera||0)-(a.vera||0)).map(o=>{const i=g.opz.indexOf(o),v=g.chi.filter(x=>F[x].i===i);return`<li class="${o.vera?'vera':''}"><div><b>${e(o.t)}</b><br><span>${o.vera?'Quella vera':o.chi.length?'Bluff di '+C.elenco(o.chi.map(nome)):'Inventata dal gioco'}</span></div><small>${v.map(pt).join('')}</small></li>`}))+(g.nota?`<p class="nota centro">${e(g.nota)}</p>`:'')}
+  if(SCHERMI[g.tipo])({t,m}=SCHERMI[g.tipo].esito({g,F,p,nome,riga,lista,C,D}));
+  else if(g.tipo==='bluff'){t=g.testo.replace('___','______');m=lista([...g.opz].sort((a,b)=>(b.vera||0)-(a.vera||0)).map(o=>{const i=g.opz.indexOf(o),v=g.chi.filter(x=>F[x].i===i);return`<li class="${o.vera?'vera':''}"><div><b>${e(o.t)}</b><br><span>${o.vera?'Quella vera':o.chi.length?'Bluff di '+C.elenco(o.chi.map(nome)):'Inventata dal gioco'}</span></div><small>${v.map(pt).join('')}</small></li>`}))+(g.nota?`<p class="nota centro">${e(g.nota)}</p>`:'')}
   else if(g.tipo==='chidinoi'){t=`Chi di voi ${g.testo}?`;m=`<div class="voti v${g.chi.length} fermi">${g.chi.map(x=>`<div>${D.ritratto(x)}<b>${nome(x)}</b><span>${g.chi.filter(y=>F[y].i===x).map(pt).join('')||'·'}</span></div>`).join('')}</div>`}
   else if(g.tipo==='unica'){t=g.testo;m=lista(g.chi.map(x=>{const r=g.ris[x];return riga(x,r?.t?': '+e(r.t):': niente',!r?.ok?(r?.t?'Non vale':''):r.solo?'Solo tua':'Uguale')}))}
   else if(g.tipo==='fiammiferi'){t='Ecco come si faceva';const via=g.bits.findIndex((b,i)=>b&&!g.sol[i]),n=g.bits.findIndex((b,i)=>!b&&g.sol[i]);m=contoSvg(conto(g.sol,{via,nuovo:n}))+lista(g.chi.map(x=>riga(x,F[x].ok?`: ${sec(x)}`:': no')),1)}
