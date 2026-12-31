@@ -10,8 +10,9 @@ Quiz da due a otto giocatori (o da soli) con pedine e percorso, ognuno dal suo t
 ## Cambiare i contenuti
 - Domande: `strumenti/domande.txt` e tutti i file in `strumenti/nuove` (domanda, giusta, tre sbagliate, nota). Canzoni: `strumenti/canzoni.txt`. Foto: `strumenti/immagini.txt`. Loghi: `strumenti/loghi.txt`. Film, frasi e rebus: `docs/js/film.js`; disegni dei film: `docs/js/scene.js`.
 - Dopo una modifica: `node strumenti/scarica-canzoni.mjs` o `node strumenti/scarica-immagini.mjs` se servono, poi `node strumenti/crea-banca.mjs`.
+- Controllo delle domande (forma, lunghezze, doppioni): `node strumenti/controlla.mjs`, con il nome di un file per vedere solo quello. Domande aggiunte il 31/12/2026: `gen-a` ... `gen-g` in `strumenti/nuove`.
 - Penitenze e domande "Voi due": `docs/js/testi.js`.
-- Mini giochi: testi (bluff, "chi di noi", cose da ordinare, "solo tu") in `docs/js/giochi-testi.js`, regole e punti in `docs/js/giochi.js`, schermate in `docs/js/schermo-giochi.js`. Gli otto aggiunti dopo (A occhio, Cerchio perfetto, Orologio in testa, Trova l'intruso, Colori bugiardi, Coppie, Ripeti con me, Parole mischiate) stanno in `docs/js/giochi-nuovi.js` e `docs/js/schermo-nuovi.js`.
+- Mini giochi: testi (bluff, "chi di noi", cose da ordinare, "solo tu") in `docs/js/giochi-testi.js`, regole e punti in `docs/js/giochi.js`, schermate in `docs/js/schermo-giochi.js`. Gli otto aggiunti dopo (A occhio, Cerchio perfetto, Orologio in testa, Trova l'intruso, Colori bugiardi, Coppie, Ripeti con me, Parole mischiate) stanno in `docs/js/giochi-nuovi.js` e `docs/js/schermo-nuovi.js`. I nove del 31/12/2026 (Da 1 a 16, Conta le pecore, Labirinto, Cosa manca?, Il nuraghe, Freccette, Vero o falso lampo, Parola nascosta, Corri, asinello!) in `docs/js/giochi-altri.js` e `docs/js/schermo-altri.js`.
 - Parole da disegnare: `docs/js/parole.js`. Categorie e gruppi: `docs/js/mazzo.js`.
 
 ## Prove

@@ -1,0 +1,436 @@
+# calcio
+Quale squadra italiana ha vinto più scudetti di tutte?|Juventus|Milan|Inter|Torino
+Quale nazionale vinse il primo Mondiale della storia, nel 1930?|Uruguay|Argentina|Brasile|Italia|Si giocò in casa sua: la finale fu a Montevideo.
+In quale Paese l'Italia vinse il suo secondo Mondiale, nel 1938?|Francia|Svizzera|Svezia|Germania
+Quale ct guidò l'Italia ai Mondiali vinti nel 1934 e nel 1938?|Vittorio Pozzo|Ferruccio Valcareggi|Fulvio Bernardini|Edmondo Fabbri|È l'unico ct ad aver vinto due Mondiali maschili.
+Come finì la semifinale Italia-Germania Ovest del 1970, dopo i supplementari?|4-3|3-2|2-1|5-4|Allo stadio Azteca una targa ricorda quella partita.
+Quale nazionale eliminò a sorpresa l'Italia dai Mondiali del 1966?|Corea del Nord|Corea del Sud|Giappone|Iran|Segnò Pak Doo-ik. In Italia si disse che facesse il dentista, ma era una leggenda.
+In quale città l'Italia vinse la finale mondiale del 1982?|Madrid|Barcellona|Siviglia|Valencia
+Quale azzurro è rimasto famoso per l'urlo dopo il gol nella finale del 1982?|Marco Tardelli|Antonio Cabrini|Bruno Conti|Claudio Gentile
+Come si chiamava la mascotte tricolore dei Mondiali di Italia 90?|Ciao|Gol|Italo|Azzurrino|Aveva un pallone al posto della testa e il corpo a cubetti.
+Che frutto era Naranjito, la mascotte dei Mondiali di Spagna 1982?|Un'arancia|Un limone|Una pesca|Un melone
+Come si chiamava la vecchia Coppa del mondo, vinta per sempre dal Brasile nel 1970?|Coppa Rimet|Coppa Pelé|Coppa Zurigo|Coppa Baldini|Prendeva il nome da Jules Rimet, il presidente che inventò i Mondiali.
+Chi ritrovò la Coppa del mondo rubata in Inghilterra nel 1966?|Un cane|Un postino|Un bambino|Un pescatore|Si chiamava Pickles e la trovò sotto una siepe, incartata in un giornale.
+In quale città si trova lo stadio Maracanà?|Rio de Janeiro|San Paolo|Buenos Aires|Brasilia
+Quale nazionale fece piangere il Brasile al Maracanà nella partita decisiva del 1950?|Uruguay|Italia|Argentina|Germania|Lo stadio ammutolì: in Brasile lo chiamano ancora "Maracanazo".
+Come finì la semifinale mondiale del 2014 tra Brasile e Germania?|1-7|0-4|2-3|1-2|Dopo mezz'ora i tedeschi vincevano già 5-0, in casa del Brasile.
+Quale nazionale vinse a sorpresa gli Europei del 2004?|Grecia|Portogallo|Repubblica Ceca|Danimarca|In finale batté il Portogallo, che giocava in casa.
+Quale nazionale fu ripescata all'ultimo e vinse gli Europei del 1992?|Danimarca|Svezia|Norvegia|Finlandia|Prese il posto della Jugoslavia pochi giorni prima dell'inizio.
+Quale nazionale fu battuta dall'Italia ai rigori nella finale europea del 2021?|Inghilterra|Spagna|Belgio|Germania
+Come fu decisa la semifinale degli Europei 1968 tra Italia e Unione Sovietica?|Col lancio della monetina|Ai calci di rigore|Con una partita ripetuta|Con il golden gol|Il capitano Facchetti scelse la faccia giusta. Poi l'Italia vinse il torneo.
+In che anno l'Italia vinse il suo primo Europeo?|1968|1964|1972|1980
+Quale giocatore della Cecoslovacchia rese famoso il rigore "a cucchiaio" nel 1976?|Antonín Panenka|Josef Masopust|Zdeněk Nehoda|Ivo Viktor|Decise così la finale europea contro la Germania Ovest.
+Chi segnò un rigore "a cucchiaio" all'Olanda nella semifinale degli Europei 2000?|Francesco Totti|Alessandro Del Piero|Filippo Inzaghi|Luigi Di Biagio
+Quale portiere italiano parò di tutto all'Olanda nella semifinale degli Europei 2000?|Francesco Toldo|Gianluca Pagliuca|Angelo Peruzzi|Christian Abbiati|Parò un rigore in partita e altri due nella serie finale.
+Quale francese segnò il golden gol all'Italia nella finale degli Europei 2000?|David Trezeguet|Thierry Henry|Zinedine Zidane|Youri Djorkaeff|Poche settimane dopo passò alla Juventus.
+Che cosa succedeva quando una squadra segnava il "golden gol"?|La partita finiva subito|Il gol valeva doppio|Si battevano i rigori|Si giocavano altri 5 minuti
+Quanti giocatori di una squadra sono in campo all'inizio di una partita di calcio?|11|10|12|9
+Quanti minuti dura al massimo l'intervallo di una partita di calcio?|15|10|20|25
+Quante sostituzioni può fare oggi una squadra in una partita di Serie A?|5|3|4|7|Fino al 2020 erano tre. Vanno fatte in non più di tre momenti, più l'intervallo.
+Dalla stagione 2025-26, per quanti secondi il portiere può tenere la palla in mano?|8|4|12|15|Se esagera, l'arbitro dà calcio d'angolo agli avversari.
+Che cosa succede se il portiere prende con le mani un retropassaggio di piede voluto?|Punizione indiretta|Calcio di rigore|Calcio d'angolo|Rimessa laterale|La regola è nata nel 1992, per far smettere le squadre di perdere tempo.
+Come segnala l'arbitro una punizione indiretta?|Tenendo un braccio alzato|Fischiando due volte|Incrociando le braccia|Indicando il dischetto
+Che cosa vuol dire la sigla VAR?|Video Assistant Referee|Video Action Replay|Visual Area Review|Verified Arbitral Rules
+In quale di questi casi non può mai esserci fuorigioco?|Su rimessa laterale|Su punizione|Su cross dalla trequarti|Su lancio lungo|Non c'è fuorigioco neanche su calcio d'angolo e su rinvio dal fondo.
+A che cosa serve la lunetta fuori dall'area di rigore?|A tenere lontani tutti sui rigori|A piazzare la barriera|A battere le punizioni|A fermare il portiere|Durante un rigore bisogna stare ad almeno 9,15 metri dal dischetto.
+Quanto è larga una porta di calcio regolamentare?|7,32 metri|6,50 metri|8,15 metri|9,20 metri|E la traversa è alta 2,44 metri.
+In quale Mondiale debuttarono i cartellini giallo e rosso?|Messico 1970|Inghilterra 1966|Argentina 1978|Svezia 1958|L'idea venne all'arbitro inglese Ken Aston guardando un semaforo.
+Quanti punti valeva una vittoria in Serie A fino al 1994?|2|1|4|5|I tre punti arrivarono con il campionato 1994-95.
+Quante squadre giocano oggi in Serie A?|20|18|16|22
+Quante squadre retrocedono dalla Serie A alla B ogni anno?|3|2|4|5
+Quanti scudetti servono per cucire una stella sulla maglia?|10|5|15|20|La prima a metterla fu la Juventus, nel 1958.
+Quale squadra italiana, fondata nel 1893, è chiamata "il Grifone"?|Genoa|Sampdoria|Torino|Pro Vercelli
+Quale squadra veronese era chiamata "i Mussi volanti", cioè gli asini volanti?|Chievo|Virtus Verona|Hellas Verona|Legnago|I rivali dicevano: "Quando gli asini voleranno, faremo il derby in Serie A". Ci riuscirono.
+Quale squadra italiana gioca in maglia rosanero?|Palermo|Catania|Reggina|Salernitana
+Quale squadra è chiamata "i Galletti"?|Bari|Lecce|Foggia|Taranto
+Di quale città è la squadra chiamata "le Zebrette"?|Udine|Cesena|Ascoli|Siena
+Su quale colle di Torino cadde l'aereo del Grande Torino nel 1949?|Superga|Monte dei Cappuccini|Cavoretto|Moncalieri|La squadra tornava da un'amichevole a Lisbona e stava per vincere il quinto scudetto di fila.
+Chi era il capitano del Grande Torino?|Valentino Mazzola|Silvio Piola|Giuseppe Meazza|Giampiero Boniperti|Quando si rimboccava le maniche, partiva la riscossa. Era il papà di Sandro.
+Quale squadra vinse a sorpresa lo scudetto del 1985?|Hellas Verona|Sampdoria|Fiorentina|Udinese|L'allenatore era Osvaldo Bagnoli: è l'unico scudetto della sua storia.
+Con quale squadra Vialli e Mancini vinsero lo scudetto del 1991?|Sampdoria|Juventus|Lazio|Bologna
+Quale attaccante argentino era chiamato "Re Leone" a Firenze?|Gabriel Batistuta|Hernán Crespo|Abel Balbo|Claudio Caniggia
+In quale stadio giocano sia la Roma sia la Lazio?|Olimpico|Flaminio|Dall'Ara|Arechi
+In quale città si trova lo stadio Artemio Franchi, la casa della Viola?|Firenze|Bologna|Parma|Empoli
+Quali squadre giocano allo stadio Luigi Ferraris, a Marassi?|Genoa e Sampdoria|Milan e Inter|Torino e Juventus|Verona e Chievo
+Quale architetto disegnò lo stadio San Nicola di Bari per Italia 90?|Renzo Piano|Gae Aulenti|Massimiliano Fuksas|Aldo Rossi|Per la sua forma curiosa lo chiamano "l'astronave".
+Quale squadra argentina gioca alla Bombonera?|Boca Juniors|River Plate|Racing Club|Independiente|Il nome vuol dire "scatola di cioccolatini", per via della forma.
+Quale squadra inglese gioca ad Anfield?|Liverpool|Everton|Chelsea|Leeds United
+I tifosi di quale squadra tedesca formano il famoso "muro giallo"?|Borussia Dortmund|Bayern Monaco|Schalke 04|Amburgo
+Quale canzone cantano i tifosi del Liverpool prima delle partite?|You'll Never Walk Alone|Hey Jude|We Are the Champions|Wonderwall|Viene da un musical americano del 1945.
+Quale squadra di Londra è chiamata "i Gunners", cioè i cannonieri?|Arsenal|Chelsea|Tottenham|West Ham|Fu fondata dagli operai di una fabbrica di armi.
+Come viene chiamata la partita tra Real Madrid e Barcellona?|El Clásico|El Partidazo|La Batalla|El Grande
+In quale città si gioca il derby della Lanterna?|Genova|Livorno|Trieste|Napoli
+Quale partita è chiamata "derby d'Italia"?|Juventus-Inter|Roma-Lazio|Milan-Napoli|Torino-Milan|Il nome lo inventò il giornalista Gianni Brera.
+In quale Paese furono scritte le regole del calcio moderno, nel 1863?|Inghilterra|Francia|Scozia|Italia
+Quale difensore italiano vinse il Pallone d'oro nel 2006?|Fabio Cannavaro|Alessandro Nesta|Paolo Maldini|Marco Materazzi
+Quale milanista, detto "Golden Boy", vinse il Pallone d'oro del 1969?|Gianni Rivera|Pierino Prati|Giovanni Lodetti|Angelo Sormani
+Quale rivista francese ha inventato il Pallone d'oro?|France Football|L'Équipe|Paris Match|Onze Mondial
+Quanti Palloni d'oro ha vinto Lionel Messi?|8|5|6|10|Nessuno ne ha vinti di più.
+Quale calciatrice brasiliana è stata eletta sei volte migliore del mondo?|Marta|Formiga|Cristiane|Debinha
+Quale nazionale ha vinto i Mondiali femminili del 2023?|Spagna|Inghilterra|Stati Uniti|Svezia
+Quale nazionale ha vinto più Mondiali femminili di calcio?|Stati Uniti|Germania|Norvegia|Giappone|Quattro titoli: 1991, 1999, 2015 e 2019.
+Chi era la capitana dell'Italia ai Mondiali femminili del 2019?|Sara Gama|Barbara Bonansea|Cristiana Girelli|Laura Giuliani
+In quale stadio il Cagliari giocava le partite in casa nell'anno dello scudetto?|Amsicora|Sant'Elia|Is Arenas|Bruno Nespoli|Al Sant'Elia si trasferì subito dopo, nel 1970.
+Quale numero di maglia il Cagliari ha ritirato in onore di Gigi Riva?|11|9|10|7
+Chi era il portiere del Cagliari campione d'Italia?|Enrico Albertosi|Dino Zoff|Lido Vieri|Fabio Cudicini
+Quanti gol subì il Cagliari in tutto il campionato dello scudetto?|11|18|21|26|Undici gol in trenta partite: un record.
+Quale difensore del Cagliari dello scudetto diventò celebre per gli autogol?|Comunardo Niccolai|Pierluigi Cera|Mario Martiradonna|Giulio Zignoli
+Quale campione uruguaiano, detto "El Príncipe", giocò nel Cagliari dal 1990 al 1993?|Enzo Francescoli|Daniel Fonseca|José Herrera|Waldemar Victorino|Zinedine Zidane lo ammirava tanto da chiamare Enzo il suo primo figlio.
+Quale squadra fermò il Cagliari nella semifinale di Coppa UEFA del 1994?|Inter|Juventus|Parma|Lazio|Nei quarti il Cagliari aveva eliminato la Juventus.
+Chi segnò a Bari, all'ultimo respiro, il gol che riportò il Cagliari in Serie A nel 2023?|Leonardo Pavoletti|Gianluca Lapadula|Zito Luvumbo|Nahitan Nández
+Quale centrocampista nato a Cagliari ha vinto gli Europei del 2021?|Nicolò Barella|Manuel Locatelli|Matteo Pessina|Bryan Cristante|In quella Nazionale c'era anche un altro sardo, il portiere Sirigu.
+Quale squadra sarda ha vinto sette scudetti di calcio femminile?|Torres|Olbia|Nuorese|Cagliari
+Quale allenatore portò al Milan la zona e il pressing e vinse due Coppe dei Campioni?|Arrigo Sacchi|Fabio Capello|Nils Liedholm|Giovanni Trapattoni|Da giovane vendeva scarpe nella ditta del padre e non era mai stato un campione.
+Quale allenatore dell'Inter degli anni Sessanta era detto "il Mago"?|Helenio Herrera|Nereo Rocco|Alfredo Foni|Heriberto Herrera
+Quale allenatore boemo rese famoso il Foggia tutto all'attacco?|Zdeněk Zeman|Vujadin Boškov|Sven-Göran Eriksson|Béla Guttmann
+Chi allenava il Napoli dello scudetto del 2023?|Luciano Spalletti|Antonio Conte|Maurizio Sarri|Rudi Garcia
+Quale allenatore ha vinto 13 volte la Premier League con il Manchester United?|Alex Ferguson|José Mourinho|Matt Busby|Louis van Gaal|Era sempre in panchina con il chewing gum in bocca.
+In quale squadra italiana Pep Guardiola giocò insieme a Roberto Baggio?|Brescia|Bologna|Vicenza|Parma
+Quale olandese formava il trio del Milan con Gullit e Van Basten?|Frank Rijkaard|Ronald Koeman|Dennis Bergkamp|Edgar Davids
+In quale squadra giocavano insieme i tedeschi Matthäus, Brehme e Klinsmann?|Inter|Roma|Juventus|Fiorentina
+Quale telecronista gridò tre volte "Campioni del mondo!" nel 1982?|Nando Martellini|Bruno Pizzul|Niccolò Carosio|Sandro Ciotti
+A chi disse Fabio Caressa in telecronaca "Andiamo a Berlino!", nel 2006?|Beppe Bergomi|José Altafini|Luca Marchegiani|Massimo Mauro
+Quale sport racconta alla radio la storica trasmissione "Tutto... minuto per minuto"?|Il calcio|Il ciclismo|La boxe|Il tennis|Va in onda dal 1960 e passa la linea da un campo all'altro.
+In quale città si stampano le figurine Panini?|Modena|Milano|Torino|Verona
+Quale gesto del calciatore è il simbolo delle figurine Panini?|La rovesciata|Il colpo di testa|La parata|Il rigore|È ispirato a una rovesciata dello juventino Carlo Parola, del 1950.
+Quante partite c'erano nella schedina classica del Totocalcio?|13|10|15|20|"Fare tredici" è rimasto un modo di dire per chi ha un colpo di fortuna.
+Che cosa significava la X sulla schedina del Totocalcio?|Pareggio|Vittoria in trasferta|Partita rinviata|Vittoria in casa
+Che cosa fa chi riesce a fare un "tunnel" nel calcio?|Passa la palla tra le gambe|Scavalca il portiere|Supera la barriera|Colpisce due pali
+Che cosa vuol dire segnare in "zona Cesarini"?|Segnare all'ultimo momento|Segnare da centrocampo|Segnare di testa|Segnare in fuorigioco|Renato Cesarini, della Juventus, era famoso per i gol negli ultimi minuti.
+Che cosa vuol dire "fare melina"?|Tenere palla per perdere tempo|Simulare un fallo|Tirare in tribuna|Protestare con l'arbitro
+Che cosa fa un calciatore quando calcia di "rabona"?|Incrocia le gambe|Tira da seduto|Colpisce col ginocchio|Tira senza rincorsa|Il piede che tira passa dietro alla gamba d'appoggio.
+Quale squadra italiana ha vinto la prima Conference League, nel 2022?|Roma|Fiorentina|Lazio|Atalanta|In finale, a Tirana, segnò Zaniolo contro il Feyenoord.
+Quale squadra italiana ha vinto l'Europa League nel 2024?|Atalanta|Roma|Milan|Juventus|In finale 3-0 al Bayer Leverkusen, con tre gol di Ademola Lookman.
+In quale città il Milan perse la finale di Champions del 2005 dopo essere stato sul 3-0?|Istanbul|Atene|Manchester|Parigi|Il Liverpool rimontò tre gol in sei minuti e vinse ai rigori.
+Quante Coppe dei Campioni e Champions League ha vinto il Milan?|7|5|3|10
+Quale attaccante detiene il record di gol in Serie A, con 274 reti?|Silvio Piola|Francesco Totti|Gunnar Nordahl|Giuseppe Meazza
+Chi segnò 36 gol in un solo campionato di Serie A con la maglia del Napoli?|Gonzalo Higuaín|Edinson Cavani|Dries Mertens|Diego Maradona
+Quale nazionale africana è stata la prima ad arrivare in semifinale ai Mondiali?|Marocco|Camerun|Senegal|Ghana|Successe in Qatar nel 2022.
+Come si chiamavano le trombette che assordavano gli stadi dei Mondiali 2010?|Vuvuzela|Maracas|Djembe|Kazoo
+Come festeggiava i gol Roger Milla del Camerun ai Mondiali di Italia 90?|Ballando alla bandierina|Con una capriola|Mimando un aeroplano|Baciando l'arbitro
+Quale nazionale gioca in maglia arancione?|Olanda|Belgio|Svezia|Austria
+Perché la maglia dell'Italia è azzurra?|Era il colore dei Savoia|Ricorda il mare|Ricorda il cielo di Roma|Era il colore di Garibaldi
+Di che colore era la prima maglia della Juventus?|Rosa|Azzurra|Verde|Rossa|Le strisce bianconere arrivarono nel 1903, copiate dal Notts County inglese.
+Quanti anni aveva Pelé quando vinse il suo primo Mondiale?|17|15|21|24
+Quale brasiliano dell'Inter era chiamato "il Fenomeno"?|Ronaldo|Adriano|Roberto Carlos|Maicon
+Quale campione tedesco era chiamato "Kaiser", cioè imperatore?|Franz Beckenbauer|Gerd Müller|Karl-Heinz Rummenigge|Lothar Matthäus|Vinse il Mondiale sia da capitano sia da commissario tecnico.
+Quale svedese, allenatore di Milan e Roma, era chiamato "il Barone"?|Nils Liedholm|Sven-Göran Eriksson|Gunnar Gren|Kurt Hamrin
+Quale Paese organizzerà gli Europei del 2032 insieme all'Italia?|Turchia|Francia|Spagna|Grecia
+Quale numero di maglia il Milan ha ritirato in onore di Franco Baresi?|6|4|5|2
+Quale numero di maglia il Napoli non assegna più, in onore di Maradona?|10|9|7|11
+Quale squadra inglese vinse la Premier League del 2004 senza perdere una partita?|Arsenal|Manchester United|Chelsea|Liverpool|Quella squadra è ricordata come "gli Invincibili".
+In quale città si trova Coverciano, la casa della Nazionale italiana?|Firenze|Roma|Milano|Bologna
+Quale attaccante della Roma esultava facendo "l'aeroplanino"?|Vincenzo Montella|Marco Delvecchio|Antonio Cassano|Abel Balbo
+Quale attaccante esultava girando la mano vicino all'orecchio?|Luca Toni|Christian Vieri|Alberto Gilardino|Antonio Di Natale
+Quale nazionale vinse i Mondiali giocati in casa nel 1966?|Inghilterra|Germania Ovest|Portogallo|Cile
+Quanti omini ha una squadra nel classico calcio balilla da bar?|11|9|10|13
+Di quale città è la squadra dell'Ajax?|Amsterdam|Rotterdam|Bruxelles|Eindhoven
+Di quale città sono Celtic e Rangers?|Glasgow|Edimburgo|Dublino|Belfast
+Quale squadra ha vinto il primo Mondiale per club a 32 squadre, nel 2025?|Chelsea|Paris Saint-Germain|Real Madrid|Fluminense
+
+# anni8090
+Quanti colori ha sulle facce il classico cubo di Rubik?|6|4|8|9
+Quale animaletto virtuale giapponese andava nutrito e pulito dentro un ovetto con lo schermo?|Tamagotchi|Furby|Gremlin|Digimon|Se te lo dimenticavi, moriva: a scuola qualcuno lo affidava alla mamma.
+Come si chiamava il robot giocattolo telecomandato che portava le cose su un vassoio?|Emiglio|Arturo|Ernesto|Numero 5
+Che cosa si faceva con la pasta colorata del Crystal Ball?|Palloncini|Braccialetti|Pupazzi|Timbri|Si metteva una pallina in cima alla cannuccia e si soffiava.
+Quale gioco faceva sfidare squadre di calcio in miniatura a colpi di dito?|Subbuteo|Forza 4|Risiko|Shangai|Il nome viene da quello scientifico di un falco, il lodolaio: Falco subbuteo.
+Quale giocattolo elettronico chiedeva con voce da robot di scrivere le parole?|Grillo Parlante|Allegro Chirurgo|Simon|Canta Tu|È quello che E.T. usa nel film per costruire il suo "telefono".
+Quale giocattolo permetteva alle bambine e ai bambini di cuocere davvero piccole torte?|Dolce Forno|Crystal Ball|Gira la moda|Sapientino
+Che cosa si accendeva all'Allegro Chirurgo se toccavi il bordo?|Il naso|Le orecchie|Le scarpe|Il cuore
+In quale gioco si abbassavano le faccine chiedendo "Ha gli occhiali?"|Indovina chi?|Cluedo|Memory|Sapientino
+Quale gioco faceva accendere una luce se la penna toccava la risposta giusta?|Sapientino|Monopoli|Scarabeo|Battaglia navale
+Con quale gioco si disegnavano vestiti ruotando dei dischi?|Gira la moda|Dolce Forno|Polly Pocket|Meccano
+Chi era il nemico di He-Man con la faccia da teschio?|Skeletor|Destro|Megatron|Gargamella
+Quali cavallini colorati avevano la criniera da pettinare?|Mio Mini Pony|Orsetti del cuore|Popples|Puffi
+Quali bamboline minuscole vivevano dentro scatoline tascabili?|Polly Pocket|Barbie|Bratz|Winx
+Che cosa faceva Cicciobello quando gli toglievi il ciuccio?|Piangeva|Dormiva|Rideva|Camminava
+Quale scimmietta di peluche si metteva il pollice in bocca?|Monciccì|Cicciobello|Furby|Popple
+Quale peluche elettronico col becco apriva gli occhi e parlava una lingua tutta sua?|Furby|Emiglio|Monciccì|Tamagotchi|Arrivò nel 1998. Sembrava un gufo incrociato con un criceto.
+Come si chiama il topo maestro delle Tartarughe Ninja?|Splinter|Shredder|Leonardo|Krang
+Quale cibo mangiavano sempre le Tartarughe Ninja?|La pizza|Il sushi|Gli hamburger|Le ciambelle
+Come si chiamavano in Italia le figurine schifose dei bambini mostruosi?|Sgorbions|Exogini|Gremlins|Monellacci|Negli Stati Uniti si chiamavano Garbage Pail Kids e molte scuole le vietarono.
+A quali scatoline somigliavano quelle delle sorpresine del Mulino Bianco?|Ai fiammiferi|Alle sigarette|Alle caramelle|Ai profumi
+Quale merendina del Mulino Bianco aveva sopra una moneta di cioccolato?|Soldino|Tegolino|Saccottino|Crostatina
+Quale gelato aveva la forma di un taco messicano con cioccolato e noccioline?|Winner Taco|Cucciolone|Magnum|Croccante|Sparì dai bar e nel 2014 tornò dopo le proteste dei nostalgici su Facebook.
+Quale gelato al limone aveva dentro un bastoncino di liquirizia?|Liuk|Calippo|Twister|Solero
+Quale ghiacciolo si spingeva su dal tubo di cartone?|Calippo|Fiordifragola|Liuk|Magnum
+Quale bibita all'arancia in cartoncino portavano a scuola i bambini degli anni Ottanta?|Billy|Oransoda|Crodino|Chinotto
+Quale gomma da masticare era famosa per i palloni giganti?|Big Babol|Vigorsol|Brooklyn|Daygum
+Che animali erano gli Happy Hippo, amatissime sorprese degli ovetti Kinder?|Ippopotami|Coccodrilli|Elefanti|Pinguini
+Come si chiamavano i ragazzi di Milano fissati con piumino e hamburger, negli anni Ottanta?|Paninari|Metallari|Yuppie|Punk|Si trovavano al bar Al Panino, da cui prese il nome la moda.
+Quale marca di scarponcini gialli era la divisa dei paninari?|Timberland|Superga|Camper|Clarks
+Quale piumino lucido sognavano i ragazzi negli anni Ottanta?|Moncler|K-Way|Barbour|Loden
+Quale marca di zaini colorati era in tutte le scuole negli anni Ottanta e Novanta?|Invicta|Samsonite|Carpisa|Piquadro
+Quale diario di scuola, pieno di frasi e vignette, diventava grosso il doppio a forza di foglietti?|Smemoranda|Moleskine|Agendina|Postalmarket
+Che cosa aveva di strano un famoso orologio Casio degli anni Ottanta?|La calcolatrice|Il telefono|La bussola a molla|La radio
+Che cosa si metteva sopra le calze per fare aerobica negli anni Ottanta?|Gli scaldamuscoli|Le bretelle|I parastinchi|Le ghette
+Che cosa si mettevano sotto le spalle di giacche e camicie negli anni Ottanta?|Le spalline imbottite|Le molle|I cerchietti|Le stecche di balena
+Quali ciondoli di plastica colorata si portavano al collo all'inizio degli anni Novanta?|Ciucci|Chiavi|Dadi|Stelle marine|Ce n'erano di tutte le misure e si scambiavano come le figurine.
+Quale borsetta si portava legata in vita negli anni Novanta?|Il marsupio|La pochette|La tracolla|Il borsello
+Quali scarpe altissime portavano le Spice Girls?|Con la zeppa|Con i tacchetti|Con le rotelle|Con la punta di ferro
+Che cosa avevano di nuovo i pattini Rollerblade?|Le ruote in fila|Il motore|Le ruote quadrate|Il freno a mano
+Quale scooter dalle ruote grosse era il sogno dei ragazzi degli anni Novanta?|Booster|Lambretta|Graziella|Solex
+Come si chiamava il mangianastri portatile della Sony?|Walkman|Discman|Game Boy|Betamax
+Quale formato di videocassetta vinse la sfida contro il Betamax?|VHS|DVD|Blu-ray|MiniDisc
+Dove si andava a noleggiare un film per la sera?|In videoteca|In tabaccheria|In cartoleria|In cineteca
+Quanto valeva un gettone telefonico negli anni Novanta?|200 lire|50 lire|500 lire|1.000 lire|Si usava anche come moneta: nei negozi lo davano di resto.
+Con che cosa si pagava nelle cabine dopo i gettoni?|La scheda telefonica|Il bancomat|Il francobollo|La marca da bollo|C'era chi le collezionava: alcune valevano parecchio.
+Quale computer di casa, fatto a tastiera, caricava i giochi dalle cassette?|Commodore 64|Macintosh|Game Boy|Atari Lynx|È uno dei computer più venduti di sempre.
+Quale gioco era in regalo nella scatola del primo Game Boy?|Tetris|Pac-Man|Snake|Doom
+Quale porcospino blu correva più veloce di tutti sulle console SEGA?|Sonic|Crash|Kirby|Spyro
+Quale esploratrice con le pistole diventò la regina dei videogiochi nel 1996?|Lara Croft|Carmen Sandiego|Samus Aran|Chun-Li
+Quale console grigia della Sony arrivò in Italia nel 1995?|PlayStation|Dreamcast|Nintendo 64|Mega Drive
+Quale apparecchio fischiava e gracchiava per collegarsi a internet negli anni Novanta?|Il modem|Il fax|Il citofono|Lo scanner
+Che cosa succedeva al telefono di casa mentre qualcuno navigava su internet?|Era occupato|Squillava sempre|Si spegneva la luce|Costava la metà
+Quale canzone dei Rolling Stones accompagnò il lancio di Windows 95?|Start Me Up|Satisfaction|Angie|Paint It Black|Il motivo: c'era il nuovo pulsante "Start".
+Dove si leggevano notizie, meteo e risultati sullo schermo della tv, pagina per pagina?|Televideo|Videotel|Telegatto|Telepiù
+Quale telefonino Motorola del 1996 si apriva a conchiglia?|StarTAC|3310|Galaxy|Communicator
+Quale operatore telefonico aveva come testimonial Megan Gale?|Omnitel|Wind|Tim|Blu
+Che cosa "allunga la vita" nello spot con Massimo Lopez davanti al plotone?|Una telefonata|Una risata|Una passeggiata|Un caffè
+Quale cucina era "la più amata dagli italiani"?|Scavolini|Berloni|Lube|Snaidero|Prima la presentava Raffaella Carrà, poi Lorella Cuccarini.
+Quale amaro accompagnava lo spot della "Milano da bere"?|Ramazzotti|Montenegro|Averna|Lucano
+Quale utilitaria "piace alla gente che piace"?|Autobianchi Y10|Fiat Panda|Renault 5|Fiat Tipo
+Quale catalogo faceva arrivare a casa vestiti e regali per posta?|Postalmarket|Secondamano|Pagine Gialle|Smemoranda
+Quale rivista regalava alle ragazzine poster, adesivi e consigli di cuore?|Cioè|Gente|Topolino|Quattroruote
+Quale show comico di Italia 1 lanciò Ezio Greggio e Gianfranco D'Angelo?|Drive In|Zelig|Bagaglino|Indietro tutta!
+Che cosa terrorizzava P.E. Baracus dell'A-Team?|Volare|I ragni|L'acqua|Il buio|Per farlo salire in aereo, i compagni dovevano addormentarlo.
+Quale oggetto tascabile usava sempre MacGyver per cavarsela?|Il coltellino svizzero|L'accendino|La fionda|Il cacciavite sonico
+Che cosa voleva mangiarsi l'alieno ALF?|I gatti|I bambini|Le scarpe|I fiori
+In quale telefilm si sentiva "Che cavolo stai dicendo, Willis?"|Il mio amico Arnold|I Jefferson|Happy Days|Otto sotto un tetto
+Chi era il protagonista di "Willy, il principe di Bel-Air"?|Will Smith|Eddie Murphy|Jamie Foxx|Chris Rock
+Come si chiamano i due agenti dell'FBI di X-Files?|Mulder e Scully|Starsky e Hutch|Tango e Cash|Riggs e Murtaugh
+Quale misteriosa ragazza fa partire le indagini di Twin Peaks?|Laura Palmer|Audrey Horne|Brenda Walsh|Dana Scully
+Chi era il pediatra affascinante di "E.R. Medici in prima linea"?|George Clooney|Brad Pitt|Richard Gere|Tom Selleck
+Quale campione di arti marziali era Walker Texas Ranger?|Chuck Norris|Bruce Lee|Steven Seagal|Jackie Chan
+Quale coppia finiva ogni puntata a letto, con lei che scalciava?|Sandra e Raimondo|Al Bano e Romina|Cochi e Renato|Gigi e Andrea|Era "Casa Vianello", con il celebre "Che noia, che barba!".
+Quale telefilm italiano raccontava la classe di Chicco Lazzaretti e Bruno Sacchi?|I ragazzi della 3ª C|Classe di ferro|I ragazzi del muretto|College
+Chi interpretava Licia nel telefilm "Love Me Licia"?|Cristina D'Avena|Lorella Cuccarini|Sabrina Salerno|Heather Parisi
+Come si chiamava il gattone di Andrea nel cartone "Kiss me Licia"?|Giuliano|Romeo|Mirko|Oliver
+In quale manifestazione estiva i cantanti si sfidavano nelle piazze, con finale a Verona?|Festivalbar|Cantagiro|Zecchino d'Oro|Castrocaro
+Quale programma pomeridiano di Rai 1 aveva come conduttori Mauro Serio ed Elisabetta Ferracini?|Solletico|Bim Bum Bam|Ciao Ciao|La Banda dello Zecchino
+Di che colore è Po, il Teletubby più piccolo?|Rosso|Giallo|Verde|Viola
+Quale mestiere fa Dylan Dog, il fumetto nato nel 1986?|Indagatore dell'incubo|Commissario di polizia|Cacciatore di taglie|Giornalista di nera
+Quali libri da brivido per ragazzi scriveva R. L. Stine?|Piccoli brividi|Geronimo Stilton|Harry Potter|Il giornalino di Gian Burrasca
+Che cosa si montava pezzo per pezzo con i fascicoli "Esplorando il corpo umano"?|Un modello del corpo|Un vulcano|Un galeone|Un telescopio
+Che cosa raccontava il cartone "Siamo fatti così"?|Il corpo umano|La storia di Roma|Lo spazio|La vita degli animali
+A quante miglia all'ora partiva il viaggio nel tempo di Ritorno al futuro?|88|100|66|120|Sono circa 142 chilometri orari.
+Che cosa non bisognava mai dare ai Gremlins dopo mezzanotte?|Da mangiare|Le coccole|Le medicine|I giocattoli|Le altre regole: niente luce forte e niente acqua.
+Quale lavoro faceva di giorno la ballerina di Flashdance?|La saldatrice|La cameriera|La parrucchiera|La tassista
+Come insegnava il karate il maestro Miyagi nel film Karate Kid?|Facendo dare la cera all'auto|Rompendo mattoni|Correndo sulla neve|Portando secchi d'acqua
+Come si chiama il drago bianco della fortuna nel film "La storia infinita"?|Falkor|Drogon|Smaug|Mushu
+Quale cantante volevano sposare le ragazzine degli anni Ottanta, secondo un film italiano?|Simon Le Bon|George Michael|Tony Hadley|Morten Harket|Il film è "Sposerò Simon Le Bon", sulla cotta per il cantante dei Duran Duran.
+Quale gruppo svedese cantava The Final Countdown?|Europe|ABBA|Roxette|Ace of Base
+Quale gruppo inglese cantava Wannabe nel 1996?|Spice Girls|All Saints|Bananarama|Sugababes
+Quale duo torinese cantava Vamos a la playa e L'estate sta finendo?|Righeira|Paola e Chiara|Gazosa|Audio 2
+Quale gruppo italiano fece ballare il mondo con Blue (Da Ba Dee)?|Eiffel 65|Lunapop|Lùnapark|Datura
+Quale ballo di gruppo con le mani, dei Los del Río, conquistò il 1996?|Macarena|Lambada|Aserejé|Alligalli
+Quale ballo di origine brasiliana fece impazzire l'estate del 1989?|Lambada|Macarena|Tango|Mambo|La cantavano i Kaoma.
+Quale popstar chiese in italiano allo stadio di Torino "Siete già caldi?", nel 1987?|Madonna|Tina Turner|Whitney Houston|Cyndi Lauper
+Di quale gruppo faceva parte Robbie Williams prima di cantare da solo?|Take That|Backstreet Boys|Boyzone|Five
+Di quale gruppo era cantante e chitarrista Kurt Cobain?|Nirvana|Pearl Jam|Oasis|Radiohead
+Quale trio vinse Sanremo 1987 con Si può dare di più?|Morandi, Ruggeri e Tozzi|Dalla, Morandi e Carboni|Vasco, Zucchero e Raf|Baglioni, Cocciante e Venditti
+Chi vinse Sanremo 1988 con Perdere l'amore?|Massimo Ranieri|Toto Cutugno|Fausto Leali|Franco Califano
+Chi si chiedeva in una canzone "Cosa resterà degli anni '80"?|Raf|Luca Carboni|Eros Ramazzotti|Enrico Ruggeri
+Che cosa diventò obbligatorio nel 1986 per chi andava in moto in Italia?|Il casco|Il giubbotto giallo|L'assicurazione|I guanti
+Quale moneta italiana del 1982 aveva due colori, uno al centro e uno intorno?|500 lire|100 lire|50 lire|1.000 lire
+Chi c'era sulle ultime banconote da 1.000 lire?|Maria Montessori|Marco Polo|Giuseppe Verdi|Alessandro Volta
+Quale inventore era sulle ultime banconote da 10.000 lire?|Alessandro Volta|Guglielmo Marconi|Antonio Meucci|Leonardo da Vinci
+Quale cometa si vide a occhio nudo per mesi nel 1997?|Hale-Bopp|Halley|Encke|Tempel|Tornerà tra più di duemila anni.
+Che cosa si temeva che impazzisse a Capodanno del 2000, col "Millennium Bug"?|I computer|Le mucche|Le bussole|Le calamite
+Quale grande attrazione di Genova fu aperta nel 1992, per i 500 anni dal viaggio di Colombo?|L'Acquario|La Lanterna|Il Galeone|La funicolare
+Quante foto si potevano fare con il rullino più lungo?|36|12|24|100|Poi si aspettavano giorni per vederle, e metà erano mosse.
+Quale macchina fotografica sputava fuori la foto già pronta?|Polaroid|Kodak Instamatic|Leica|Canon
+
+# cucina
+Quale ingrediente non va nella carbonara della tradizione romana?|La panna|Il guanciale|Il pepe|Il tuorlo d'uovo
+Quale erba aromatica va nei saltimbocca alla romana?|Salvia|Rosmarino|Basilico|Menta
+Come si cuociono i carciofi alla giudia?|Fritti|Bolliti|Alla brace|Al vapore|Vengono dalla cucina ebraica di Roma e si aprono come un fiore.
+Da quale paese prende il nome il sugo all'amatriciana?|Amatrice|Amalfi|Amantea|Ameglia
+Quale verdura è la regina della caponata siciliana?|Melanzana|Zucchina|Patata|Carciofo
+Quale formaggio si gratta sulla pasta alla Norma?|Ricotta salata|Gorgonzola|Provola|Taleggio|Il nome è un omaggio all'opera "Norma" del catanese Vincenzo Bellini.
+Quale erba selvatica profuma la pasta con le sarde alla palermitana?|Finocchietto|Rosmarino|Ortica|Menta
+Con quale verdura si condiscono di solito le orecchiette pugliesi?|Cime di rapa|Spinaci|Radicchio|Asparagi
+Quale ortaggio rosso è il vanto di Tropea, in Calabria?|La cipolla|Il pomodoro|La barbabietola|Il ravanello
+Quale agrume cresce quasi solo sulla costa di Reggio Calabria?|Bergamotto|Cedro|Pompelmo|Mandarino|Dà il profumo al tè Earl Grey.
+Come si chiama il peperone rosso secco e croccante della Basilicata?|Crusco|Friggitello|Tabasco|Piquillo
+Che cosa sono i friarielli a Napoli?|Cime di rapa saltate|Peperoncini ripieni|Zucchine marinate|Patatine fritte
+Quale salume napoletano dà il gusto al casatiello di Pasqua, insieme a formaggio e uova?|Salame|Speck|Bresaola|Mortadella
+Che cosa sono gli struffoli napoletani?|Palline fritte col miele|Biscotti al cocco|Frittelle di mele|Cialde con la panna
+In onore di quale regina si chiama così la pizza Margherita?|La moglie di Umberto I|La mamma di Garibaldi|La figlia di Napoleone|La zia di Cavour|La storia si racconta a Napoli dal 1889: pomodoro, mozzarella e basilico come il tricolore.
+Quale pomodoro campano, lungo e polposo, è famoso per i pelati?|San Marzano|Camone|Cuore di bue|Marinda
+Quale tartufo ha reso famosa Alba, in Piemonte?|Bianco|Nero|Rosso|Grigio
+Quale piatto di stinco di vitello si serve a Milano con il risotto giallo?|Ossobuco|Cotoletta|Bollito|Brasato
+Con quale pane si preparano i canederli?|Raffermo|Appena sfornato|Dolce|Azzimo
+Quale frutto riempie lo strudel più classico?|Mela|Pera|Prugna|Banana
+Quali sono gli ingredienti del frico friulano?|Formaggio e patate|Pane e pomodoro|Riso e zucca|Uova e spinaci
+Quale legume c'è nel piatto veneto "risi e bisi"?|Piselli|Fagioli|Lenticchie|Ceci
+Con quale verdura si cucina il fegato alla veneziana?|Cipolle|Peperoni|Carote|Cavolfiore
+A che cosa si ispira, secondo la leggenda, la forma dei tortellini?|All'ombelico di Venere|Al cappello di un frate|All'anello di un re|All'orecchio di un gatto
+Di quale città è l'aceto balsamico tradizionale, insieme a Reggio Emilia?|Modena|Ravenna|Piacenza|Ferrara|Invecchia in botticelle di legno per almeno 12 anni.
+Quale salume rosa coi cubetti di grasso è nato a Bologna?|Mortadella|Culatello|Finocchiona|Coppa|In America un salume simile si chiama proprio "bologna".
+Con quale latte si fa il Parmigiano Reggiano?|Di mucca|Di pecora|Di capra|Di bufala
+Perché a Capodanno si mangiano le lenticchie?|Dicono che portino soldi|Fanno passare il sonno|Ricordano le stelle|Scacciano i fantasmi
+In quale vino dolce si inzuppano i cantucci toscani?|Vin santo|Lambrusco|Barolo|Chianti
+Quale taglio è la vera bistecca alla fiorentina?|Lombata con l'osso a T|Petto con la pelle|Coscia disossata|Spalla arrotolata
+Che cos'è il lampredotto, venduto nei panini a Firenze?|Uno stomaco del bovino|Un pesce affumicato|Un formaggio fuso|Una frittata di erbe
+Di quale città è il cacciucco, la zuppa di pesce che si scrive con cinque "c"?|Livorno|Genova|Ancona|Pescara
+Quale paese umbro ha dato il nome ai negozi di salumi?|Norcia|Gubbio|Assisi|Spoleto|Da qui le "norcinerie": i norcini erano maestri nel lavorare il maiale.
+Con quale pesce si fa la famosa "burrida" alla cagliaritana?|Gattuccio|Tonno|Orata|Acciuga|Si serve fredda, con noci e aceto.
+Che cosa c'è nella "zuppa gallurese", detta anche suppa cuata?|Pane, brodo e formaggio|Riso, pesce e zafferano|Fave, lardo e finocchio|Pasta, uova e pancetta
+Quale carne si usa nel sugo dei malloreddus alla campidanese?|Salsiccia|Coniglio|Pollo|Cavallo
+Quale ingrediente dà il nome ai papassini sardi?|L'uva passa|Il papavero|La papaya|Il pepe|"Papassa" in sardo vuol dire proprio uva passa.
+Con quale frutta secca si fanno i gueffus, le palline dolci sarde?|Mandorle|Pistacchi|Castagne|Arachidi
+Quale specialità di ceci, simile alla farinata, si mangia nelle pizzerie di Sassari?|Fainè|Panada|Mustazzeddu|Fregola|La portarono i genovesi secoli fa.
+Quali rami profumati coprono il porceddu appena cotto?|Mirto|Ulivo|Alloro|Pino
+Quali molluschi si uniscono di solito alla fregola nel piatto più famoso di Cagliari?|Arselle|Ostriche|Lumache|Seppie
+Da quale animale viene il latte del Fiore Sardo DOP?|Pecora|Mucca|Capra|Asina
+Quali dolci fritti sardi, lunghi o a ciambella, si preparano a Carnevale?|Zippulas|Pardulas|Amaretti|Gueffus
+Che cosa si beve freddissima in Spagna, fatta di pomodoro, cetriolo e peperone?|Gazpacho|Sangria|Horchata|Salmorejo
+Qual è l'ingrediente principale della tortilla spagnola, insieme alle uova?|Patate|Mais|Tonno|Riso|In Messico invece la tortilla è una sfoglia sottile di mais o di grano.
+Che cosa manca al sashimi rispetto al nigiri?|Il riso|Il pesce|La salsa di soia|Il wasabi
+Che cos'è la tempura giapponese?|Una frittura leggera|Una zuppa di alghe|Un tè verde|Un dolce di fagioli
+Che cosa si mette sulle patatine nella "poutine" del Canada?|Formaggio e salsa di carne|Miele e cannella|Uova e pancetta|Aceto e menta
+Di che colore è il borsch, la zuppa dell'Est Europa?|Rosso scuro|Verde|Bianco|Giallo|Il colore viene dalla barbabietola.
+Quale spezia rossa è il segreto del goulash ungherese?|Paprika|Zafferano|Curcuma|Sommacco
+Di quale città è la ricetta dei famosi pastéis de Belém, i dolcetti alla crema?|Lisbona|Madrid|Rio de Janeiro|Barcellona|La ricetta originale è segreta e la conoscono pochissime persone.
+Che cosa si usa per cuocere il tradizionale haggis scozzese?|Uno stomaco di pecora|Una foglia di vite|Una zucca vuota|Un guscio di conchiglia
+Quale piatto francese di verdure dà il nome a un film della Pixar?|Ratatouille|Bouillabaisse|Vichyssoise|Quiche
+Che cosa c'è nella quiche lorraine, oltre a uova e panna?|Pancetta|Salmone|Spinaci|Funghi
+Con quale sciroppo si condiscono i pancake in Canada?|D'acero|Di menta|D'orzata|Di rose
+Di quale Paese è tipico il pane naan?|India|Grecia|Marocco|Svezia
+Che cosa sono i dim sum cinesi?|Tanti piccoli bocconi assortiti|Un'anatra intera|Un gelato fritto|Spaghetti in brodo
+Che cosa vuol dire tagliare le verdure "alla julienne"?|A bastoncini sottili|A cubetti|A rondelle|A spicchi grossi
+Quali sono le tre verdure del soffritto classico?|Cipolla, carota e sedano|Aglio, zucca e patate|Porro, rapa e finocchio|Peperone, zucchina e aglio
+Che cosa si "monta a neve"?|Gli albumi|I tuorli|Il burro|Il latte
+Come si cuoce un uovo in camicia?|In acqua, senza guscio|In forno, nel guscio|In padella, col burro|Alla brace, nel cartoccio
+Da che cosa si ricava la ricotta?|Dal siero del latte|Dalla panna acida|Dalla farina di riso|Dal burro fuso|Il nome vuol dire "cotta due volte".
+Con che cosa si fa il caramello?|Zucchero|Miele e uova|Cioccolato|Farina
+Che cosa vuol dire cucinare un piatto alla "flambé"?|Dargli fuoco con un liquore|Servirlo ghiacciato|Coprirlo di panna|Cuocerlo sottovuoto
+Che cosa si aggiunge alla besciamella per ottenere il tipico profumo?|Noce moscata|Origano|Cannella|Peperoncino
+Che cosa significa cuocere la pasta "risottandola"?|Finirla in padella col liquido|Bollirla due volte|Friggerla nell'olio|Condirla col riso
+Quale pasta ha un nome che vuol dire "piccoli vermi"?|Vermicelli|Farfalle|Conchiglie|Rigatoni
+Quale formato di pasta è legato, secondo la leggenda, agli ecclesiastici golosi?|Strozzapreti|Bucatini|Fusilli|Ditalini
+Quale frutto fresco, una volta essiccato, diventa la prugna secca?|La susina|Il fico|L'uva|L'albicocca
+Da quale pianta si ricava il cacao?|Un albero tropicale|Un'erba di montagna|Un'alga|Una radice|Le fave crescono dentro grandi frutti attaccati al tronco.
+Quale formaggio svizzero è famoso per i grandi buchi?|Emmental|Gruyère|Sbrinz|Raclette
+Quale formaggio francese si fa solo con latte di pecora ed è pieno di vene blu?|Roquefort|Brie|Camembert|Comté
+Che cosa dà il colore nero agli spaghetti "al nero"?|L'inchiostro di seppia|Le olive|Il carbone|I funghi
+Quale cuoco ha reso famosa nel mondo l'Osteria Francescana di Modena?|Massimo Bottura|Carlo Cracco|Antonino Cannavacciuolo|Bruno Barbieri
+Quale marchio di pneumatici assegna le stelle ai ristoranti?|Michelin|Pirelli|Goodyear|Bridgestone|La guida nacque nel 1900 per far viaggiare gli automobilisti, e consumare gomme.
+
+# sport
+Come si vince un incontro di sumo?|Buttando l'altro fuori dal cerchio|Restando fermi più a lungo|Con tre pugni a segno|Sollevando un peso|Si perde anche toccando terra con qualcosa che non sia la pianta dei piedi.
+Quanti giocatori ha in campo una squadra di hockey su ghiaccio, portiere compreso?|6|5|8|11
+Quanti giocatori ha in acqua una squadra di pallanuoto, portiere compreso?|7|5|6|9
+Quanti giocatori ha una squadra di beach volley?|2|3|4|6
+Quale di questi colori non c'è nei cerchi olimpici?|Viola|Verde|Giallo|Nero
+Qual è il motto delle Olimpiadi, tradotto dal latino?|Più veloce, più alto, più forte|Uno per tutti, tutti per uno|L'importante è partecipare|Vincere sempre, arrendersi mai|"Citius, Altius, Fortius". Dal 2021 si aggiunge "insieme".
+Chi fece rinascere le Olimpiadi alla fine dell'Ottocento?|Pierre de Coubertin|Jules Rimet|Henri Dunant|Gustave Eiffel
+In quale città si tennero le prime Olimpiadi moderne, nel 1896?|Atene|Parigi|Londra|Roma
+Quale città ospiterà le Olimpiadi estive del 2028?|Los Angeles|Brisbane|Madrid|Istanbul
+Quali sono le tre armi della scherma?|Fioretto, spada e sciabola|Lancia, spada e pugnale|Fioretto, katana e sciabola|Spada, stocco e scimitarra
+Con quale parola si indica la vittoria immediata nel judo?|Ippon|Strike|Banzai|Hajime
+Di che colore è la maglia del leader della classifica a punti al Tour de France?|Verde|Rosa|Azzurra|Arancione
+Di che colore è la maglia della classifica a punti al Giro d'Italia?|Ciclamino|Verde|Bianca|Gialla
+Che cosa riceve in premio chi vince la Parigi-Roubaix?|Una pietra del pavé|Una bici d'oro|Una botte di vino|Un cavallo|I ciclisti pedalano per chilometri su strade di sassi, spesso nel fango.
+Come si chiama nel golf una buca chiusa con un colpo in meno del previsto?|Birdie|Bogey|Par|Swing
+Quale trofeo del tennis è chiamato "l'insalatiera"?|Coppa Davis|Wimbledon|Roland Garros|US Open
+Quanto dura una ripresa di pugilato tra professionisti uomini?|3 minuti|1 minuto|5 minuti|10 minuti
+Quale di queste nazionali non gioca nel Sei Nazioni di rugby?|Germania|Galles|Irlanda|Italia
+Che cosa "vince" chi perde tutte le partite del Sei Nazioni di rugby?|Il cucchiaio di legno|La forchetta di ferro|Il pallone bucato|La maglia nera
+A che altezza da terra è il canestro del basket?|3,05 metri|2,60 metri|3,50 metri|2,85 metri
+Con quale squadra Michael Jordan vinse sei campionati NBA?|Chicago Bulls|New York Knicks|Boston Celtics|Miami Heat
+Quale squadra NBA di Los Angeles gioca in giallo e viola?|Lakers|Clippers|Warriors|Kings
+Qual è la gara più veloce dello sci alpino?|Discesa libera|Slalom speciale|Slalom gigante|Supergigante|Gli uomini superano spesso i 130 chilometri orari.
+Quali due sport si uniscono nel biathlon?|Sci di fondo e tiro|Nuoto e corsa|Pattinaggio e hockey|Salto e slittino
+In quale sport ci si lancia sul ghiaccio a pancia in giù, con la testa in avanti?|Skeleton|Slittino|Bob|Curling
+Qual è lo stile più lento del nuoto?|Rana|Dorso|Farfalla|Stile libero
+Che cosa si passano di mano gli atleti della staffetta?|Il testimone|La torcia|Il fazzoletto|La medaglia
+Quanti giri di piazza fanno i cavalli nel Palio di Siena?|3|1|5|7|Vince il cavallo che arriva primo, anche se ha perso il fantino.
+Quanti punti vale il centro esatto del bersaglio nelle freccette?|50|100|20|75
+Di che colore è la palla numero 8 del biliardo americano?|Nera|Bianca|Rossa|Verde
+Quanti giocatori sono in campo in tutto in una partita di padel?|4|2|6|8
+Quanti punti vale un touchdown nel football americano?|6|3|5|10
+Quale atleta italiano ha vinto l'oro olimpico nei 1500 stile libero a Rio 2016?|Gregorio Paltrinieri|Gabriele Detti|Filippo Magnini|Massimiliano Rosolino
+Quale gara di corsa supera barriere e una fossa piena d'acqua?|3000 siepi|400 ostacoli|10.000 metri|Corsa campestre
+In quale sport si sta in piedi su una tavola e si avanza con una pagaia?|SUP|Kitesurf|Bodyboard|Wakeboard
+Di che colore è la fascia della gomma morbida, la "soft", in Formula 1?|Rossa|Bianca|Gialla|Blu
+
+# serie
+Qual è il motto della famiglia Stark ne "Il trono di spade"?|L'inverno sta arrivando|Fuoco e sangue|Nostra è la furia|Sempre in alto
+Di che cosa è fatto il trono più conteso di Westeros?|Spade fuse|Ossa di drago|Oro massiccio|Ghiaccio
+Quanti draghi nascono dalle uova di Daenerys ne "Il trono di spade"?|3|1|2|5
+Come si chiama il bar dove si ritrovano gli amici di Friends?|Central Perk|MacLaren's|Bada Bing|Cheers
+Quale mestiere fa Ross in Friends?|Paleontologo|Cuoco|Attore|Dentista
+Quale canzone stonata canta sempre Phoebe in Friends?|Gatto rognoso|Topo felice|Cane pazzo|Gallina triste
+Quante volte bussa Sheldon in The Big Bang Theory prima di chiamare Penny?|3|1|2|5|Bussa e ripete il nome, tre volte di fila.
+Quale parola usa Sheldon di The Big Bang Theory dopo uno scherzo?|Bazinga|Bingo|Cowabunga|Eureka
+In quale città è ambientato Grey's Anatomy?|Seattle|Chicago|Boston|Miami
+Chi interpreta il dottor House?|Hugh Laurie|Patrick Dempsey|Noah Wyle|Eric Dane|È inglese, ma recitava con un perfetto accento americano.
+In quale via vivono le Desperate Housewives?|Wisteria Lane|Evergreen Terrace|Elm Street|Melrose Place
+Che cosa nasconde il tatuaggio del protagonista di Prison Break?|La mappa del carcere|Il nome del padre|Una ricetta|Un numero di conto
+Di che colore è il misterioso ombrello di "How I Met Your Mother"?|Giallo|Rosso|Nero|Verde
+A quale disastro sopravvivono i protagonisti di Lost?|Un incidente aereo|Un naufragio|Un terremoto|Una valanga
+Contro chi combattono i sopravvissuti di The Walking Dead?|Gli zombie|I vampiri|Gli alieni|I robot
+Quale attore interpreta Sherlock nella serie della BBC del 2010?|Benedict Cumberbatch|Hugh Grant|Colin Firth|Jude Law
+Quale materiale vende l'azienda della serie The Office?|Carta|Mobili|Scarpe|Vernici
+Quale poliziotto della fiction su Montalbano storpia tutti i cognomi?|Catarella|Fazio|Augello|Galluzzo
+Di quale piatto della cameriera Adelina è golosissimo Montalbano?|Gli arancini|I tortellini|La polenta|Il risotto
+Con quale mezzo si sposta di solito don Matteo?|La bicicletta|La Vespa|Il cavallo|Il motorino
+Chi interpreta il maresciallo Cecchini in Don Matteo?|Nino Frassica|Flavio Insinna|Simone Montedoro|Lino Banfi
+In quale città umbra era ambientato Don Matteo prima di spostarsi a Spoleto?|Gubbio|Assisi|Orvieto|Todi
+In quale quartiere di Roma vivono I Cesaroni?|Garbatella|Trastevere|Parioli|Testaccio
+Di che razza è il commissario Rex?|Pastore tedesco|Labrador|Dobermann|Rottweiler
+Che cosa ruba sempre da mangiare il commissario Rex?|Panini con i wurstel|Pizze margherita|Gelati al cioccolato|Polli arrosto
+In quale città lavora l'ispettore Coliandro?|Bologna|Milano|Palermo|Genova
+Chi è il protagonista di Happy Days con il giubbotto di pelle?|Fonzie|Richie|Potsie|Ralph
+Di quale popolo è Spock di Star Trek, quello con le orecchie a punta?|Vulcaniani|Klingon|Marziani|Borg
+Come si chiama l'astronave del capitano Kirk?|Enterprise|Discovery|Galactica|Millennium Falcon
+Con che cosa fa le magie Samantha, la strega della serie "Vita da strega"?|Muovendo il naso|Con una bacchetta|Schioccando le dita|Con un anello
+Quale famiglia vive ne "La casa nella prateria"?|Gli Ingalls|I Robinson|I Bradford|I Walton
+Come si chiama la mamma di Rory in "Una mamma per amica"?|Lorelai|Emily|Sookie|Paris|Anche Rory in realtà si chiama Lorelai, come lei.
+Che cos'è Sabrina, la ragazza della serie con il gatto parlante Salem?|Una strega|Una fata|Una vampira|Una sirena
+Di che cosa va a caccia Buffy?|Vampiri|Fantasmi|Alieni|Draghi
+Chi interpreta il commissario Cattani nella Piovra?|Michele Placido|Vittorio Mezzogiorno|Raoul Bova|Remo Girone
+
+# spettacolo
+Quale premio va al miglior film del Festival di Cannes?|Palma d'oro|Leone d'oro|Orso d'oro|Globo d'oro
+Quale premio va al miglior film della Mostra di Venezia?|Leone d'oro|Palma d'oro|Orso d'oro|Conchiglia d'oro
+In quale città si assegna l'Orso d'oro?|Berlino|Vienna|Praga|Oslo
+Come si chiama il premio più importante del cinema italiano?|David di Donatello|Nastro azzurro|Mosè di Michelangelo|Perseo d'oro
+Come andò Roberto Benigni a prendere l'Oscar nel 1999?|In piedi sulle poltrone|In bicicletta|Con una capriola|Camminando all'indietro|A chiamarlo sul palco fu Sophia Loren, gridando "Robertooo!".
+Quale colore porta sfortuna in teatro, secondo gli attori italiani?|Viola|Verde|Giallo|Nero|Era il colore della Quaresima, quando gli spettacoli erano vietati e gli attori non lavoravano.
+In quale via di New York si trovano i musical più famosi?|Broadway|Wall Street|Fifth Avenue|Sunset Boulevard
+Chi scrisse la commedia "Arlecchino servitore di due padroni"?|Carlo Goldoni|Dario Fo|Vittorio Alfieri|Eduardo De Filippo
+Di quale città è la maschera di Pulcinella?|Napoli|Bergamo|Venezia|Bologna
+Com'è il vestito di Arlecchino?|A toppe colorate|Tutto bianco|Rosso e nero a righe|Tutto dorato
+Quale autore italiano di teatro vinse il Nobel nel 1997?|Dario Fo|Eduardo De Filippo|Luigi Pirandello|Giorgio Strehler
+Chi ha composto le musiche del musical "Notre-Dame de Paris"?|Riccardo Cocciante|Lucio Dalla|Claudio Baglioni|Renato Zero
+Quali fratelli francesi fecero la prima proiezione di cinema a pagamento, nel 1895?|Lumière|Montgolfier|Méliès|Pathé
+In quale città si trovano gli studi di Cinecittà?|Roma|Milano|Torino|Napoli
+Chi ha diretto "Ladri di biciclette"?|Vittorio De Sica|Roberto Rossellini|Luchino Visconti|Pietro Germi
+In quale città di mare è ambientato "Amarcord" di Fellini?|Rimini|Viareggio|Ostia|Pescara|È la città dove Fellini era nato. Il titolo vuol dire "mi ricordo".
+Su quale moto girano la città Audrey Hepburn e Gregory Peck in "Vacanze romane"?|Una Vespa|Una Guzzi|Una Ducati|Una Gilera
+In quale film gli amici si divertono con la "supercazzola"?|Amici miei|I soliti ignoti|Il sorpasso|Febbre da cavallo
+Quale attore era il conte Mascetti di "Amici miei"?|Ugo Tognazzi|Gastone Moschin|Philippe Noiret|Adolfo Celi
+Che cosa si infila in tasca Totò in "Miseria e nobiltà"?|Gli spaghetti|Il pollo|Le posate d'argento|I pasticcini
+Quale film di Gabriele Salvatores vinse l'Oscar con i soldati su un'isola greca?|Mediterraneo|Marrakech Express|Nirvana|Puerto Escondido
+Qual era il vero nome di Bud Spencer?|Carlo Pedersoli|Mario Girotti|Giuliano Gemma|Franco Nero|Era un campione di nuoto: primo italiano sotto il minuto nei 100 stile libero.
+Di che colore è la dune buggy contesa in "...altrimenti ci arrabbiamo!"?|Rossa con la capotta gialla|Blu con le strisce bianche|Verde militare|Tutta nera
+Quale coppia comica era formata da uno magro e uno grasso con la bombetta?|Stanlio e Ollio|Gianni e Pinotto|Franco e Ciccio|Ric e Gian
+Quale attore del muto aveva bombetta, baffetti e bastone di bambù?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Oliver Hardy
+Come si chiama il mondo degli alieni blu di Avatar?|Pandora|Tatooine|Arrakis|Krypton
+Quale pillola sceglie Neo in Matrix per scoprire la verità?|Rossa|Blu|Verde|Bianca
+Chi ha vinto l'Oscar per il film "Joker" del 2019?|Joaquin Phoenix|Heath Ledger|Jared Leto|Jack Nicholson
+Quale animale fa paura ai bagnanti nel film di Spielberg del 1975?|Uno squalo|Un'orca|Un coccodrillo|Una piovra
+Chi interpreta il pilota Maverick in Top Gun?|Tom Cruise|Val Kilmer|Tom Hanks|Mel Gibson|È tornato nello stesso ruolo nel 2022, 36 anni dopo.
+Quale lavoro fa Peter Parker, oltre a essere Spider-Man, nei fumetti?|Il fotografo|Il pompiere|Il tassista|Il pasticcere
+Di quale metallo immaginario è fatto lo scudo di Capitan America?|Vibranio|Kryptonite|Mithril|Beskar
+Quale film di Christopher Nolan parla di sogni dentro altri sogni?|Inception|Interstellar|Tenet|Dunkirk
+Che cosa si chiude davanti al palco alla fine di uno spettacolo?|Il sipario|La quinta|Il copione|La platea
+Come si chiama chi legge le battute agli attori che le dimenticano?|Suggeritore|Regista|Figurante|Macchinista
+Quale duo palermitano ha fatto "Nati stanchi" e "L'ora legale"?|Ficarra e Picone|Pio e Amedeo|Toti e Totino|Lillo e Greg
+Quale attrice canta "Tanti auguri, signor presidente" a Kennedy nel 1962?|Marilyn Monroe|Audrey Hepburn|Grace Kelly|Doris Day
+Quale attrice di Hollywood diventò principessa di Monaco?|Grace Kelly|Ingrid Bergman|Rita Hayworth|Ava Gardner
+Con quale strumento si dà il via a una scena, scrivendoci sopra il numero?|Il ciak|Il megafono|Il campanello|Il metronomo
+Che cosa fa la controfigura di un attore?|Gira le scene pericolose|Scrive i dialoghi|Prepara i costumi|Sceglie le musiche

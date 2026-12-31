@@ -8,11 +8,13 @@ import {voidue} from './testi.js';
 // Le categorie, a gruppi come si vedono nella schermata iniziale
 const piene=new Set([...domande.map(d=>d[0]),'matematica','bandiere','musica','frasi','disegni','rebus','immagini','marchi','mano','voidue','giochi']);
 export const GRUPPI=[
- ['Sapere',[['storia','Storia'],['geografia','Geografia'],['scienza','Scienza'],['cultura','Cultura'],['matematica','Matematica'],['tecnologia','Tecnologia'],['bandiere','Bandiere'],['animali','Animali'],['corpo','Corpo umano'],['italiano','Parole e italiano'],['inglese','Inglese facile'],['verofalso','Vero o falso']]],
- ['Spettacolo',[['musica','Musica'],['spettacolo','Cinema e spettacolo'],['cartoni','Cartoni e fiabe'],['serie','Serie tv'],['programmitv','Programmi tv'],['frasi','Film: frasi'],['disegni','Film: disegni'],['rebus','Film: rebus']]],
- ['Personaggi e notizie',[['notizie','Notizie nuove'],['incredibili','Notizie incredibili'],['gossip','Gossip'],['gossipsardo','Gossip sardo'],['frasistoriche','Frasi storiche'],['sport','Sport'],['sportivi','Quale sportivo?']]],
+ ['Sapere',[['storia','Storia'],['scienza','Scienza'],['cultura','Cultura'],['arte','Arte e monumenti'],['libri','Libri e fumetti'],['miti','Miti e leggende'],['invenzioni','Invenzioni'],['tecnologia','Tecnologia'],['matematica','Matematica'],['italiano','Parole e italiano'],['inglese','Inglese facile'],['verofalso','Vero o falso']]],
+ ['Mondo e natura',[['geografia','Geografia'],['bandiere','Bandiere'],['viaggi','Viaggi e usanze'],['animali','Animali'],['natura','Natura e piante'],['spazio','Spazio'],['corpo','Corpo umano']]],
+ ['Spettacolo',[['musica','Musica'],['spettacolo','Cinema e spettacolo'],['anni8090','Anni 80 e 90'],['cartoni','Cartoni e fiabe'],['serie','Serie tv'],['programmitv','Programmi tv'],['frasi','Film: frasi'],['disegni','Film: disegni'],['rebus','Film: rebus']]],
+ ['Sport e notizie',[['calcio','Calcio'],['sport','Sport'],['sportivi','Quale sportivo?'],['notizie','Notizie nuove'],['incredibili','Notizie incredibili'],['frasistoriche','Frasi storiche'],['gossip','Gossip'],['gossipsardo','Gossip sardo']]],
  ['Roba da ragazzi',[['creator','Youtuber e TikTok'],['videogiochi','Videogiochi'],['anime','Anime e mode'],['slang','Parole da ragazzi']]],
- ['Per giocare',[['rompicapo','Rompicapo'],['cucina','Cibo e cucina'],['motori','Motori'],['immagini','Immagini'],['marchi','Loghi e marchi'],['proverbi','Proverbi'],['sardegna','Sardegna'],['giochi','Mini giochi'],['mano','Disegno col dito'],['voidue','Voi']]]].map(([g,L])=>[g,L.filter(c=>piene.has(c[0]))]);
+ ['Vita di tutti i giorni',[['sardegna','Sardegna'],['cucina','Cibo e cucina'],['feste','Feste e tradizioni'],['casa','Casa e cantiere'],['motori','Motori'],['proverbi','Proverbi']]],
+ ['Per giocare',[['rompicapo','Rompicapo'],['immagini','Immagini'],['marchi','Loghi e marchi'],['giochi','Mini giochi'],['mano','Disegno col dito'],['voidue','Voi']]]].map(([g,L])=>[g,L.filter(c=>piene.has(c[0]))]);
 export const CATEGORIE=GRUPPI.flatMap(g=>g[1]);
 export const SPECIALI=['voidue','mano','giochi']; // non sono domande normali: hanno regole loro
 export const NOME=Object.fromEntries(CATEGORIE);

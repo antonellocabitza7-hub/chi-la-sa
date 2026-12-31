@@ -1,0 +1,418 @@
+# tecnologia
+Che cosa vuol dire la sigla IA, di cui parlano tutti?|Intelligenza artificiale|Informazione automatica|Internet avanzato|Interfaccia attiva|In inglese le lettere sono al contrario: AI
+A che cosa serve il router di casa?|A distribuire internet|A raffreddare il computer|A ricaricare i telefoni|A stampare senza cavo
+Che cosa significa la sigla CPU, dentro un computer?|Central Processing Unit|Computer Power Unit|Control Program Utility|Core Printing Unit|È il processore
+Che cosa ha di particolare la memoria RAM di un computer?|Si svuota quando lo spegni|Si può solo leggere|Sta solo sulle chiavette|Conserva le foto per sempre
+Che cosa fa una lampadina LED meglio di una vecchia a filamento?|Consuma meno corrente|Scalda di più la stanza|Funziona senza corrente|Pesa molto di più
+Che cosa vogliono dire le lettere QR di QR code?|Quick Response|Quality Reader|Quiz Result|Question Reply|"Risposta rapida": si legge in un attimo
+A che cosa serve il linguaggio HTML?|A creare pagine web|A comprimere le foto|A proteggere le password|A montare i video
+Che cosa indica la sigla URL?|L'indirizzo di una pagina web|La velocità di internet|La memoria del telefono|Il tipo di stampante
+Che cosa è un codice OTP, quello che manda la banca?|Una password usa e getta|Il numero della carta|Il codice fiscale|Il nome utente|One Time Password. Non va mai detto a nessuno
+Come si chiama la schedina che dà il numero al telefono?|SIM|RAM|GPS|USB
+Un file che finisce in .mp3 di solito contiene…|musica|una foto|un foglio di calcolo|un programma
+Un file che finisce in .jpg di solito contiene…|una foto|una canzone|una tabella|un testo da stampare
+Che cosa contiene un file che finisce in .zip?|File compressi|Solo video|Solo virus|Pagine web|"Zip" in inglese è la cerniera lampo
+Quale tasto si usa insieme a Ctrl per cercare una parola nella pagina?|F|Q|H|K|F come "find", trovare
+Quale tasto si usa insieme a Ctrl per stampare?|P|S|I|M
+Quale tasto ricarica la pagina nei browser per Windows?|F5|F1|F9|F12
+Come si chiama il tasto che blocca le lettere maiuscole?|Caps Lock|Backspace|Print Screen|Page Up
+Come si chiama la disposizione classica delle lettere sulla tastiera?|QWERTY|ABCDEF|ZXCVBN|ASDFGH|Sono le prime sei lettere in alto a sinistra
+Chi ha fondato Google insieme a Larry Page?|Sergey Brin|Paul Allen|Steve Wozniak|Tim Cook|Erano due studenti dell'università di Stanford
+Da che cosa viene il nome Google?|Da un numero enorme|Da un cane|Da una via|Da un gelato|Il googol è un 1 seguito da cento zeri
+Chi guidò la Apple dopo Steve Jobs, dal 2011?|Tim Cook|Bill Gates|Jeff Bezos|Larry Page
+Chi ha creato Linux nel 1991?|Linus Torvalds|Steve Ballmer|Alan Turing|Tim Berners-Lee|Era uno studente finlandese
+Quale animale è la mascotte di Linux?|Un pinguino|Una volpe|Un gufo|Un panda|Si chiama Tux
+Di che colore è il robottino simbolo di Android?|Verde|Rosso|Giallo|Viola
+Quale azienda sviluppa il sistema Android?|Google|Nokia|Apple|Amazon
+Da quale lingua viene "wiki", la parola dentro Wikipedia?|Hawaiano|Latino|Svedese|Swahili|"Wiki wiki" vuol dire "veloce"
+In che anno è nata Wikipedia?|2001|1991|2010|2015
+Che cosa c'è nel simbolo di Telegram?|Un aeroplanino di carta|Una busta da lettere|Un piccione viaggiatore|Una cornetta
+Che cosa c'è nel simbolo di Snapchat?|Un fantasmino|Una saetta|Una scimmia|Un occhio
+Che cosa faceva Netflix quando è nata, negli anni '90?|Noleggiava DVD per posta|Vendeva televisori|Stampava fumetti|Gestiva cinema
+Quale codice usa solo punti e linee?|Morse|Braille|Binario|Fiscale
+Quale scrittura leggono con le dita le persone cieche?|Braille|Morse|Gotica|Cuneiforme|Louis Braille la inventò da ragazzo
+Quale matematico inglese aiutò a decifrare i messaggi della macchina Enigma?|Alan Turing|Isaac Newton|Stephen Hawking|Charles Babbage
+Nel 1947 dei tecnici trovarono in un computer un "bug" vero. Che insetto era?|Una falena|Una formica|Una vespa|Un grillo|"Bug" vuol dire insetto: lo incollarono sul registro
+Quale campione di scacchi perse contro il computer Deep Blue nel 1997?|Garry Kasparov|Bobby Fischer|Magnus Carlsen|Anatolij Karpov
+Nel nome del computer Commodore 64, che cosa indica il 64?|I kilobyte di memoria|L'anno di uscita|Il peso in etti|Il numero dei tasti|Una sola foto di oggi non ci starebbe dentro
+In che anno fu mandata la prima email tra due computer in rete?|1971|1951|1989|1999|Fu Ray Tomlinson a scegliere la @ per gli indirizzi
+Quale marca fece la prima telefonata da un cellulare portatile, nel 1973?|Motorola|Nokia|Samsung|Siemens|Il telefono pesava più di un chilo
+Quale telefono amato dai manager aveva una piccola tastiera vera?|BlackBerry|iPhone|Galaxy|Pixel|Il nome vuol dire "mora", il frutto
+Su che cosa si registravano i film dalla TV negli anni '80?|Videocassette|DVD|Chiavette|Floppy disk
+In che anno cominciarono i programmi regolari della Rai in televisione?|1954|1934|1968|1977|Il 3 gennaio, in bianco e nero
+In che anno la Rai passò ufficialmente alla TV a colori?|1977|1954|1965|1990
+Come si chiamano i puntini che formano un'immagine digitale?|Pixel|Byte|Atomi|Chip
+Che cosa vuol dire fare un backup?|Fare una copia di sicurezza|Cancellare tutto|Cambiare password|Spegnere il computer
+Dove stanno davvero le foto salvate "nel cloud"?|Su computer lontani|Sulle nuvole|Sui satelliti|Nella SIM|Sono i server, in edifici grandi come capannoni
+Prima della posta indesiderata, Spam era il nome di…|una carne in scatola|un cane|una nave|un detersivo
+Che cosa sono i cookie dei siti internet?|File che si ricordano di te|Giochi gratuiti|Virus pericolosi|Video pubblicitari
+Che cosa devi dimostrare quando risolvi un CAPTCHA?|Di non essere un robot|Di avere 18 anni|Di aver pagato|Di essere italiano
+Come si chiama il passaggio di un file dal tuo computer a internet?|Upload|Download|Reset|Login
+In quale Paese sono nate le emoji sui telefoni?|Giappone|Stati Uniti|Francia|Finlandia|Negli anni '90; in giapponese "e" è immagine e "moji" lettera
+Quale simbolo si mette davanti a un hashtag?|#|@|&|%
+Come costruisce gli oggetti una stampante 3D?|Uno strato sopra l'altro|Scavando un blocco|Soffiando il vetro|Piegando la carta
+Come si chiama il sistema europeo di navigazione satellitare?|Galileo|Colombo|Leonardo|Copernico
+In quale stato americano si trova la Silicon Valley?|California|Texas|Florida|Alaska
+Di quale materiale sono fatte quasi tutte le celle dei pannelli solari?|Silicio|Oro|Plastica|Alluminio
+Che cosa si paga in bolletta con i kilowattora?|L'energia consumata|La lunghezza dei cavi|Il numero delle prese|La velocità della corrente
+Quale interruttore di casa ti protegge se prendi la scossa?|Il salvavita|Il dimmer|Il citofono|Il timer|Il suo nome tecnico è interruttore differenziale
+Come scalda la pentola un piano cottura a induzione?|Con un campo magnetico|Con una fiamma nascosta|Con il vapore|Con la luce del Sole|Per questo ci vogliono pentole con il fondo di ferro o acciaio adatto
+Che cosa viaggia dentro un cavo di fibra ottica?|Luce|Acqua|Aria|Gas
+Quale presa devono avere i telefoni nuovi venduti nell'Unione europea dal 2025?|USB-C|HDMI|Lightning|Micro USB
+Che cosa fa la "modalità aereo" del telefono?|Spegne le connessioni|Mostra i voli|Alza il volume|Accende la torcia
+Che cosa usano quasi tutte le cuffie senza fili per parlare col telefono?|Bluetooth|GPS|Infrarossi|Fibra ottica
+Perché lo schermo del telefono non sente un normale guanto di lana?|La lana non conduce corrente|È troppo freddo|È troppo leggero|La lana è scura
+Con quale sigla si chiama l'identità digitale usata dagli italiani dal 2016?|SPID|IBAN|ISEE|IMU
+Per che cosa sta la sigla PEC?|Posta Elettronica Certificata|Pagamento Elettronico Comunale|Programma Europeo Computer|Pratica Edilizia Completa
+Di quale Paese sono i siti che finiscono in .ch?|Svizzera|Cina|Cile|Croazia|Viene dal latino Confoederatio Helvetica
+Di quale Paese sono i siti che finiscono in .de?|Germania|Danimarca|Dominica|Belgio
+Quale pulsante comparve per la prima volta con Windows 95?|Start|Like|Play|Home
+Quali cifre usa il codice binario dei computer?|0 e 1|1 e 2|0 e 9|Da 0 a 9
+Quanti gigabyte ci sono circa in un terabyte?|Mille|Dieci|Cento|Un milione
+Come si chiama la richiesta che si scrive a un'intelligenza artificiale?|Prompt|Pixel|Plugin|Podcast
+Come si chiama un video finto in cui l'IA mette la faccia di un altro?|Deepfake|Streaming|Podcast|Screenshot
+Che cosa si ottiene facendo uno screenshot?|Una foto dello schermo|Un video in diretta|Una pagina stampata|Un suono
+Quale elettrodomestico gira per casa e pulisce i pavimenti da solo?|Il robot aspirapolvere|Il deumidificatore|Il termostato|La friggitrice ad aria
+Come cuoce i cibi la friggitrice ad aria?|Con aria caldissima che gira|Con olio sotto pressione|Con le microonde|Con il vapore freddo
+Che cosa misura il contachilometri di un'auto?|La strada percorsa|I giri del motore|Il carburante|La temperatura|La velocità la segna il tachimetro
+Quale oggetto animato dava consigli dentro Word, alla fine degli anni '90?|Una graffetta|Una matita|Un libro|Una lampadina|Si chiamava Clippy e faceva arrabbiare tutti
+Quale oggetto del passato è ancora il disegnino del tasto "Salva"?|Il floppy disk|La cassaforte|La videocassetta|Il compact disc
+Quale programma Microsoft si usa per fare le presentazioni?|PowerPoint|Excel|Outlook|Paint
+Qual è il browser che si trova già dentro gli iPhone?|Safari|Chrome|Firefox|Edge
+Che cosa chiede chi ti blocca i file con un "ransomware"?|Un riscatto|Una firma|Un'amicizia|Una foto|"Ransom" in inglese è il riscatto
+Quale di queste password è la più sicura?|Luna7!treno-Bue|123456789|password|antonio1980|Lunga, con simboli, e diversa per ogni sito
+Qual è il tasto più lungo della tastiera?|La barra spaziatrice|Invio|Il tasto delle maiuscole|Canc
+Che cosa vuol dire guardare un film "in streaming"?|Vederlo mentre arriva da internet|Vederlo in 3D|Vederlo senza audio|Registrarlo su un disco
+Perché il mouse del computer si chiama così?|Assomiglia a un topo|Rosicchia i dati|Lo inventò il signor Mouse|Fa un verso stridulo|La coda era il filo
+Quale di queste intelligenze artificiali è di Google?|Gemini|Copilot|ChatGPT|Claude
+In quale gioco un'IA di Google batté il campione coreano Lee Sedol nel 2016?|Il go|Gli scacchi|La dama|Il poker|Si pensava che ci volessero ancora molti anni
+Con quale lettera Windows indica di solito il disco principale?|C|A|D|W|A e B erano riservate ai floppy disk
+Quale azienda produce i processori Core i5 e Core i7?|Intel|Apple|Nokia|Sony
+Quanti volt ha una normale pila stilo usa e getta?|1,5|5|12|230
+Come si chiama la pila più sottile della stilo, segnata AAA?|Ministilo|Mezza torcia|Torcia|Bottone
+Che cosa indica la sigla mAh sulla batteria del telefono?|La capacità|Il peso|La marca|La temperatura|Più è alta, più dura la carica
+Qual è la classe migliore nelle nuove etichette energetiche degli elettrodomestici?|A|A+++|G|Z|Dal 2021 i "più" sono spariti: si va dalla A alla G
+Quanti kilowatt ha di solito il contatore di una casa italiana?|3|30|100|0,3
+# corpo
+Quale osso si muove quando mastichiamo?|Mandibola|Sterno|Scapola|Bacino
+Qual è il muscolo più grande del corpo?|Il grande gluteo|Il bicipite|Il cuore|La lingua|Serve a stare in piedi e a salire le scale
+Dove si trova il muscolo sartorio, il più lungo del corpo?|Nella coscia|Nella schiena|Nel braccio|Nel collo
+Dove si trova la scapola?|Dietro la spalla|Sotto il ginocchio|Nel polso|Nel piede
+Dove si trova il coccige?|In fondo alla schiena|Dietro l'orecchio|Nel gomito|Sotto la lingua|È quel che resta della coda dei nostri antenati
+Dove si trova il malleolo?|Nella caviglia|Nel polso|Nel collo|Nel gomito
+Dove si trova il pomo d'Adamo?|Nel collo|Nel petto|Nella pancia|Nella guancia
+In quale parte del corpo stanno il martello, l'incudine e la staffa?|Nell'orecchio|Nel ginocchio|Nel piede|Nel naso
+Quale membrana dell'orecchio vibra quando arriva un suono?|Timpano|Retina|Pleura|Cornea
+Come si chiama la parte trasparente davanti all'occhio?|Cornea|Retina|Palpebra|Timpano|È dove si appoggiano le lenti a contatto
+Quale parte in fondo all'occhio riceve le immagini?|Retina|Cornea|Iride|Ciglia|L'immagine arriva capovolta: la raddrizza il cervello
+Quante volte al minuto sbattiamo di solito le palpebre?|Circa 15|Circa 2|Circa 60|Circa 120|Davanti a uno schermo molto meno: per questo gli occhi bruciano
+Dove si trovano quasi tutte le papille gustative?|Sulla lingua|Nel naso|Sulle labbra|Nello stomaco
+Il piccante non è un vero gusto. Che cosa sentiamo in realtà?|Calore e dolore|Un odore|Troppo sale|Troppo zucchero|Il peperoncino attiva i sensori del calore
+A che cosa servono i denti incisivi?|A tagliare|A macinare|A strappare|A gustare
+Quali denti servono a macinare il cibo?|Molari|Canini|Incisivi|Zanne
+Quanti sono al massimo di solito i denti del giudizio?|Quattro|Due|Sei|Otto|A qualcuno non spuntano mai
+Come si chiama il buco fatto dai batteri in un dente?|Carie|Afta|Tartaro|Orzaiolo
+Quale ghiandola del collo ha la forma di una farfalla?|Tiroide|Pancreas|Milza|Ipofisi
+Quale organo sta a sinistra, sotto le costole, vicino allo stomaco?|Milza|Fegato|Appendice|Vescica
+Qual è l'organo interno più pesante?|Fegato|Milza|Rene|Stomaco|Pesa circa un chilo e mezzo
+Quale organo raccoglie la pipì?|Vescica|Milza|Stomaco|Pancreas
+Dove viene conservata la bile prima di essere usata?|Nella cistifellea|Nella milza|Nella vescica|Nei polmoni|È chiamata anche colecisti
+In quale parte dell'intestino si trova l'appendice?|All'inizio del crasso|A metà del tenue|Vicino allo stomaco|Subito dopo la bocca
+Dove si formano i globuli rossi in un adulto?|Nel midollo osseo|Nel cuore|Nei polmoni|Nello stomaco
+Quale metallo contiene l'emoglobina del sangue?|Ferro|Rame|Oro|Piombo|È lei che dà al sangue il colore rosso
+Da che cosa nasce il "tum tum" del cuore?|Dalle valvole che si chiudono|Dal cuore contro le costole|Dal sangue che bolle|Dall'aria nei polmoni
+Come si chiamano i vasi che riportano il sangue al cuore?|Vene|Arterie|Nervi|Tendini
+Come si chiamano i vasi sanguigni più sottili?|Capillari|Arterie|Tendini|Bronchi
+Chi ha il gruppo sanguigno AB positivo, da chi può ricevere globuli rossi?|Da tutti|Da nessuno|Solo da AB|Solo da 0
+Qual è il nervo più lungo e più grosso del corpo?|Sciatico|Ottico|Facciale|Ulnare|Va dal fondo della schiena fino al piede
+Perché un colpo al gomito dà una specie di scossa?|Si schiaccia un nervo|Si muove l'osso|Si ferma il sangue|Si gonfia il muscolo|È il nervo ulnare, che lì passa sotto la pelle
+Quale parte del cervello coordina equilibrio e movimenti?|Cervelletto|Ippocampo|Ipofisi|Ipotalamo
+Quale parte del cervello comanda la mano destra?|La metà sinistra|La metà destra|Il centro|Il cervelletto
+Quanto pesa circa il cervello di un adulto?|Un chilo e 400 grammi|400 grammi|3 chili|5 chili|Consuma circa un quinto della nostra energia
+In quale parte del corpo sta il senso dell'equilibrio?|Nell'orecchio|Nel naso|Nei piedi|Nel ginocchio
+A quale oggetto assomiglia la forma del DNA?|A una scala a chiocciola|A una ruota|A una piramide|A una stella
+Quali cromosomi ha di solito un maschio?|XY|XX|YY|XZ
+Che cosa hanno di diverso anche due gemelli identici?|Le impronte digitali|Il colore degli occhi|Il gruppo sanguigno|Il sesso
+Come si chiama lo strato più esterno della pelle?|Epidermide|Derma|Mucosa|Smalto
+Che cosa è un livido?|Sangue uscito sotto la pelle|Un osso rotto|Un muscolo gonfio|Pelle bruciata
+Come si chiama la contrazione improvvisa e dolorosa di un muscolo?|Crampo|Frattura|Tosse|Livido
+Come si chiama la rottura di un osso?|Frattura|Lussazione|Distorsione|Contusione
+Come si chiama quando un osso esce dalla sua articolazione?|Lussazione|Frattura|Contrattura|Ernia
+Quali raggi si usano per fare una radiografia?|Raggi X|Raggi laser|Raggi solari|Raggi infrarossi
+Quale esame usa gli ultrasuoni, per esempio per vedere il bimbo nella pancia?|Ecografia|Radiografia|Gastroscopia|Elettrocardiogramma
+Con quale strumento si misura la pressione del sangue?|Sfigmomanometro|Stetoscopio|Otoscopio|Bilancia
+Quale strumento usa il medico per ascoltare cuore e polmoni?|Stetoscopio|Microscopio|Telescopio|Periscopio
+Come si chiama il medico che si occupa del cervello e dei nervi?|Neurologo|Nefrologo|Urologo|Pneumologo
+Come si chiama il medico dei polmoni?|Pneumologo|Cardiologo|Dermatologo|Neurologo
+Chi mette l'apparecchio per raddrizzare i denti?|Ortodontista|Ortopedico|Ottico|Oculista
+Chi si occupa di calli e unghie incarnite dei piedi?|Podologo|Pediatra|Logopedista|Otorino|Il pediatra invece cura i bambini
+Contro che cosa non funzionano gli antibiotici?|I virus|I batteri della gola|I batteri dei denti|I batteri della pelle|Quindi non curano raffreddore e influenza
+Come chiamano i medici la malattia degli "orecchioni"?|Parotite|Otite|Morbillo|Rosolia
+Quale malattia è chiamata anche "tosse asinina"?|Pertosse|Asma|Bronchite|Raffreddore
+Quale minerale manca spesso a chi è anemico?|Ferro|Calcio|Fluoro|Sodio
+Quale vitamina ricava il corpo dal colore arancione delle carote?|Vitamina A|Vitamina D|Vitamina K|Vitamina B12
+Quale sostanza non può mangiare chi è celiaco?|Glutine|Lattosio|Sale|Caffeina|Si trova in grano, orzo e segale
+Quale zucchero del latte dà fastidio a chi è intollerante?|Lattosio|Fruttosio|Glucosio|Amido
+Quanta saliva produciamo circa in un giorno?|Un litro|Un cucchiaio|Mezzo bicchiere|Dieci litri
+Quanti respiri fa in un minuto un adulto a riposo?|Circa 15|Circa 3|Circa 45|Circa 80
+Come si chiama la zona morbida sulla testa dei neonati?|Fontanella|Fossetta|Cervicale|Tonsilla|Si chiude da sola, di solito entro i due anni
+Quante ossa ci sono in una mano?|27|14|10|52|Mani e piedi insieme hanno più di metà delle ossa del corpo
+Come si chiama il dito tra il medio e il mignolo?|Anulare|Indice|Pollice|Alluce
+Come si chiama il dito più grosso del piede?|Alluce|Pollice|Tallone|Anulare
+Quanto crescono circa i capelli in un mese?|Un centimetro|Un millimetro|Cinque centimetri|Dieci centimetri
+Quanti capelli abbiamo circa in testa?|Centomila|Mille|Diecimila|Dieci milioni|È normale perderne qualche decina al giorno
+Quali unghie crescono più in fretta?|Quelle delle mani|Quelle dei piedi|Crescono tutte uguali|Quella del mignolo del piede
+In quale fase del sonno facciamo i sogni più intensi?|REM|RAM|ZEN|BIO|Gli occhi si muovono velocissimi sotto le palpebre
+Quante ore dovrebbe dormire per notte un bambino di 10 anni?|Da 9 a 11|Da 5 a 6|Da 6 a 7|Da 14 a 16
+Quale apparecchio dà la scossa per far ripartire il ritmo del cuore?|Defibrillatore|Ventilatore|Respiratore|Termometro|In molte piazze è in una cassetta con scritto DAE
+Quale di queste canzoni ha il ritmo giusto per il massaggio cardiaco?|Stayin' Alive|Imagine|Let It Be|Hey Jude|Va a circa 103 colpi al minuto: ne servono da 100 a 120
+Come si chiama la manovra per liberare chi sta soffocando con un boccone?|Heimlich|Kneipp|Pavlov|Montessori
+Perché non riusciamo a farci il solletico da soli?|Il cervello se lo aspetta|Le mani sono fredde|La pelle è troppo dura|Ci vuole più forza
+Perché diventiamo rossi quando ci vergogniamo?|Arriva più sangue al viso|La pelle si asciuga|Sale la febbre|Si ferma il cuore
+Perché tremiamo quando fa freddo?|I muscoli producono calore|Le ossa si restringono|Il sangue si ferma|Il cuore rallenta
+Come si chiama il brontolio della pancia vuota?|Borborigmo|Singulto|Acufene|Rantolo
+Di quale medico greco è il giuramento che fanno i dottori?|Ippocrate|Socrate|Archimede|Pitagora
+In quale Paese fu fatto il primo trapianto di cuore tra uomini, nel 1967?|Sudafrica|Stati Uniti|Italia|Giappone|Lo fece il chirurgo Christiaan Barnard a Città del Capo
+Dove si trovano le tonsille?|In gola|Nella pancia|Sotto le ascelle|Nel ginocchio
+Quale osso del collo non è attaccato a nessun altro osso?|Ioide|Atlante|Clavicola|Sfenoide|Sta sopra la laringe e regge la lingua
+# inglese
+Se in America ordini una pizza "pepperoni", che cosa trovi sopra?|Salame piccante|Peperoni gialli|Peperoncini verdi|Pomodorini
+Che cosa vuol dire "fabric", che non è fabbrica?|Tessuto|Fabbro|Officina|Negozio
+Che cosa vuol dire "to attend a school"?|Frequentare una scuola|Aspettare la scuola|Costruire una scuola|Lasciare una scuola
+Che cosa vuol dire "stranger", che non è straniero?|Sconosciuto|Strano|Turista|Nemico
+Che cosa vuol dire "sympathetic", che non è simpatico?|Comprensivo|Divertente|Antipatico|Timido
+Che cosa vuol dire "brave", che non è bravo?|Coraggioso|Educato|Intelligente|Prudente
+Che cosa vuol dire "large", che non è largo?|Grande|Lungo|Pesante|Corto|Largo si dice "wide"
+Che cosa vuol dire "lecture", che non è lettura?|Lezione, conferenza|Libro|Lettera|Biblioteca
+Che cosa vuol dire "furniture", che non è fornitura?|Mobili|Fornelli|Forchette|Attrezzi
+Che cosa vuol dire "patent", che non è patente?|Brevetto|Permesso di guida|Padre|Paziente|La patente è "driving licence"
+Che cosa vuol dire "cave", che non è cava?|Grotta|Cantina|Gabbia|Miniera
+Che cosa vuol dire "disposable", detto di un bicchiere?|Usa e getta|Disponibile|Dispettoso|Ordinato
+Che cosa vuol dire "topic", che non è topo?|Argomento|Cima|Trappola|Tropicale
+Che cosa vuol dire "cucumber", che non è cocomero?|Cetriolo|Anguria|Zucchina|Carciofo
+Che cosa vuol dire "to slip"?|Scivolare|Dormire|Vestirsi|Saltare
+Se in un bar di New York chiedi solo "a latte", che cosa ti portano?|Un caffelatte|Un bicchiere di latte|Un gelato|Un frullato|Il latte da bere è "milk"
+Che cosa vuol dire "noisy", che non è noioso?|Rumoroso|Annoiato|Curioso|Nasone
+Che cosa vuol dire "breakfast"?|Colazione|Pranzo|Cena|Merenda|Alla lettera: rompere il digiuno
+Che cosa vuol dire "kitchen"?|Cucina|Pollo|Gattino|Cantina|Il pollo è "chicken"
+Che cosa vuol dire "Tuesday"?|Martedì|Giovedì|Lunedì|Sabato
+Come si chiama l'autunno in inglese americano?|Fall|Spring|Summer|Leaf|"Fall" vuol dire anche caduta, come quella delle foglie
+Che cosa vuol dire "spring", oltre a primavera?|Molla|Spugna|Spiaggia|Spina
+Che colore è "purple"?|Viola|Marrone|Rosa|Arancione
+Che cosa vuol dire "scarf"?|Sciarpa|Scarpa|Scarafaggio|Schiaffo
+Che cosa vuol dire "pillow"?|Cuscino|Pillola|Coperta|Pilastro
+Che cosa vuol dire "mirror"?|Specchio|Miracolo|Finestra|Quadro
+Che cosa vuol dire "hammer"?|Martello|Prosciutto|Amaca|Chiodo
+Che cosa vuol dire "umbrella"?|Ombrello|Ombra|Cappello|Ombelico
+Che cosa vuol dire "whale"?|Balena|Muro|Squalo|Lupo
+Che cosa vuol dire "bee"?|Ape|Birra|Orso|Fagiolo
+Che cosa vuol dire "frog"?|Rana|Nebbia|Volpe|Cane|La nebbia è "fog": basta una lettera
+Che cosa vuol dire "cherry"?|Ciliegia|Sedia|Pesca|Allegria
+Che cosa vuol dire "mushroom"?|Fungo|Museo|Salotto|Ripostiglio
+Che cosa vuol dire "peach"?|Pesca|Pace|Spiaggia|Pera
+Che cosa vuol dire "butcher"?|Macellaio|Bottaio|Barista|Pescatore
+Che cosa vuol dire "lawyer"?|Avvocato|Lavandaio|Giardiniere|Banchiere
+Che cosa vuol dire "hairdresser"?|Parrucchiere|Sarto|Cameriere|Stilista di abiti
+Qual è il passato semplice (past simple) di "to see"?|Saw|Seen|Seed|Seemed
+Qual è il passato semplice (past simple) di "to take"?|Took|Taken|Taked|Tooked
+Qual è il plurale di "knife"?|Knives|Knifes|Knifies|Knife
+Qual è il plurale di "woman"?|Women|Womans|Womens|Womanes
+Completa: "She … to school every day"|goes|go|going|gone
+Completa: "There … two cats in the garden"|are|is|am|be
+Completa la domanda "How … are you?" per chiedere l'età:|old|years|much|big
+Completa: "I have never … to London"|been|be|was|went
+Qual è il comparativo di "good"?|Better|Gooder|Best|More good
+Qual è il superlativo di "bad"?|The worst|The baddest|The worse|The most bad
+Qual è il contrario di "cheap", economico?|Expensive|Small|Poor|Old
+Qual è il contrario di "early", presto?|Late|Lazy|Soon|Slow
+Qual è il contrario di "empty", vuoto?|Full|Fool|Fill|Heavy
+Se sulla porta di un negozio c'è scritto "PULL", che cosa devi fare?|Tirare|Spingere|Suonare|Aspettare|"Push" invece vuol dire spingere
+Che cosa vuol dire il cartello "Wet paint"?|Vernice fresca|Pavimento bagnato|Pittura in vendita|Vietato fumare
+Che cosa vuol dire "Out of order" su un ascensore?|Guasto|Occupato|In arrivo|Riservato
+Che cosa vuol dire "Sold out" per un concerto?|Biglietti finiti|Concerto annullato|Ingresso gratis|Posti all'aperto
+Che cosa ricorda "Mind the gap" nella metropolitana di Londra?|Lo spazio tra treno e banchina|Di non correre|Di fare il biglietto|Di cedere il posto
+Che cosa si dice in inglese a chi starnutisce?|Bless you|Thank you|Excuse me|Welcome
+Che cosa vuol dire "Help yourself" quando sei ospite?|Serviti pure|Arrangiati da solo|Aiutami tu|Vai a casa
+Che cosa vuol dire "Never mind"?|Non importa|Mai più|Pensaci bene|Hai ragione
+Che cosa vuol dire "Hurry up!"?|Sbrigati!|Alzati!|Urrà!|Sali!
+Che cosa vuol dire "Watch out!"?|Attento!|Guarda fuori!|Che ore sono?|Esci!
+Che cosa vuol dire "I'm fed up"?|Sono stufo|Sono sazio|Sono in piedi|Sono felice
+Che cosa vuol dire "It's up to you"?|Decidi tu|È sopra di te|Tocca a me|Sei in alto
+Che cosa vuol dire "when pigs fly"?|Mai e poi mai|In primavera|Molto presto|Ogni tanto|Alla lettera: quando i maiali volano
+Chi è una "couch potato"?|Un pigro da divano|Un bravo cuoco|Un contadino|Un allenatore|Alla lettera: patata da divano
+Che cosa vuol dire "it costs an arm and a leg"?|Costa carissimo|È pericoloso|È in saldo|Fa male|Noi diciamo che costa un occhio della testa
+"To kill two birds with one stone" è come il nostro modo di dire con…|i piccioni e la fava|il can che abbaia|la gatta e il lardo|il lupo e il vizio|Prendere due piccioni con una fava
+Se hai "butterflies in your stomach", come ti senti?|Emozionato|Affamato|Sazio|Arrabbiato
+Come chiamano gli americani il nostro calcio?|Soccer|Football|Rugby|Kick
+Come chiamano gli inglesi le patatine fritte servite con il pesce?|Chips|Crisps|Potatoes|Snacks|In America sono "french fries"; "crisps" sono quelle in busta
+Come si dice "vacanza" in inglese americano?|Vacation|Vacancy|Weekend|Journey
+Che ore sono se un inglese dice "half past seven"?|Le 7:30|Le 6:30|Le 7:15|Le 8:30
+Che ore sono se un inglese dice "a quarter to five"?|Le 4:45|Le 5:15|Le 5:45|Le 4:15
+Quale lettera non si pronuncia in "island"?|La s|La l|La n|La d
+Quale lettera non si pronuncia in "castle"?|La t|La c|La s|La l
+Che cosa vuol dire ASAP in un messaggio di lavoro?|Il prima possibile|Quando vuoi|In segreto|A mezzogiorno|As Soon As Possible
+Che cosa vuol dire la sigla DIY?|Fai da te|Vietato entrare|Consegna a casa|Danni inclusi|Do It Yourself
+Che cosa sono le FAQ su un sito?|Le domande frequenti|Le offerte|I contatti|I commenti
+Quanti sono "a dozen eggs"?|Dodici uova|Due uova|Dieci uova|Venti uova
+Quanto fa "thirteen" più "thirty"?|43|33|26|60
+Che cosa è "one quid" per un inglese?|Una sterlina|Un chilo|Un'ora|Una birra
+Come chiamano gli americani lo smoking, l'abito elegante?|Tuxedo|Smoking|Cardigan|Blazer|Per loro "smoking" è solo l'atto di fumare
+# rompicapo
+Che numero viene dopo: 7, 14, 21, 28…?|35|30|36|42
+Che numero viene dopo: 1, 8, 27, 64…?|125|81|100|128|Sono i cubi: 5 x 5 x 5
+Che numero viene dopo: 2, 5, 11, 23, 47…?|95|94|71|93|Ogni volta raddoppi e aggiungi 1
+Che numero viene dopo: 1, 2, 6, 24, 120…?|720|240|600|144|Si moltiplica per 2, poi per 3, per 4, per 5, per 6
+Che numero viene dopo: 3, 4, 6, 9, 13…?|18|17|16|19|Si aggiunge 1, poi 2, poi 3, poi 4, poi 5
+Che numero viene dopo: 2, 6, 12, 20, 30…?|42|40|36|44
+Che numero viene dopo: 1, 3, 7, 15, 31…?|63|62|47|61
+Che numero viene dopo: 10, 20, 15, 30, 25…?|50|20|35|45|Per due, meno cinque, per due, meno cinque
+Che numero viene dopo: 100, 99, 97, 94, 90…?|85|86|84|88
+Che numero viene dopo: 5, 6, 11, 17, 28…?|45|39|34|56|Ogni numero è la somma dei due prima
+Che numero viene dopo: 12, 21, 23, 32, 34…?|43|36|45|41|Si scambiano le cifre e poi si aggiunge 2
+Quale lettera viene dopo: Z, X, V, T…?|R|S|Q|U|Alfabeto di 26 lettere al contrario, una sì e una no
+Quale lettera viene dopo: A, Z, B, Y, C…?|X|D|W|V
+Quale lettera viene dopo: P, S, T, Q, Q…?|S|T|U|O|Primo, secondo, terzo, quarto, quinto, sesto
+Quale lettera viene dopo: D, R, M, F, S…?|L|D|T|N|Sono le note musicali
+Quale lettera viene dopo: D, N, O, S, S…?|C|Q|T|U|Il conto alla rovescia: dieci, nove, otto, sette, sei, cinque
+Quale lettera viene dopo: M, V, T, M, G…?|S|U|N|P|Sono i pianeti, dal più vicino al Sole
+Quale lettera completa la serie P, E, A…?|I|O|U|B|Sono le stagioni
+Un contadino ha 17 pecore: scappano tutte tranne 9. Quante ne restano?|9|8|17|0
+In una famiglia ci sono 5 sorelle e ognuna ha un fratello. Quanti figli sono in tutto?|6|10|5|11|Il fratello è lo stesso per tutte
+Quante volte si scrive la cifra 9 contando da 1 a 100?|20|10|11|19|Non dimenticare quelle da 90 a 98, e il 99 che vale doppio
+Quanto fa 2 + 2 x 2?|6|8|4|10|Prima si fa la moltiplicazione
+Quanto fa 10 - 10 x 0?|10|0|1|100
+Quanto fa la metà della metà di 100?|25|50|20|10
+Quanti minuti ci sono in un giorno intero?|1.440|1.240|2.400|3.600
+Quanto fa la somma di tutti i numeri da 1 a 10?|55|50|45|100
+Tutti e cinque gli amici si stringono la mano una volta. Quante strette in tutto?|10|20|25|5
+In un torneo a eliminazione ci sono 16 giocatori. Quante partite servono per il vincitore?|15|16|8|4|Ogni partita ne elimina uno, e 15 devono uscire
+Quanti tagli servono per dividere un tronco in 5 pezzi, uno in fila all'altro?|4|5|6|3
+Dieci alberi in fila, uno ogni 5 metri. Quanti metri ci sono dal primo all'ultimo?|45|50|55|40|Gli spazi tra dieci alberi sono nove
+Marco ha 6 anni e sua sorella la metà. Quando Marco ne avrà 60, quanti ne avrà lei?|57|30|54|63|La differenza resta sempre di 3 anni
+Un papà ha 36 anni e il figlio 6. Fra quanti anni avrà il triplo dell'età del figlio?|9|6|12|18|45 e 15 anni
+Cinque anni fa Anna aveva 7 anni. Quanti ne avrà fra cinque anni?|17|12|14|19
+Un vestito da 100 euro aumenta del 10%, poi cala del 10%. Quanto costa alla fine?|99 euro|100 euro|101 euro|90 euro|Il secondo 10% si calcola su 110
+Un giubbotto da 80 euro è scontato del 25%. Quanto lo paghi?|60 euro|55 euro|64 euro|20 euro
+A 120 chilometri all'ora, quanti chilometri fai in 10 minuti?|20|12|10|24
+Un treno lungo 1 km va a 60 all'ora. Quanto ci mette a uscire tutto da una galleria di 1 km?|2 minuti|1 minuto|3 minuti|30 secondi|Dall'ingresso della testa all'uscita della coda fa 2 km
+Tre magliette stese al sole asciugano in 3 ore. Quanto ci mettono 9 stese insieme?|3 ore|9 ore|6 ore|1 ora
+Un rubinetto riempie la vasca in 20 minuti. Quanto ci mettono due rubinetti uguali?|10 minuti|20 minuti|40 minuti|15 minuti
+In un cortile ci sono galline e conigli: 5 teste e 14 zampe. Quanti sono i conigli?|2|3|1|4|2 conigli fanno 8 zampe, 3 galline ne fanno 6
+Due padri e due figli mangiano una pizza a testa, ma le pizze sono solo 3. Com'è possibile?|Sono nonno, padre e figlio|Uno era a dieta|Una pizza era doppia|Uno è scappato
+Quanti quadrati vedi in una griglia di 2 caselle per 2, contando anche quello grande?|5|4|6|8
+Quanti cubetti servono per fare un cubo di 3 per 3 per 3?|27|9|18|36
+Visto allo specchio, un orologio a lancette sembra segnare le tre. Che ora è davvero?|Le nove|Le tre|Le sei|Le dodici
+Quante volte al giorno segna l'ora giusta un orologio a lancette fermo?|Due|Una|Mai|Ventiquattro
+Che angolo formano le lancette alle tre in punto?|90 gradi|45 gradi|60 gradi|180 gradi
+Se l'altro ieri era lunedì, che giorno sarà domani?|Giovedì|Mercoledì|Venerdì|Martedì
+Oggi è sabato. Che giorno era 8 giorni fa?|Venerdì|Domenica|Sabato|Giovedì
+Se il primo del mese è martedì, che giorno sarà il 15?|Martedì|Lunedì|Mercoledì|Giovedì
+Un anno normale di 365 giorni comincia di lunedì. In che giorno finisce?|Lunedì|Domenica|Martedì|Sabato|Sono 52 settimane più un giorno
+Qual è il numero più grande che si scrive con due cifre diverse?|98|99|90|89
+La figlia della sorella di mia madre è mia…|cugina|nipote|zia|cognata
+Il fratello di Paola ha un figlio. Che cosa è Paola per quel bambino?|Zia|Cugina|Nonna|Cognata
+Se piove, Gino prende l'ombrello, sempre. Oggi Gino non ha preso l'ombrello. Quindi…|non piove|piove forte|l'ha perso|fa freddo
+Ugo arriva prima di Lia, Lia prima di Pia, Rino dopo Pia. Chi è arrivato ultimo?|Rino|Pia|Lia|Ugo
+Ada dice: "Bea mente". Bea dice: "Diciamo tutte e due la verità". Chi è sincera?|Solo Ada|Solo Bea|Tutte e due|Nessuna delle due|Se fosse sincera Bea, lo sarebbe anche Ada, che però la smentisce
+Più è caldo e più è fresco. Che cos'è?|Il pane|Il gelato|Il vento|Il ghiaccio
+Ha un occhio solo ma non vede. Che cos'è?|L'ago|Il bottone|Il pirata|La forbice
+Gira il mondo restando sempre in un angolo. Che cos'è?|Il francobollo|Il mappamondo|Il ragno|Il pilota
+Ha un letto ma non dorme mai. Che cos'è?|Il fiume|L'albergo|Il gufo|La luna
+Ha la lingua ma non parla. Che cos'è?|La scarpa|Il libro|La radio|Il cappello
+Ti segue tutto il giorno e al buio sparisce. Che cos'è?|L'ombra|Il cane|Il vento|Il sonno
+Tutti lo possono aprire, ma nessuno lo sa richiudere. Che cos'è?|L'uovo|Il baule|L'ombrello|Il cancello
+Se gli dai da mangiare vive, se gli dai da bere muore. Che cos'è?|Il fuoco|Il pesce|Il fiore|Il cammello
+Sale sempre e non scende mai. Che cos'è?|L'età|La marea|L'ascensore|La febbre
+Si butta quando serve e si riprende quando non serve più. Che cos'è?|L'ancora|La spazzatura|Il fazzoletto|La lattina
+Ha il cappello ma non ha la testa. Che cos'è?|Il fungo|Il cuoco|Il chiodo|Lo spaventapasseri
+Dove si trova giovedì prima di mercoledì?|Nel dizionario|Nel calendario|Nell'agenda|Nell'oroscopo|In ordine alfabetico la G viene prima della M
+Quale città ottieni mescolando le lettere di RAMO?|Roma|Bari|Lima|Como
+Quale animale si nasconde nelle lettere mescolate TOGAT?|Gatto|Topo|Tigre|Tasso
+Ape sta a miele come gallina sta a…|uovo|pollaio|gallo|penna
+Lunedì sta a martedì come marzo sta a…|aprile|febbraio|primavera|maggio
+Quale strumento non c'entra con gli altri tre?|Flauto|Violino|Chitarra|Arpa|È l'unico senza corde
+Quale di questi numeri non è un quadrato perfetto?|48|36|49|64
+Quante monete da 5 centesimi ci vogliono per fare un euro?|20|10|50|5
+Quante monete servono, come minimo, per fare 88 centesimi?|6|5|7|8|50, 20, 10, 5, 2 e 1
+Compri una bici a 70 euro, la vendi a 80, la ricompri a 90, la rivendi a 100. Quanto guadagni?|20 euro|10 euro|30 euro|Niente
+Lanciando due dadi, quale somma esce più spesso?|7|6|12|10|Si può fare in sei modi diversi
+Da una corda di 12 metri tagli 2 metri al giorno. In quale giorno fai l'ultimo taglio?|Il quinto|Il sesto|Il settimo|Il quarto|Il quinto taglio lascia già l'ultimo pezzo di 2 metri
+Quante dita ci sono in tutto in dieci mani?|50|100|10|20
+Pietro è in fila: ha 4 persone davanti e 4 dietro. Quante persone ci sono in fila?|9|8|10|7
+Dal primo al terzo piano ci sono 40 gradini. Quanti dal primo al sesto, se i piani sono uguali?|100|80|120|240|Tra un piano e l'altro ci sono 20 gradini
+Quante ruote hanno in tutto 3 biciclette e 2 tricicli?|12|10|13|15
+Guidi tu un autobus con 20 passeggeri e ne scendono 5. Quanti anni ha l'autista?|I tuoi|15|25|Non si può sapere
+# italiano
+Qual è il plurale di "capostazione"?|Capistazione|Capostazioni|Capistazioni|Capostazione
+Qual è il plurale di "cassaforte"?|Casseforti|Cassaforti|Casseforte|Cassaforte
+Qual è il plurale di "arcobaleno"?|Arcobaleni|Archibaleni|Archibaleno|Arcobaleno
+Qual è il plurale di "specie", come in "specie animale"?|Specie|Speci|Species|Speciali
+Qual è il plurale di "ala"?|Ali|Alii|Alie|Ala
+Qual è il plurale di "bue"?|Buoi|Bui|Buei|Buoni
+Qual è il plurale di "paio"?|Paia|Pai|Paie|Paii
+Qual è il plurale di "moglie"?|Mogli|Moglie|Moglii|Moglia
+Qual è il plurale di "film"?|Film|Films|Filmi|Filme|Le parole straniere usate in italiano di solito restano uguali
+Qual è il femminile di "imperatore"?|Imperatrice|Imperatora|Imperatoressa|Imperiera
+Qual è il femminile di "eroe"?|Eroina|Eroa|Eroessa|Eroica
+Qual è il maschile di "strega"?|Stregone|Strego|Stregoso|Stregato
+Quale parola è scritta giusta, tra queste sul volo?|Aeroporto|Aereoporto|Areoporto|Areporto
+Chi prevede il tempo in TV: come si scrive?|Meteorologo|Metereologo|Meterologo|Meteologo|Viene da "meteora"
+Quale parola è scritta giusta, tra queste sulla pioggia?|Pozzanghera|Pozzangera|Pozanghera|Pozzanchera
+Una raccolta fondi per aiutare gli altri: come si scrive?|Beneficenza|Beneficienza|Benefiscenza|Benificenza
+Fuori dal comune: come si scrive?|Eccezionale|Eccezzionale|Ecezionale|Ecezzionale
+Quale di queste vuole davvero l'apostrofo?|Un'amica|Un'albero|Un'orso|Un'elefante|"Un" vuole l'apostrofo solo davanti ai femminili
+Quale di queste parole è scritta male, perché vuole l'accento?|Citta|Qui|Sto|Fa
+Come si scrive il verbo essere in "la minestra scotta: … calda"?|è|e|e'|é
+Quale accento va scritto alla fine di "perché"?|Acuto, come in "né"|Grave, come in "è"|Nessuno|L'apostrofo
+Completa: "Vorrei che tu … con noi"|venissi|vieni|verresti|verrai
+Completa: "Se lo … saputo, sarei venuto"|avessi|avrei|avevo|avrò
+Completa: "Spero che tu … bene"|stia|stai|staresti|stavi
+Qual è il participio passato di "dirigere"?|Diretto|Dirigiuto|Diriguto|Direttato
+Qual è il participio passato di "nascondere"?|Nascosto|Nascondato|Nascosso|Nascondito
+Qual è il passato remoto di "io so"?|Seppi|Sapii|Sapetti|Sappi
+Qual è il passato remoto di "egli rimane"?|Rimase|Rimanette|Rimanse|Rimanì
+Qual è il gerundio di "fare"?|Facendo|Farendo|Fando|Faccendo
+Qual è il condizionale di "io bevo"?|Berrei|Bevrei|Beverrei|Bevessi
+Che cosa è la parola "velocemente"?|Un avverbio|Un aggettivo|Un verbo|Un nome
+Di, a, da, in, con, su, per, tra, fra: che cosa sono?|Preposizioni|Congiunzioni|Articoli|Pronomi
+In "Il gatto rincorre il topo", che cosa è "il topo"?|Complemento oggetto|Soggetto|Predicato verbale|Complemento di luogo
+Quale di questi è un nome collettivo?|Folla|Persona|Pecora|Albero
+Che cosa vuol dire "lapalissiano"?|Ovvio, evidente|Molto elegante|Di pietra|Misterioso
+Che cosa vuol dire "sibillino"?|Oscuro, misterioso|Sottile e lungo|Che fischia|Innevato|Come le risposte della Sibilla
+Com'è un pranzo "pantagruelico"?|Abbondantissimo|Leggero|Senza carne|Noioso
+Com'è un pasto "frugale"?|Semplice e scarso|A base di frutta|Ricco|Molto piccante
+Com'è una persona "burbera"?|Scontrosa|Pettegola|Golosa|Pigra
+Che cosa fa chi "nicchia"?|Esita|Annuisce|Si nasconde|Dorme
+Che cosa vuol dire "edulcorare"?|Addolcire|Educare|Colorare|Allungare
+Che cosa vuol dire "parsimonioso"?|Che spende con misura|Che prega molto|Che parla piano|Che divide in parti
+Due persone "coeve" sono…|della stessa epoca|dello stesso paese|della stessa altezza|della stessa famiglia
+Ogni quanto esce una rivista bimestrale?|Ogni due mesi|Due volte al mese|Ogni due settimane|Ogni due anni|Due volte al mese si dice bimensile
+Che cosa vuol dire "cercare il pelo nell'uovo"?|Essere troppo pignoli|Cucinare male|Avere molta fame|Essere distratti
+Che cosa vuol dire "attaccare bottone"?|Mettersi a chiacchierare|Litigare|Cucire bene|Vestirsi in fretta
+Che cosa vuol dire "avere un diavolo per capello"?|Essere arrabbiatissimi|Essere spettinati|Avere paura|Essere furbi
+Che cosa vuol dire "fare orecchie da mercante"?|Fingere di non sentire|Vendere bene|Ascoltare tutto|Origliare
+Che cosa vuol dire "cadere dalle nuvole"?|Essere molto sorpresi|Farsi male|Sognare a occhi aperti|Arrivare tardi
+Che cosa fa chi "regge il moccolo"?|Sta con due innamorati|Ha il raffreddore|Accende le candele|Porta sfortuna
+Che cosa vuol dire "ogni morte di papa"?|Molto di rado|Ogni domenica|All'improvviso|Con tristezza
+Che cosa vuol dire "in quattro e quattr'otto"?|In un attimo|Otto volte|Alle otto|In tanti
+Che cosa vuol dire "essere al settimo cielo"?|Essere felicissimi|Stare molto in alto|Essere in ritardo|Essere stanchi
+Che cosa vuol dire "darsi la zappa sui piedi"?|Danneggiarsi da soli|Lavorare in campagna|Avere le scarpe rotte|Correre forte
+Che cosa vuol dire "andare a Canossa"?|Umiliarsi a chiedere scusa|Fare un bel viaggio|Fallire|Partire per la guerra|Lo fece Enrico IV nel 1077, davanti a papa Gregorio VII
+Che cosa è una "vittoria di Pirro"?|Una vittoria pagata cara|Una vittoria facile|Una vittoria rubata|Una vittoria al gioco
+Che cosa vuol dire "non avere peli sulla lingua"?|Dire quello che si pensa|Avere sete|Parlare in fretta|Non saper parlare
+Qual è il contrario di "prodigo"?|Avaro|Generoso|Pigro|Stupido
+Qual è il contrario di "superfluo"?|Necessario|Asciutto|Profondo|Inutile
+Qual è il contrario di "ignaro"?|Consapevole|Ignorante|Pauroso|Distratto
+Qual è un sinonimo di "celere"?|Rapido|Celeste|Famoso|Freddo
+Qual è un sinonimo di "esausto"?|Sfinito|Felice|Completo|Esaltato
+Quale di queste parole è davvero un diminutivo?|Gattino|Mattino|Bottino|Destino
+Quale di queste parole è davvero un accrescitivo?|Librone|Mattone|Bottone|Limone
+Da quale lingua viene la parola "yogurt"?|Dal turco|Dal greco|Dal francese|Dal russo
+Da quale lingua viene la parola "sauna"?|Dal finlandese|Dallo spagnolo|Dal latino|Dal giapponese
+Da quale lingua viene la parola "algebra"?|Dall'arabo|Dal latino|Dal cinese|Dall'inglese
+Da quale film viene la parola "paparazzo"?|La dolce vita|Vacanze romane|Ladri di biciclette|Il sorpasso|Era il cognome di un fotografo nel film di Fellini
+Quale parola, scritta da un bambino in un compito, fece parlare la Crusca nel 2016?|Petaloso|Ciliegioso|Bacioso|Farfalloso|Vuol dire pieno di petali
+Quale parola si legge uguale da sinistra e da destra?|Anilina|Banana|Ananas|Cannella
+Quale di queste parole contiene un dittongo?|Piede|Mare|Poeta|Leone
+Quante sillabe ha la parola "farfalla"?|Tre|Due|Quattro|Cinque
+Quale di queste parole ha l'accento sulla prima sillaba?|Tavolo|Finestra|Divano|Cuscino|TA-vo-lo: con l'accento sulla terzultima, la parola si dice sdrucciola

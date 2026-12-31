@@ -2,6 +2,7 @@
 // Ogni gioco: crea → dati, accetta(G,p,x) → la consegna ripulita (null = non valida, {no:1} = da rifare), dopo → seconda parte, risolvi → {testo,passi,buoni}
 import {BLUFF,CHIDINOI,ORDINE,UNICA} from './giochi-testi.js';
 import {NUOVI} from './giochi-nuovi.js';
+import {ALTRI} from './giochi-altri.js';
 const mescola=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 export const INTRO=5;
 const pescaDa=(L,chiave,pre,usate,r)=>{let M=L.filter(x=>!usate.has(pre+chiave(x)));if(!M.length){L.forEach(x=>usate.delete(pre+chiave(x)));M=L}const x=M[Math.floor(r()*M.length)];usate.add(pre+chiave(x));return x};
@@ -81,5 +82,6 @@ export const GIOCHI={
   accetta:(G,p,x)=>({n:Math.max(0,Math.min(G.max,Math.round(+x.n)||0)),e:Math.max(0,Math.min(99,Math.round(+x.e)||0))}),
   risolvi(G,nomi){const passi=nomi.map(()=>0),m=Math.max(...G.chi.map(p=>G.fatti[p].n)),buoni=G.chi.filter(p=>G.fatti[p].n>=G.max*.6),w=G.chi.filter(p=>m>0&&G.fatti[p].n===m);buoni.forEach(p=>passi[p]=1);if(m>0)w.forEach(p=>passi[p]=nomi.length===1?passi[p]:2);if(nomi.length===1&&m>=G.max*.85)passi[0]=2;
    return{passi,buoni,testo:!m?'Dormivate tutti?':nomi.length===1?`${conta(m,'punto','punti')} su ${G.max}.`:w.length>1?`Pari: ${m} punti per ${elenco(w.map(p=>nomi[p]))}!`:`${nomi[w[0]]} ha i riflessi migliori: ${conta(m,'punto','punti')}!`}}},
- ...NUOVI
+ ...NUOVI,
+ ...ALTRI
 };

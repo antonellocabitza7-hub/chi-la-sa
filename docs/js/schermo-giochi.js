@@ -1,8 +1,10 @@
 // Schermate e tocchi dei mini giochi. app.js chiama collega() una volta, poi html/monta/tic/esito.
 import {GIOCHI,INTRO,OGGETTI,LARGO,ALTO,forma,pieni,torna} from './giochi.js';
-import {SCHERMI} from './schermo-nuovi.js';
+import {SCHERMI as SCHERMI_NUOVI} from './schermo-nuovi.js';
+import {SCHERMI_ALTRI} from './schermo-altri.js';
 import * as D from './disegni.js';
 const $=s=>document.querySelector(s),INK='#12203f';
+const SCHERMI={...SCHERMI_NUOVI,...SCHERMI_ALTRI};
 let C=null,gi={k:''},presa=null; // presa = quello che si sta trascinando
 export const collega=c=>C=c; // {S(), io(), e, fx, manda(x,ms), tasto, elenco, t0(), chiave(), ridisegna, sblocca}
 const G=()=>C.S().gio;
@@ -108,7 +110,7 @@ for(const n of['pointerup','pointercancel'])document.addEventListener(n,ev=>{if(
 // ---- com'è andata
 export function esito(){const S=C.S(),g=S.gio,p=C.io(),e=C.e,q=GIOCHI[g.tipo],nome=x=>e(S.g[x].nome),pt=x=>`<i class="pt" style="background:${D.PCOL[x]}" title="${nome(x)}">${nome(x)[0].toUpperCase()}</i>`,F=g.fatti,sec=x=>Math.max(1,Math.round(F[x].ms/1000))+' s';let t='',m='';
   const riga=(x,a,b='')=>`<li>${pt(x)}<div><b>${nome(x)}</b>${a}</div>${b?`<small>${b}</small>`:''}</li>`,lista=(L,gente)=>`<ul class="lista ris ${gente?'gente':''}">${L.join('')}</ul>`;
-  if(SCHERMI[g.tipo])({t,m}=SCHERMI[g.tipo].esito({g,F,p,nome,riga,lista,C,D}));
+  if(SCHERMI[g.tipo])({t,m}=SCHERMI[g.tipo].esito({g,F,p,nome,riga,lista,C,D,faccia}));
   else if(g.tipo==='bluff'){t=g.testo.replace('___','______');m=lista([...g.opz].sort((a,b)=>(b.vera||0)-(a.vera||0)).map(o=>{const i=g.opz.indexOf(o),v=g.chi.filter(x=>F[x].i===i);return`<li class="${o.vera?'vera':''}"><div><b>${e(o.t)}</b><br><span>${o.vera?'Quella vera':o.chi.length?'Bluff di '+C.elenco(o.chi.map(nome)):'Inventata dal gioco'}</span></div><small>${v.map(pt).join('')}</small></li>`}))+(g.nota?`<p class="nota centro">${e(g.nota)}</p>`:'')}
   else if(g.tipo==='chidinoi'){t=`Chi di voi ${g.testo}?`;m=`<div class="voti v${g.chi.length} fermi">${g.chi.map(x=>`<div>${D.ritratto(x)}<b>${nome(x)}</b><span>${g.chi.filter(y=>F[y].i===x).map(pt).join('')||'·'}</span></div>`).join('')}</div>`}
   else if(g.tipo==='unica'){t=g.testo;m=lista(g.chi.map(x=>{const r=g.ris[x];return riga(x,r?.t?': '+e(r.t):': niente',!r?.ok?(r?.t?'Non vale':''):r.solo?'Solo tua':'Uguale')}))}
