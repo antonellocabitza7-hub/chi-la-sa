@@ -3,13 +3,14 @@
 // "capo" è chi si gioca la domanda (ha prenotato, ha vinto l'asta, è stato sfidato): se sbaglia contano le risposte degli altri.
 import {pesca,pescaVoiDue,pescaParola,mescola,CATEGORIE,SPECIALI} from './mazzo.js';
 import {penitenze} from './testi.js';
-import {GIOCHI,INTRO} from './giochi.js';
+import {GIOCHI,introDi} from './giochi.js';
 
 export const MAX=8;
 export const MODI=[
  ['misto','Gran percorso','Un po\' di tutto: domande, prenotazioni, aste, disegni e mini giochi.'],
  ['classica','Sfida classica','Rispondete insieme. Ogni risposta giusta vale una casella, la più veloce 2.'],
  ['giochi','Solo giochi','Niente domande: bluff, fiammiferi, bagagliaio, riflessi e altri giochi da fare col dito.'],
+ ['vita','Chi resiste?','Solo giochi in cui vince chi resta in gioco più a lungo: lupi, trenino, grandine, palloni… E l\'isola da conquistare.'],
  ['buzz','Prenotati!','Chi prenota per primo e indovina avanza di 2, se sbaglia torna indietro di una. Gli altri che rispondono giusto avanzano di una.'],
  ['asta','Quante note ti bastano?','Solo musica: si rilancia al ribasso sui secondi. Chi vince l\'asta e indovina avanza di 2, di 3 con pochissimi secondi. Se sbaglia, avanzano gli altri.'],
  ['duello','Duello','Scegli tu la categoria per un avversario. Se indovina avanza di 2, se sbaglia avanzi tu di una.'],
@@ -71,7 +72,7 @@ export class Motore{
   nuovoGiro(){const S=this.S;S.giro++;S.mosse=[];S.esito=null;
     if(S.coda?.length)return this.mostraDisegno();
     const p=S.turno=this.dopo(S.turno);
-    let tipo={classica:'doppia',buzz:'buzz',asta:'asta',duello:'duello',coppia:'coop',solo:'solo',mano:'mano',giochi:'giochi'}[S.modo];
+    let tipo={classica:'doppia',buzz:'buzz',asta:'asta',duello:'duello',coppia:'coop',solo:'solo',mano:'mano',giochi:'giochi',vita:'giochi'}[S.modo];
     if(S.modo==='misto'){const x=this.r(),ha=c=>S.imp.cat.includes(c);tipo=x<.32?'doppia':x<.46?'buzz':x<.55?(ha('musica')?'asta':'buzz'):x<.63?'duello':x<.7?(ha('voidue')?'voidue':'doppia'):x<.76?(ha('mano')?'mano':'doppia'):ha('giochi')?'giochi':'doppia'}
     if(['solo','coppia'].includes(S.modo)&&S.imp.cat.includes('giochi')&&this.r()<.22)tipo='giochi';
     if(tipo==='asta'){S.fase='asta';S.dom=null;const dentro=[p];while(dentro.length<Math.min(4,this.presenti.length))dentro.push(this.dopo(dentro.at(-1)));S.asta={turno:p,sec:null,chi:null,dentro};this.timer(27000);return}
@@ -106,12 +107,12 @@ export class Motore{
     g.aiuti[k]--}
 
   // ---- mini giochi: stessa prova per tutti, una o due parti
-  giocate(){const S=this.S,solo=!!S.solo,adatti=Object.keys(GIOCHI).filter(k=>solo?GIOCHI[k].solo:S.modo!=='coppia'||!GIOCHI[k].gara);S.sacco=(S.sacco||[]).filter(k=>adatti.includes(k));if(!S.sacco.length)S.sacco=mescola(adatti,this.r);const tipo=S.sacco.pop(),g=GIOCHI[tipo];
-    S.dom=null;S.fase='gioco';S.gio={n:S.giro,tipo,parte:0,chi:this.presenti,fatti:{},rif:{},tempo:g.tempo,...g.crea({r:this.r,usate:this.usate})};this.timer((g.tempo+INTRO)*1000+4000)}
+  giocate(){const S=this.S,solo=!!S.solo,adatti=Object.keys(GIOCHI).filter(k=>solo?GIOCHI[k].solo:S.modo==='vita'?GIOCHI[k].vita:S.modo!=='coppia'||!GIOCHI[k].gara);S.sacco=(S.sacco||[]).filter(k=>adatti.includes(k));if(!S.sacco.length)S.sacco=mescola(adatti,this.r);const tipo=S.sacco.pop(),g=GIOCHI[tipo];
+    S.dom=null;S.fase='gioco';S.gio={n:S.giro,tipo,parte:0,chi:this.presenti,fatti:{},rif:{},tempo:g.tempo,...g.crea({r:this.r,usate:this.usate,chi:this.presenti})};this.timer((g.tempo+introDi(tipo))*1000+4000)}
   _gioca({p,n,parte,ms,x}){const S=this.S,G=S.gio;if(S.fase!=='gioco'||G.n!==n||G.parte!==parte||!G.chi.includes(p)||G.fatti[p])return false;const y=GIOCHI[G.tipo].accetta(G,p,x&&typeof x==='object'?x:{});if(y.no){G.rif[p]=(G.rif[p]||0)+1;return}G.fatti[p]={...y,ms:+ms||0};this.tuttiHannoGiocato()}
   tuttiHannoGiocato(forza){const S=this.S,G=S.gio,g=GIOCHI[G.tipo],nomi=S.g.map(x=>x.nome),aspetta=G.chi.filter(p=>!G.fatti[p]);if(!forza&&aspetta.some(p=>!S.g[p].fuori&&!(G.parte&&G.dubbi&&G.dubbi.length===1&&G.dubbi[0]===p)))return;
     for(const p of aspetta){const y=g.accetta(G,p,{});G.fatti[p]={...(y.no?{}:y),ms:999999}}
-    if(!G.parte&&g.dopo?.(G,{r:this.r,nomi})){G.parte=1;G.prima=G.fatti;G.fatti={};G.tempo=g.tempo2;this.timer(g.tempo2*1000+4000);return}
+    if((!G.parte||g.turni)&&g.dopo?.(G,{r:this.r,nomi})){G.parte++;G.prima=G.fatti;G.fatti={};G.tempo=g.tempo2;this.timer(g.tempo2*1000+4000);return}
     const{testo,passi,buoni}=g.risolvi(G,nomi),k=buoni.length;for(const p of buoni)S.g[p].ok++;
     if(S.modo==='coppia')passi.fill(squadra(k,G.chi.length));S.esito={testo,passi};S.fase='esito';this.timer(16000)}
 

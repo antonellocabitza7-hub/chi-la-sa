@@ -1,10 +1,11 @@
 // Schermate e tocchi dei mini giochi. app.js chiama collega() una volta, poi html/monta/tic/esito.
-import {GIOCHI,INTRO,OGGETTI,LARGO,ALTO,forma,pieni,torna} from './giochi.js';
+import {GIOCHI,introDi,OGGETTI,LARGO,ALTO,forma,pieni,torna} from './giochi.js';
 import {SCHERMI as SCHERMI_NUOVI} from './schermo-nuovi.js';
 import {SCHERMI_ALTRI} from './schermo-altri.js';
+import {SCHERMI_VITA} from './schermo-vita.js';
 import * as D from './disegni.js';
 const $=s=>document.querySelector(s),INK='#12203f';
-const SCHERMI={...SCHERMI_NUOVI,...SCHERMI_ALTRI};
+const SCHERMI={...SCHERMI_NUOVI,...SCHERMI_ALTRI,...SCHERMI_VITA};
 let C=null,gi={k:''},presa=null; // presa = quello che si sta trascinando
 export const collega=c=>C=c; // {S(), io(), e, fx, manda(x,ms), tasto, elenco, t0(), chiave(), ridisegna, sblocca}
 const G=()=>C.S().gio;
@@ -48,9 +49,9 @@ const faccia=n=>`<svg viewBox="-40 -42 80 80" aria-hidden="true"><g stroke="${IN
 const campoTesto=(ph,max)=>`<form data-f="gtesto" class="scrivi"><input type="text" id="gt" maxlength="${max}" autocomplete="off" autocapitalize="sentences" placeholder="${ph}" aria-label="${ph}"><button class="b">Fatto</button></form>`;
 export function html(testata){const S=C.S(),g=G(),p=C.io(),q=GIOCHI[g.tipo],e=C.e,nome=x=>e(S.g[x].nome),fatto=consegnato(),dentro=g.chi.includes(p),su=t=>`<main class="gara">${testata}${t}</main>`,cat=`<span class="cat" style="--k:var(--giallo)">${q.nome}</span>`;
   const tempo=`<div class="tempo"><div><i></i></div><span>${g.tempo} secondi</span></div>`,solo=S.g.length===1;
-  if(inIntro()&&!g.parte)return su(`<section class="carta sola intro">${cat}<h1>${e(g.tipo==='riflessi'?g.testo:q.breve)}</h1><p>${e(g.tipo==='riflessi'?'Sono sempre più veloci. Ogni sbaglio toglie un punto.':solo?q.regola.replace(/ (Vince chi|Se sono tutte).*$/,''):q.regola)}</p>${g.tipo==='riflessi'?`<div class="coppiola"><div>${faccia(g.si)}Sì</div><div class="no">${faccia(g.no)}No</div></div>`:''}<p class="gran" id="conto">${INTRO}</p></section>`);
+  if(inIntro()&&!g.parte)return su(`<section class="carta sola intro">${cat}<h1>${e(g.tipo==='riflessi'?g.testo:q.breve)}</h1><p>${e(g.tipo==='riflessi'?'Sono sempre più veloci. Ogni sbaglio toglie un punto.':solo?q.regola.replace(/ (Vince chi|Se sono tutte).*$/,''):q.regola)}</p>${g.tipo==='riflessi'?`<div class="coppiola"><div>${faccia(g.si)}Sì</div><div class="no">${faccia(g.no)}No</div></div>`:''}<p class="gran" id="conto">${introDi(g.tipo)}</p></section>`);
   const aspetto=g.chi.filter(x=>x!==p&&!g.fatti[x]&&!S.g[x].fuori&&!(g.parte&&g.dubbi?.length===1&&g.dubbi[0]===x)).map(nome),attesa=`<p class="fumo">${aspetto.length?`Aspetto ${C.elenco(aspetto)}…`:'Vediamo…'}</p>`;
-  if(fatto||!dentro||(g.tipo==='unica'&&g.parte&&!giudica().length))return su(`<section class="carta sola">${cat}<h1>${!dentro?'Entri dal prossimo giro':g.tipo==='unica'&&g.parte?'Gli altri decidono se la tua risposta vale':'Fatto!'}</h1></section><div class="fondo">${attesa}${tempo}</div>`);
+  if(fatto||!dentro||(g.tipo==='unica'&&g.parte&&!giudica().length))return su(`<section class="carta sola">${cat}<h1>${!dentro?'Entri dal prossimo giro':g.tipo==='unica'&&g.parte?'Gli altri decidono se la tua risposta vale':e(SCHERMI[g.tipo]?.attesa?.(cose())||'Fatto!')}</h1></section><div class="fondo">${attesa}${tempo}</div>`);
   const resa=`<button type="button" class="resa" data-f="gresa">Mi arrendo</button>`;let t='',m='',f='';
   if(g.tipo==='bluff'){t=g.testo.replace('___','______');if(g.parte)m=`<div class="opz gvoti">${g.opz.map((o,i)=>`<button type="button" class="o" data-f="gvota" data-x="${i}" ${o.chi.includes(p)?'disabled':''}><span>${e(o.t)}</span><small>${o.chi.includes(p)?'La tua':''}</small></button>`).join('')}</div>`;else m=`<p class="centro">${g.rif[p]?'Hai scritto proprio quella vera! Scrivine una finta.':'Scrivi una risposta finta ma credibile:'}</p>${campoTesto('La tua bugia',40)}`}
   else if(g.tipo==='chidinoi'){t=`Chi di voi ${g.testo}?`;m=`<div class="voti v${g.chi.length}">${g.chi.map(x=>`<button type="button" data-f="gvota" data-x="${x}">${D.ritratto(x)}<b>${nome(x)}</b></button>`).join('')}</div>`}

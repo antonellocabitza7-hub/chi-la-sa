@@ -5,7 +5,7 @@ import {scene} from './scene.js';
 import {Rete,nuovoCodice} from './rete.js';
 import {foto} from './banca.js';
 import * as D from './disegni.js';
-import {INTRO} from './giochi.js';
+import {introDi} from './giochi.js';
 import * as SG from './schermo-giochi.js';
 import * as TO from './torneo.js';
 import {sblocca,setMuto,fx,suona,zitto} from './suoni.js';
@@ -132,7 +132,7 @@ function novita(prima){const S=G.S;
       else{if(d.fase2){zitto();fx.preno()}parti(k)}}
     if(d.gelo[io()]&&!geloDa){geloDa=Date.now();navigator.vibrate?.(200);setTimeout(disegna,5050)}}
   else if(S.fase==='disegno'){const k=`${G.codice}/${G.nato||0}/dis/${S.dis.n}`;if(orologio.k!==k){zitto();orologio={k,t0:Date.now()};tratti=[];mano=null;fx.preno();if(prima)scrollTo(0,0)}}
-  else if(S.fase==='gioco'){const k=chiaveGioco();if(orologio.k!==k){zitto();orologio={k,t0:Date.now()+(S.gio.parte?0:INTRO*1000)};SG.nuovo(k);fx.preno();if(prima)scrollTo(0,0)}}
+  else if(S.fase==='gioco'){const k=chiaveGioco();if(orologio.k!==k){zitto();orologio={k,t0:Date.now()+(S.gio.parte?0:introDi(S.gio.tipo)*1000)};SG.nuovo(k);fx.preno();if(prima)scrollTo(0,0)}}
   else if(S.fase==='esito'&&prima?.fase!=='esito'&&S.gio){(S.esito.passi[io()]>0?fx.giusta:fx.casella)();scrollTo(0,0)}
   else if(S.fase==='esito'&&prima?.fase!=='esito'){const q=S.dom.q,r=S.dom.risp[io()];if(r&&q.ok>=0&&S.dom.sogg===undefined)(r.i===q.ok?fx.giusta:fx.sbagliata)();else fx.casella();if(S.dom.tipo==='asta')zitto()}
   else if(S.fase==='percorso'){const k=G.codice+'/'+(G.nato||0)+'/'+S.giro+'/'+(S.avvio?1:0);if(anim.k!==k){zitto();anima(k)}}
