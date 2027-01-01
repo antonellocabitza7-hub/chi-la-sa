@@ -196,7 +196,7 @@ const errHtml=()=>errore?`<p role="alert" style="color:#a3210f">${e(errore)}</p>
 
 const VISTE={
  inizio(){const s=memo.sess,vivo=s&&Date.now()-s.t<6*36e5&&(s.ruolo==='sfidante'||s.S?.fase!=='fine'),st=Object.entries(memo.storico);
-  return`<div class="testa">${D.scenaInizio()}<h1>Chi la sa?</h1></div><div class="foglio">${memo.torneo&&Date.now()-memo.torneo.t<6*36e5&&memo.torneo.S?.fase!=='fine'?tasto('riprenditorneo','Riprendi il torneo','g'):vivo?tasto('riprendi','Riprendi la partita','g'):''}${tasto('crea','Crea una partita')}<div class="due">${tasto('codice','Ho un codice','c')}${tasto('solo','Gioca da solo','c')}</div>${tasto('torneo','Organizza un torneo','c')}
+  return`<div class="testa">${D.scenaInizio()}<h1>Chi la sa?</h1></div><div class="foglio">${memo.torneo&&Date.now()-memo.torneo.t<6*36e5&&memo.torneo.S?.fase!=='fine'?tasto('riprenditorneo','Riprendi il torneo','g'):vivo?tasto('riprendi','Riprendi la partita','g'):''}${tasto('crea','Crea una partita')}<div class="due">${tasto('codice','Ho un codice','c')}${tasto('solo','Gioca da solo','c')}</div>${tasto('torneo','Organizza un torneo','c')}${daInstallare()?tasto('installa','Scarica l\'app','c'):''}
   <h2>Scegli le caselle</h2>${chipCat()}${st.length?`<p class="nota">Partite vinte: ${st.map(([n,[a,b]])=>`tu ${a}, ${e(n)} ${b}`).join('. ')}.</p>`:''}<div class="due">${tasto('voidue','Domande su di voi','c')}${tasto('crediti','Come funziona','c')}</div></div>`},
  nome(){return barra('Come ti chiami?')+`<form class="foglio pieno" data-f="nome"><label class="campo">Il tuo nome<input type="text" id="nome" maxlength="14" autocomplete="given-name" value="${e(memo.nome)}" required></label>${errHtml()}<button class="b">Avanti</button></form>`},
  codice(){return barra('Entra nella partita')+`<form class="foglio pieno" data-f="entra"><label class="campo">Il tuo nome<input type="text" id="nome" maxlength="14" autocomplete="given-name" value="${e(memo.nome)}" required></label><label class="campo">Codice (cinque lettere, sei per un torneo)<input type="text" class="cod" id="cod" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false" value="${e(codiceLink)}" required></label>${errHtml()}<button class="b">Entra</button><p class="nota">Il codice lo vede chi ha creato la partita.</p></form>`},
@@ -283,8 +283,22 @@ function disegna(){let h;app.classList.toggle('molti',G?.S?.g.length>4);if(!G)h=
   let s='';if(dialogo)s=dialogo;else if(inGioco()&&G.rete&&G.S.g.length>1&&!altroVivo())s=`<div class="dia" role="alertdialog"><h2>${online()?`Aspetto ${e(elenco(manca()))}…`:'Sei senza rete'}</h2><p>${G.uscito||G.usciti.size?'Ha lasciato la partita. Può rientrare dal link o da "Riprendi la partita".':online()?'Telefono spento o senza rete. La partita riprende da sola.':'Appena torna la rete si riprende da qui.'}</p>${tasto('fuori',G.torneo?'Vai al tabellone':'Lascia la partita','c')}</div>`;
   if(strato.innerHTML!==s&&strato.dataset.h!==s){strato.innerHTML=s;strato.dataset.h=s;strato.querySelector('button')?.focus({preventScroll:true})}}
 
+// ---- app da installare sul telefono
+const daInstallare=()=>!matchMedia('(display-mode:standalone)').matches&&!navigator.standalone&&(!!window.invitoApp||!memo.app);
+const iPhone=()=>/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+addEventListener('invito',()=>{if(!G&&!Q&&vista==='inizio')disegna()});
+addEventListener('appinstalled',()=>{window.invitoApp=null;memo.app=true;salva();disegna()});
+// Copia sul telefono per giocare da soli senza internet. In prova sul PC resta spenta, se non si apre con ?app
+if('serviceWorker'in navigator&&(!['localhost','127.0.0.1'].includes(location.hostname)||location.search==='?app')){
+  const sw=navigator.serviceWorker,prima=!!sw.controller;let vecchia=false;
+  sw.register('sw.js').then(r=>document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{})})).catch(()=>{});
+  // versione nuova arrivata mentre l'app era aperta: si ricarica, ma solo dalla schermata iniziale
+  sw.addEventListener('controllerchange',async()=>{if(prima&&!(await caches.keys()).includes('quiz-'+VERSIONE))vecchia=true});
+  setInterval(()=>{if(vecchia&&!G&&!Q&&vista==='inizio'&&!dialogo){vecchia=false;location.reload()}},1500)}
 // ---- tocchi
 const T={...SG.tocchi,
+ async installa(){const i=window.invitoApp;if(i){window.invitoApp=null;i.prompt();if((await i.userChoice).outcome==='accepted'){memo.app=true;salva()}return disegna()}
+  dialogo=`<div class="dia" role="dialog"><h2>Metti l'app sul telefono</h2><p>${iPhone()?'Tocca Condividi, il quadrato con la freccia in su (a volte è dentro i tre puntini), poi "Aggiungi alla schermata Home".':'Apri il menu del browser, i tre puntini, poi tocca "Installa app" o "Aggiungi a schermata Home".'}</p>${iPhone()?'<p class="nota">I link delle partite si aprono in Safari. Per entrare dall\'app usa "Ho un codice".</p>':''}${tasto('resta','Ho capito','g')}</div>`},
  torneo(){if(!memo.nome){vista='nome';dopoNome='torneo'}else creaTorneo()},riprenditorneo(){riprendiTorneo()},
  torneofuori(){if(!Q)return;if(Q.S?.fase==='fine'||!Q.S||(Q.ruolo==='iscr'&&Q.S.fase==='iscrizioni')){lasciaTorneo();vista='inizio';return}dialogo=`<div class="dia" role="dialog"><h2>Lasci il torneo?</h2><p>${Q.ruolo==='org'?'Il tabellone è su questo telefono: se esci si ferma per tutti, ma puoi riprenderlo.':'Puoi rientrare con "Riprendi il torneo".'}</p>${tasto('resta','Resto','g')}${tasto('tesci','Esci','c')}</div>`},
  tesci(){dialogo=null;const q=memo.torneo;lasciaTorneo(false);memo.torneo=q&&{...q,t:Date.now()};salva();vista='inizio';if(location.hash)history.replaceState(null,'',location.pathname)},

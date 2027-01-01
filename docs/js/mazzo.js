@@ -119,9 +119,12 @@ export const MAZZO=costruisci();
 export const totale=()=>Object.values(MAZZO).reduce((s,a)=>s+a.length,0)+voidue.length;
 
 // usate: Set di id già usciti (si azzera da sola quando una categoria è finita)
-export function pesca(cat,usate,r=Math.random){
-  let L=MAZZO[cat].filter(q=>!usate.has(q.id));
-  if(!L.length){for(const q of MAZZO[cat])usate.delete(q.id);L=MAZZO[cat]}
+// senzaRete: canzoni e foto stanno su internet, quindi si saltano
+const DA_INTERNET=/^(mt|f[mqap]):/;
+export function pesca(cat,usate,r=Math.random,senzaRete=false){
+  let T=MAZZO[cat];if(senzaRete){T=T.filter(q=>!DA_INTERNET.test(q.id));if(!T.length)T=MAZZO.cultura}
+  let L=T.filter(q=>!usate.has(q.id));
+  if(!L.length){for(const q of T)usate.delete(q.id);L=T}
   let q; for(let i=0;i<60;i++){q=uno(L,r);if(r()<(q.peso??1))break}
   usate.add(q.id); return {id:q.id,...q.fa(r)};
 }

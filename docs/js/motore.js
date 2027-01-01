@@ -79,7 +79,7 @@ export class Motore{
     let c=['voidue','mano','giochi'].includes(tipo)?tipo:this.cat(!['doppia','coop'].includes(tipo));
     if(c==='giochi')return this.giocate();if(c==='mano')return this.disegnate();
     if(c==='voidue'){const q=pescaVoiDue(S.g[p].nome,S.g[p].pers,this.usate,this.r);return this.apri(tipo==='coop'?'coopvoi':'voidue',q,25,{sogg:p})}
-    const q=pesca(c,this.usate,this.r);this.apri(tipo,q,tempoPer(q))}
+    const q=pesca(c,this.usate,this.r,!!S.solo&&globalThis.navigator?.onLine===false);this.apri(tipo,q,tempoPer(q))}
   apri(tipo,q,tempo,extra={},chi=this.presenti){const S=this.S;S.gio=null;S.fase='domanda';S.dom={n:S.giro,tipo,q,chi,tempo,risp:{},via:{},extra:{},gelo:{},buzz:{},pren:null,capo:null,...extra};this.timer(tempo*1000+3500)}
 
   _scegli({p,cat}){const S=this.S;if(S.fase!=='scelta'||p!==S.scelta.chi||!S.scelta.cat.includes(cat))return false;const q=pesca(cat,this.usate,this.r);this.apri('duello',q,tempoPer(q),{sfidante:p,capo:S.scelta.per})}
